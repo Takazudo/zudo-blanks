@@ -96,7 +96,7 @@ def screw_front(e):
 def uneri_front(e):
     e.swap("216 1248 C216 1286 123 1296 123 1360\"", "216 1248 C216 1286 123 1296 123 1360 C123 1402 110 1432 106 1475\"", 4)
     e.swap("305 1248 C305 1310 219 1329 219 1360\"", "305 1248 C305 1310 219 1329 219 1360 C219 1402 206 1432 202 1475\"", 4,
-           "Both double traces continue the wave into the new lower band.")
+           "Both double traces continue from their end tangent into the new lower band.")
     e.swap("123 1296 123 1360 L219 1360 C219 1329",
            "123 1296 123 1360 C123 1402 110 1432 106 1475 L202 1475 C206 1432 219 1402 219 1360 C219 1329", 1, BODY)
     e.text = e.text.replace("</g></svg>", star(303, 1378, 0.5) + "</g></svg>")
@@ -113,6 +113,9 @@ def drops_front(e):
 def earth_front(e):
     e.swap("Q147 1056 65 1388 L215 1388 C305 982",
            "Q147 1056 65 1388 C 56 1424 50 1447 46 1470 L197 1470 C 201 1447 207 1424 215 1388 C305 982", 2, BODY)
+    # The hairline between two landmasses is 0.05 to 0.2 mm wide in the proof.
+    e.swap("M69-158L124-162L165-113L129-66", "M69-158L120.9-159.1L163.6-111.6L129-66", 1,
+           "Black line between the two right-hand landmasses widened to 0.26 mm so that they stay separate.")
     e.log.append("More of the existing low globe becomes visible in the new lower band; its position is unchanged.")
 
 
@@ -146,7 +149,7 @@ def god_back(e):
 
 def screw_back(e):
     e.sub(r'<path [^>]*stroke-width="-[\d.]+"[^>]*/>', "", 3,
-          "Three source strokes with invalid negative widths dropped; they do not paint in the approved render.")
+          "Three source strokes with invalid negative widths dropped; the approved picture does not show them, although some browsers draw a hairline.")
     e.sub(r'(?<=<g transform="translate\(0 0\)">)(<g transform="translate\(90 127\)">.*?</g>)<g transform="translate\(260 -17\)">.*?</g>',
           r"\1", 1, "Star at the extreme top omitted: the upper rail slot takes its place.")
 

@@ -66,19 +66,23 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
 - Artwork stops around each slot and at the board edge.
 - Gold strokes thinner than 0.262 mm are raised to that width. Tapered rays keep
   their length with a constant-width core, so their tips are blunt.
-- Black gaps under 0.25 mm inside a single gold shape are filled, mainly at acute
-  crossings on the backs of God, Uneri and Drops.
+- Black gaps under 0.25 mm inside a single gold shape are filled. This rounds
+  acute corners in the Crystal facets, the crossings on God, Uneri and Drops, and
+  the points where Stars meteor tails meet their sparks.
+- On the Earth front, the black line between the two right-hand landmasses is
+  widened to 0.26 mm so that they stay separate.
 - White hairlines about 0.1 mm wide between the Stars front meteor traces are left
   black. They are below the 0.15 mm silkscreen limit.
-- Three strokes in 04C-01 have a negative width in the source. The approved
-  picture does not show them, so they are left out.
+- Three strokes in 04C-01 have an invalid negative width in the source. Some
+  browsers draw them as a hairline, but the approved picture does not show them.
+  They are left out of the board and of the "Approved art" column in the sheets.
 
 ## Known appearance limit
 
 The shared slot footprint opens the solder mask 0.4 mm beyond each slot. Artwork
 copper stays outside that strip, so it cannot cover it with gold.
 A narrow ring of bare laminate is therefore visible around each slot, mostly
-under the screw head. Existing panels with this footprint behave the same.
+under the screw head. The comparison sheets show it in green. Existing panels with this footprint behave the same.
 
 ## Open outside this repository
 

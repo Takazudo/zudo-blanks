@@ -1,0 +1,104 @@
+{
+  "method": "Chromium rendering of the adapted SVG against CAM, whole board; null means no unexplained difference",
+  "outcome": "pass",
+  "boards": {
+    "zudo-long-cat-god": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-screw": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-uneri": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-drops": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-earth": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-stars": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    },
+    "zudo-long-cat-crystal": {
+      "front": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      },
+      "back": {
+        "goldAdded": null,
+        "goldLost": null,
+        "silkAdded": null,
+        "silkLost": null
+      }
+    }
+  }
+}

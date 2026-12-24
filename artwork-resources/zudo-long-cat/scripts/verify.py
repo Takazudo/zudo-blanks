@@ -36,6 +36,7 @@ LAYERS = {"F.Cu": "F_Cu", "B.Cu": "B_Cu", "F.Mask": "F_Mask", "B.Mask": "B_Mask"
 ABSENT = {"B.SilkS": "B_Silkscreen", "F.Paste": "F_Paste", "B.Paste": "B_Paste"}
 REFERENCE_DRILL = REPO / "panels/alumi-blanks-v1-3U-6hp/gerber/6hp-NPTH.drl"
 RINGS = {"drops": 18, "stars": 9}
+LAMINATE = "#6f9a72"  # evidence colour for an opening without copper
 
 
 def sha(data):
@@ -221,6 +222,14 @@ def check(args):
         o["goldAddedBeyondCorrectionsMm2"] = round(extra.area, 4)
         o["goldLostBeyondCorrectionsMm2"] = round(lost.area, 4)
         if face == "front":
+            seen_silk = silk.intersection(band)
+            changed = {"silkAddedBeyondCorrectionsMm2": seen_silk.difference(white),
+                       "silkLostBeyondCorrectionsMm2": white.intersection(band).difference(silk).intersection(
+                           box(0.36, 0, BOARD_W - 0.36, BOARD_H)).difference(grow(apertures(face), 0.17))}
+            for key, delta in changed.items():
+                # Anything wider than the 0.15 mm silkscreen limit counts.
+                o[key] = round(grow(polygons(delta), -0.08).area, 4)
+                need(o[key] < 0.02, f"{key} {o[key]}")
             o["silkOverlap"] = round(similarity(white.intersection(band), silk.intersection(band)), 4)
             need(o["silkOverlap"] > 0.97, f"silk overlap {o['silkOverlap']}")
         need(o["goldOverlap"] > 0.85 and o["goldOverlap"] > o["goldOverlapIfMirrored"] + 0.2, f"{face} orientation {o}")
@@ -270,7 +279,7 @@ def views(name, geometry, target):
     for side, face in (("F", "front"), ("B", "back")):
         mask, copper = geometry[f"{side}.Mask"], geometry[f"{side}.Cu"]
         flip = "" if side == "F" else f' transform="translate({BOARD_W} 0) scale(-1 1)"'
-        layers = [("#b9a878", mask), (GOLD, mask.intersection(copper))]
+        layers = [(LAMINATE, mask), (GOLD, mask.intersection(copper))]
         if side == "F":
             layers.append((WHITE, geometry["F.SilkS"]))
         layers.append(("#7d8590", drills("front")))

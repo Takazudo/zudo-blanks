@@ -1471,6 +1471,7 @@
       "layout": [
         "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
         "Lower body continued along its own tangent to the new bottom edge.",
+        "Black line between the two right-hand landmasses widened to 0.26 mm so that they stay separate.",
         "More of the existing low globe becomes visible in the new lower band; its position is unchanged."
       ],
       "goldStrokesRaisedToMinimum": {
@@ -1565,8 +1566,8 @@
         ]
       },
       "goldRemovedBelowMinimumWidth": {
-        "count": 39,
-        "totalAreaMm2": 0.5037,
+        "count": 38,
+        "totalAreaMm2": 0.5027,
         "largest": [
           {
             "areaMm2": 0.0999,
@@ -1644,17 +1645,8 @@
       },
       "blackGapsClosedBelowMinimumWeb": {
         "count": 70,
-        "totalAreaMm2": 1.2181,
+        "totalAreaMm2": 0.967,
         "largest": [
-          {
-            "areaMm2": 0.2911,
-            "boundsMm": [
-              21.05,
-              110.69,
-              23.53,
-              113.09
-            ]
-          },
           {
             "areaMm2": 0.0835,
             "boundsMm": [
@@ -1707,6 +1699,15 @@
               105.48,
               22.65,
               106.08
+            ]
+          },
+          {
+            "areaMm2": 0.0402,
+            "boundsMm": [
+              21.41,
+              110.77,
+              23.58,
+              113.34
             ]
           },
           {
@@ -1781,7 +1782,7 @@
           }
         ]
       },
-      "hiddenCopperJoinAreaMm2": 1.786,
+      "hiddenCopperJoinAreaMm2": 2.181,
       "silkscreen": {
         "pairsSeparated": 0,
         "pairsTooTightToSeparate": 0,
@@ -1945,8 +1946,8 @@
           ]
         }
       },
-      "exposedGoldAreaMm2": 252.63,
-      "copperAreaMm2": 299.4,
+      "exposedGoldAreaMm2": 251.72,
+      "copperAreaMm2": 299.19,
       "silkAreaMm2": 1252.42
     },
     "back": {
@@ -2167,8 +2168,8 @@
       "B.Mask": 96
     },
     "serializationDriftMm2": {
-      "F.Cu": 0.000187,
-      "F.Mask": 0.000116,
+      "F.Cu": 0.000177,
+      "F.Mask": 0.000145,
       "F.SilkS": 0.000109,
       "B.Cu": 0.000833,
       "B.Mask": 0.000923
@@ -3368,7 +3369,7 @@
       "layout": [
         "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
         "Four display-only corner screw circles removed; the board uses two rail slots.",
-        "Three source strokes with invalid negative widths dropped; they do not paint in the approved render.",
+        "Three source strokes with invalid negative widths dropped; the approved picture does not show them, although some browsers draw a hairline.",
         "Star at the extreme top omitted: the upper rail slot takes its place."
       ],
       "goldStrokesRaisedToMinimum": {
@@ -4254,7 +4255,7 @@
     "front": {
       "layout": [
         "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
-        "Both double traces continue the wave into the new lower band.",
+        "Both double traces continue from their end tangent into the new lower band.",
         "Lower body continued along its own tangent to the new bottom edge.",
         "One small background star added in the new lower band."
       ],

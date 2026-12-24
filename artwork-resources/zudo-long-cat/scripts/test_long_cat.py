@@ -11,13 +11,14 @@ import unittest
 import zipfile
 
 import shapely
+from shapely.affinity import scale
 from shapely.geometry import MultiPolygon, Point, box
 
-from adapt import BOARD_H, BOARD_W, PRODUCTS, ROOT, SCALE, TOP, adapted
+from adapt import BOARD_H, BOARD_W, PRODUCTS, ROOT
 from build_boards import build_text, without_holes
 from cam import drill_records
-from fabricate import GEN, RULE, SLOTS, apertures, build_face, closed, drills, mirror, opened, separate, settle, slot
-from svg_regions import BLACK, GOLD, WHITE, polygons, resolve_svg
+from fabricate import RULE, SLOTS, apertures, build_face, drills, separate, settle
+from svg_regions import BLACK, GOLD, WHITE, resolve_svg
 
 REPO = ROOT.parents[1]
 PAIRS = {"god": ("25M", "25M-06"), "screw": ("04C", "04C-01"), "uneri": ("03B", "03B-03"), "drops": ("22B", "22B-17"),
@@ -141,12 +142,25 @@ class Boards(unittest.TestCase):
                     # Numerical seams inside one drawn stroke are far below any visible gap.
                     self.assertLess(near, 0.01, f"{key} joined shapes near {part.bounds}")
 
-    def test_faces_are_reversed_once_and_slots_are_shared(self):
-        self.assertLess(mirror(drills("back")).symmetric_difference(drills("front")).area, 1e-9)
+    def test_board_stores_the_back_reflected_once(self):
+        flip = lambda g: scale(g, -1, 1, origin=(BOARD_W / 2, 0))
+        self.assertLess(flip(drills("back")).symmetric_difference(drills("front")).area, 1e-9)
+        for name in PRODUCTS:
+            text = (REPO / f"panels/art-zudo-long-cat-{name}/zudo-long-cat-{name}.kicad_pcb").read_text()
+            for layer, face, expected in (("F.Mask", "front", lambda g: g), ("B.Mask", "back", flip)):
+                stored = shapely.union_all([
+                    shapely.Polygon([tuple(map(float, xy)) for xy in re.findall(r"\(xy (\S+) (\S+)\)", block)])
+                    for block in re.findall(r"\t\(gr_poly\n(.*?)\n\t\)\n", text, re.S) if f'(layer "{layer}")' in block])
+                gold = self.faces[name, face].gold_art
+                right, wrong = (stored.intersection(g).area / stored.union(g).area for g in (expected(gold), flip(expected(gold))))
+                self.assertGreater(right, 0.8, f"{name} {layer}")
+                self.assertGreater(right, wrong + 0.2, f"{name} {layer}")
+
+    def test_no_long_channel_is_filled(self):
+        # Small corner fills are expected. A drawn dividing line must stay open.
         for key, face in self.faces.items():
-            left = face.mask.intersection(box(0, 0, 15, BOARD_H)).area
-            self.assertAlmostEqual(mirror(face.mask).intersection(box(15, 0, 30, BOARD_H)).area, left, places=6)
-            self.assertLess(mirror(mirror(face.mask)).symmetric_difference(face.mask).area, 1e-6)
+            for item in face.log["blackGapsClosedBelowMinimumWeb"]["largest"]:
+                self.assertLess(item["areaMm2"], 0.16, f"{key} {item}")
 
     def test_layer_limits(self):
         edge = box(0, 0, BOARD_W, BOARD_H).exterior
@@ -169,6 +183,7 @@ class Records(unittest.TestCase):
         self.assertEqual(index["outcome"], "pass")
         self.assertEqual(index["policySha256"], sha(ROOT / "manufacturing/policy.json"))
         self.assertEqual(set(index["boards"]), {f"zudo-long-cat-{p}" for p in PRODUCTS})
+        self.assertEqual(json.loads((ROOT / "validation/render-comparison.json").read_text())["outcome"], "pass")
         self.assertEqual((ROOT / "packages/index.json").read_text(), (ROOT / "validation/verification.json").read_text())
         sums = dict(reversed(l.split()) for l in (ROOT / "packages/SHA256SUMS").read_text().splitlines())
         for name, record in index["boards"].items():
