@@ -1,0 +1,1094 @@
+{
+  "schemaVersion": 1,
+  "outcome": "pass",
+  "scope": "Local DRC and CAM checks. No supplier acceptance, sample inspection or physical fit is implied.",
+  "tools": {
+    "kicad": "10.0.8",
+    "python": "3.13.18",
+    "shapely": "2.1.2",
+    "gerbonara": "1.6.3",
+    "lxml": "6.0.2"
+  },
+  "policySha256": "82657534bdaa03d217481936c5e569a610e26ad9429bffc2f632eaf71c5e7287",
+  "boards": {
+    "zudo-long-cat-god": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb",
+        "sha256": "e7c162426be04f61425e31e1749962d62ca2e2ea86fcf637a6cd66c25b1b1abf"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.3,
+          "copperToDrill": 0.598,
+          "maskToEdge": 0.354,
+          "maskToDrill": 0.6532,
+          "maskToMountAperture": 0.2532,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 561.04,
+          "copperMm2": 688.76,
+          "copperCoveragePercent": 17.9
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.598,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.6531,
+          "maskToMountAperture": 0.2531,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 1418.13,
+          "copperMm2": 1622.95,
+          "copperCoveragePercent": 42.1
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1534,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1423.58
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9557,
+          "goldOverlapIfMirrored": 0.4893,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9999
+        },
+        "back": {
+          "goldOverlap": 0.9747,
+          "goldOverlapIfMirrored": 0.205,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {},
+      "package": {
+        "file": "zudo-long-cat-god-gerbers.zip",
+        "bytes": 423535,
+        "sha256": "0bb8e331f0052b320d3fdee8cdcad7083c586e28230b192462363782c27e9b5a",
+        "files": {
+          "zudo-long-cat-god-B_Cu.gbr": {
+            "sha256": "e23014105d4392b07fdf841db225d9b8ae450455410d35d13827e849e1d1b57b",
+            "contentSha256": "34edb9b358f9cadb3859b718e18fa1a237de8ac3be83e027d481950d88be2d00"
+          },
+          "zudo-long-cat-god-B_Mask.gbr": {
+            "sha256": "a7d94e2fe849d928ff366e7d952b5128a7127c9fa31ebf0ed109b36aaf688ac0",
+            "contentSha256": "7b36e5ab19ceb1baa671ff1e26cca9d5aa7c0f56ceffef7d84ad12ddb1aff413"
+          },
+          "zudo-long-cat-god-Edge_Cuts.gbr": {
+            "sha256": "1899249f4e23fe57922b64daf5a53577d0131e6cd1928ebf7ae156803c711a4a",
+            "contentSha256": "616e8f9bdbd98c14daaee95d9b8f040ddd8f9ca023cf83e7b51f01ac92e4f121"
+          },
+          "zudo-long-cat-god-F_Cu.gbr": {
+            "sha256": "e7bba060fd4b0a45d0eefc5114d69fce3349b51ca9727854c43b467fddf03709",
+            "contentSha256": "5eed8491cdb97ab9c8fd10368f0a1d8140d7561a033fb8f1ef43828cab0f574c"
+          },
+          "zudo-long-cat-god-F_Mask.gbr": {
+            "sha256": "c6c5b719a120ffed4d6f957c9d0f313f649ff0304711c02af91dc4eb0b550bdf",
+            "contentSha256": "6e1c3ce2ec6d4972e162d461d41f7f031317627818a826a384326dcab9e119fa"
+          },
+          "zudo-long-cat-god-F_Silkscreen.gbr": {
+            "sha256": "680afac4727426f55411c0002f59b37f899eb09f64e7e974c0273958e3355d31",
+            "contentSha256": "428dc973cad3d95a35051c5f78e01240f953e87bacd9e56ebb9d8a817d69d384"
+          },
+          "zudo-long-cat-god-NPTH.drl": {
+            "sha256": "926f9c14623b054d362eb40e3d4b0d2bda7827730687be9f88766f72b5a878de",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-god-PTH.drl": {
+            "sha256": "2bfaf62c43ba40c16e549be69bed53c8bd0790b412d8b9f547b42d24fc5ee036",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-god-job.gbrjob": {
+            "sha256": "666c01e08c1bf0ab30cac509a871db2fe470b6de725a614b6e49e863df0a53b4",
+            "contentSha256": "292a4851af19f7a314b1f6d0efd5b6576cffe477bb42fabb1d1de27215e82479"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-screw": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb",
+        "sha256": "c842f90259db2d0750ca8248046d7f8cbc14548ba313482f9f3ddbba7a55f1ff"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.3,
+          "copperToDrill": 2.3313,
+          "maskToEdge": 0.354,
+          "maskToDrill": 2.3863,
+          "maskToMountAperture": 1.9863,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 449.55,
+          "copperMm2": 546.78,
+          "copperCoveragePercent": 14.2
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.598,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.6531,
+          "maskToMountAperture": 0.2531,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 565.03,
+          "copperMm2": 702.76,
+          "copperCoveragePercent": 18.2
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1535,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1145.32
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9895,
+          "goldOverlapIfMirrored": 0.085,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9999
+        },
+        "back": {
+          "goldOverlap": 0.9986,
+          "goldOverlapIfMirrored": 0.1022,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {},
+      "package": {
+        "file": "zudo-long-cat-screw-gerbers.zip",
+        "bytes": 308407,
+        "sha256": "f4d2576822c5a9142e3cedd2ec44209f1a983185233ae42caaa13bf5aeecebe0",
+        "files": {
+          "zudo-long-cat-screw-B_Cu.gbr": {
+            "sha256": "2a91e2ff5f80ac86bcdd5d53129b4a44edd62c6f5e1405ad78069a9dcb334c5f",
+            "contentSha256": "61f9dbea13f9242a98c41063d2abd657fb3d63c4a7cf3174b33c6b37be61c597"
+          },
+          "zudo-long-cat-screw-B_Mask.gbr": {
+            "sha256": "a4083e3dc8f9703d1d0c12d8f24d3bcbeb0feeb7e4750f6ba03ba1d23bde583f",
+            "contentSha256": "fb59245c9490d03e0acca7d2130ad956682cf3c49e101866ef5396ba48ad90ca"
+          },
+          "zudo-long-cat-screw-Edge_Cuts.gbr": {
+            "sha256": "a4299ba01ecae50026cec4a2fe1580f1277ebaf361822f8a815117a08eabf924",
+            "contentSha256": "0183233d2c8ac3ae7c968ef25a2eb21b85133a83318127ad30e6514fac5bd1f7"
+          },
+          "zudo-long-cat-screw-F_Cu.gbr": {
+            "sha256": "184fb1d9accc96ccf9f76c7e137953f803cda88cf51c37908663c3c851ed7805",
+            "contentSha256": "6796e897eb87323586df852eb53dcc28b269ded9783605b8b00626c43251d1a4"
+          },
+          "zudo-long-cat-screw-F_Mask.gbr": {
+            "sha256": "4d6fa94488b3c078cd30ac7c676b329659aef76bb67ae7481afc88af48bae187",
+            "contentSha256": "21f1d6257b33a3c2876db3992bb821b8d1b2c7c4e0c679ac1815317195db2501"
+          },
+          "zudo-long-cat-screw-F_Silkscreen.gbr": {
+            "sha256": "c6597156a78b46a58c98b647b0dfe114d519e582230b4127e0dd589cca6983e4",
+            "contentSha256": "808f5bf9764a2b67e7d6ee8e45cdce96fa3f13e2fdff3e1d229fb9c524b30444"
+          },
+          "zudo-long-cat-screw-NPTH.drl": {
+            "sha256": "cf3e0f403a57c9147ac84b138714667cbd3b2beb5e563d43489e0f4dbf973657",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-screw-PTH.drl": {
+            "sha256": "32507660b7391d92c324f1273026c88c9067a44e0b9e675f10909066923cc447",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-screw-job.gbrjob": {
+            "sha256": "ad799fa7082d59d87d753c424be3cc53a44b0d2e50ea0d0619a911d51a35064c",
+            "contentSha256": "5832d86a2a66062bb7d5710f5c2f8c74b3bbabd9ea011a4258fe826271acc94b"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-uneri": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb",
+        "sha256": "fac31b1a5f22356a63b1ce428013556312afbbb07538e97f85a5f5908ce34141"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.3001,
+          "copperToDrill": 0.599,
+          "maskToEdge": 0.354,
+          "maskToDrill": 0.654,
+          "maskToMountAperture": 0.254,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 264.59,
+          "copperMm2": 328.08,
+          "copperCoveragePercent": 8.5
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.5981,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.653,
+          "maskToMountAperture": 0.253,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 558.04,
+          "copperMm2": 690.27,
+          "copperCoveragePercent": 17.9
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1534,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1341.89
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9826,
+          "goldOverlapIfMirrored": 0.0489,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9999
+        },
+        "back": {
+          "goldOverlap": 0.9836,
+          "goldOverlapIfMirrored": 0.0575,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {},
+      "package": {
+        "file": "zudo-long-cat-uneri-gerbers.zip",
+        "bytes": 260383,
+        "sha256": "b93d6bbec42f7975611d28f979bac493b641fec786e90b0a8bbd489a21172a09",
+        "files": {
+          "zudo-long-cat-uneri-B_Cu.gbr": {
+            "sha256": "73ff24c3c6fbc38da897e3174d8e9c010d570ad902ebd4c4c92161405e858214",
+            "contentSha256": "5e36d8c4852a7c247e9bd434de415192fcda2c338a7c60c259bed53f6f33b909"
+          },
+          "zudo-long-cat-uneri-B_Mask.gbr": {
+            "sha256": "598c8dbdb8fabfe6864f4351e676bef5a004a8cf1966ba77921ab5adbd66f1c8",
+            "contentSha256": "b14065a76b0097e4473946bf677eb71923b1338595cdd351ad213856a2a1279c"
+          },
+          "zudo-long-cat-uneri-Edge_Cuts.gbr": {
+            "sha256": "0867f7125290f9905cd4692a362ca8ab37ecd6069192b5bfc7629e1131098f54",
+            "contentSha256": "96da97c7c7ff3523a8f6b72a4de601935ea79732901e6aafce95b6a924f479b8"
+          },
+          "zudo-long-cat-uneri-F_Cu.gbr": {
+            "sha256": "7f0875bdc28107058766e4bf97f9462b4a020519d85c3037a065415301dd5e8e",
+            "contentSha256": "e41e115727267bc252cd9d5131586db7b4b078ffca4ae03403d156bce8a7e96e"
+          },
+          "zudo-long-cat-uneri-F_Mask.gbr": {
+            "sha256": "3b13642b45e473fe0a0d87bae58c08e651e21b11185e3a0a877f35f99abcb48a",
+            "contentSha256": "1acdd92171429f0f2f981f6e156f70e4042d38a32224c70a0de7896acc18b540"
+          },
+          "zudo-long-cat-uneri-F_Silkscreen.gbr": {
+            "sha256": "04c95c025d313a7b4de2fbbb5b7832d7b1e6f6f45f2226b04fded4476a03da3a",
+            "contentSha256": "044ee55d950613b7973a8f8cdd03693f03503675c4530ba1bd8b73300b844089"
+          },
+          "zudo-long-cat-uneri-NPTH.drl": {
+            "sha256": "cd2cb38718b32d6ff1e0bb9f571e82c7bcba676a7cf60ed3fb275a608116141d",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-uneri-PTH.drl": {
+            "sha256": "c90ea639f2acc3cda607526178222c0b2d0544330c48a0324137622159e70994",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-uneri-job.gbrjob": {
+            "sha256": "55d42d417ac880dfe884dadffe134c478ec73d486640781c7e02e7898d8cb2e5",
+            "contentSha256": "dea3be77f8abdb94a473bfefcbc0fc117d32098fb427c17348f1a797926ea12e"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-drops": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb",
+        "sha256": "e909c41739281c68bb4f3f68ac58699bdb7a799f3496cdf9a0370b90e03b69ed"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 1.1169,
+          "copperToDrill": 4.0592,
+          "maskToEdge": 1.1715,
+          "maskToDrill": 4.1134,
+          "maskToMountAperture": 3.7134,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 246.44,
+          "copperMm2": 293.29,
+          "copperCoveragePercent": 7.6
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.5979,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.653,
+          "maskToMountAperture": 0.253,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 725.76,
+          "copperMm2": 922.11,
+          "copperCoveragePercent": 23.9
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1534,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1270.88
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.984,
+          "goldOverlapIfMirrored": 0.1111,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9998
+        },
+        "back": {
+          "goldOverlap": 0.9891,
+          "goldOverlapIfMirrored": 0.1218,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {
+        "front": {
+          "expected": 18,
+          "found": 18,
+          "failed": []
+        },
+        "back": {
+          "expected": 18,
+          "found": 18,
+          "failed": []
+        }
+      },
+      "package": {
+        "file": "zudo-long-cat-drops-gerbers.zip",
+        "bytes": 447356,
+        "sha256": "e8cef53c378f304fed6747e0e0771a83b1460df8dc46fc35a24f68977456fbde",
+        "files": {
+          "zudo-long-cat-drops-B_Cu.gbr": {
+            "sha256": "7f48662244da029e834603502825d177b224aa66ab17e31dfc20d0ea8301854c",
+            "contentSha256": "b9f20e1bb05c366eae556f1f50dd138857d09431627b13a589ba9fbd06b5d261"
+          },
+          "zudo-long-cat-drops-B_Mask.gbr": {
+            "sha256": "6d615a72817d0064560172820e87bd929f95b0a81e19860e275f612695fa2f4d",
+            "contentSha256": "396f2732582dd1f96c7cf048eff7ddc8a45333064650e2a9709a2a121bdd6b16"
+          },
+          "zudo-long-cat-drops-Edge_Cuts.gbr": {
+            "sha256": "3c72e68525bda9486270e8d7566742ff96a31fa727fd7506a83cc87a45db4421",
+            "contentSha256": "22aefd021149cd47c5a1bda112017eaf8d5c35d87db3ec03aa9773ed5d158746"
+          },
+          "zudo-long-cat-drops-F_Cu.gbr": {
+            "sha256": "1a2a6a4ed89fe4ae4994a10bf39fbdf1c23850267b81b66075ab390a8dee9ddb",
+            "contentSha256": "a7026fefcea79d674324348da04137e4dedca1d5e83014e685e86bc958a09c56"
+          },
+          "zudo-long-cat-drops-F_Mask.gbr": {
+            "sha256": "761f939877904f26a6fb8644d9f8037a4a3fc01d838d02d47d8637cc43c42c3f",
+            "contentSha256": "d69d7111fb27f4c4e62909b69af2073ce2592f87082fe3a9f7950111c60e8762"
+          },
+          "zudo-long-cat-drops-F_Silkscreen.gbr": {
+            "sha256": "d33e3c0afdad80fd81573e85b26bcdddde0237adab8179d9b7cc75270ad89153",
+            "contentSha256": "a4a47999709e43ed3af3a5c7db8c067a09e4a073eb34df172f52a1d54b8e403b"
+          },
+          "zudo-long-cat-drops-NPTH.drl": {
+            "sha256": "926f9c14623b054d362eb40e3d4b0d2bda7827730687be9f88766f72b5a878de",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-drops-PTH.drl": {
+            "sha256": "2bfaf62c43ba40c16e549be69bed53c8bd0790b412d8b9f547b42d24fc5ee036",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-drops-job.gbrjob": {
+            "sha256": "2ff80cd9931339df0c250db04e7c81894943ea671d4ceab4452126317c96f99e",
+            "contentSha256": "f3629cf68c5183059c64dea5f0f3d8d792a7b31ecee93c59ce0e68c03a525c70"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-earth": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb",
+        "sha256": "19a424b2a320913091644563088f5e715a0602a98fe3e437ef214cae3a721ba3"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.3,
+          "copperToDrill": 0.5996,
+          "maskToEdge": 0.354,
+          "maskToDrill": 0.6541,
+          "maskToMountAperture": 0.2541,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 252.63,
+          "copperMm2": 299.4,
+          "copperCoveragePercent": 7.8
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.5979,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.6531,
+          "maskToMountAperture": 0.2531,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 747.15,
+          "copperMm2": 860.99,
+          "copperCoveragePercent": 22.3
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1535,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1252.42
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9753,
+          "goldOverlapIfMirrored": 0.1656,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9999
+        },
+        "back": {
+          "goldOverlap": 0.9705,
+          "goldOverlapIfMirrored": 0.2448,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {},
+      "package": {
+        "file": "zudo-long-cat-earth-gerbers.zip",
+        "bytes": 354764,
+        "sha256": "9be96b45455fc3788aa750c268319c0c8151a911ae57af0114c164f9fc4e2351",
+        "files": {
+          "zudo-long-cat-earth-B_Cu.gbr": {
+            "sha256": "fdaaa5206958ead0981f9f56fc3bf9d09954dbcea7182aab1d86dd5dbb19532e",
+            "contentSha256": "ff599d27cc6f49fff015db389f3656d288adfb5c1caf82d4393c860ddf04e6ab"
+          },
+          "zudo-long-cat-earth-B_Mask.gbr": {
+            "sha256": "76061ae7d29698b0cdb614dd1eac6afd4d25f9b937a33124fc2547c739bd95df",
+            "contentSha256": "f72ed3f36db72ca8e22755bbce51c2186df977b62311a9a50775d48eaa9ea3da"
+          },
+          "zudo-long-cat-earth-Edge_Cuts.gbr": {
+            "sha256": "b02333cd7d6f0cbd5c79d9a17fce91d8d35538f0f1e047d347b46ced29396486",
+            "contentSha256": "d6245322eb26a6f979e99a36479fd0c4995c8b1bdc0ae4c5306c394e97cb978e"
+          },
+          "zudo-long-cat-earth-F_Cu.gbr": {
+            "sha256": "b7334a26ab3cd4f306f609403fdaf1b38530cea8c41bd17fc8c685a228890c81",
+            "contentSha256": "ae9304479a81c90a026bed1028767323269527824e9e1440b67c84cea035c827"
+          },
+          "zudo-long-cat-earth-F_Mask.gbr": {
+            "sha256": "465130643f23f14302b5d340626daa4a321de9e90f591f908dc4d5cd8d0eca39",
+            "contentSha256": "06c26a7532d17d83475651cbd9a35f5c4ef0d9263bc3a6969a1ea90fed14bdf1"
+          },
+          "zudo-long-cat-earth-F_Silkscreen.gbr": {
+            "sha256": "944d3c13bec84f0171cdfc6e4fd732f7f3a85265d2cf1a69ba34acba7c1a5399",
+            "contentSha256": "51922133744557230fc52c625829de4076ea33780ec5d2001b2a619a13135665"
+          },
+          "zudo-long-cat-earth-NPTH.drl": {
+            "sha256": "b855fdbf769daaf9dc6e39ee6e91f40875d40cd53e9ace78cafd29c85f722371",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-earth-PTH.drl": {
+            "sha256": "8e3e8c88af8c782c3de8115b92e920f3c27477279cd3e36f0d78805fb2c1300a",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-earth-job.gbrjob": {
+            "sha256": "f43dc1e6c7167e996e725acb59f27c233b1b3d384c83d07145229c3bac62f721",
+            "contentSha256": "7e806640ef6a55b18536bc0642fc8af6d099da549602dc12a9a6cd3fa87ccc9a"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-stars": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb",
+        "sha256": "18736132320ae56f8f42139dc45bf2fa75861ffbee32ee82a06678311fd96678"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.3,
+          "copperToDrill": 0.598,
+          "maskToEdge": 0.354,
+          "maskToDrill": 0.653,
+          "maskToMountAperture": 0.253,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 215.06,
+          "copperMm2": 271.95,
+          "copperCoveragePercent": 7.1
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.5979,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.6533,
+          "maskToMountAperture": 0.2533,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 226.47,
+          "copperMm2": 290.7,
+          "copperCoveragePercent": 7.5
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1533,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5536,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1045.21
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9794,
+          "goldOverlapIfMirrored": 0.0418,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9882
+        },
+        "back": {
+          "goldOverlap": 0.9886,
+          "goldOverlapIfMirrored": 0.0464,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {
+        "front": {
+          "expected": 9,
+          "found": 9,
+          "failed": []
+        },
+        "back": {
+          "expected": 9,
+          "found": 9,
+          "failed": []
+        }
+      },
+      "package": {
+        "file": "zudo-long-cat-stars-gerbers.zip",
+        "bytes": 179487,
+        "sha256": "66a4159be85d56e609fa425a19c408672635c9b8d80ecfb99fbfc547cf6f80c6",
+        "files": {
+          "zudo-long-cat-stars-B_Cu.gbr": {
+            "sha256": "c9e05845281c7ded0abf912d662b728218afac50e2c2b57da3bd28420acaa5e3",
+            "contentSha256": "987c21277d4267a051ce1a1b684f7ce0cbff7de41208d91d82beadef5757fe70"
+          },
+          "zudo-long-cat-stars-B_Mask.gbr": {
+            "sha256": "0622034563a3a5fe6ac03c4ba730f89355b46df6ad79a936d2edda01928042d4",
+            "contentSha256": "a0186701d311b89867cb3ccfb90bab9add5b43b13cd670777e3fe1790fced3c9"
+          },
+          "zudo-long-cat-stars-Edge_Cuts.gbr": {
+            "sha256": "801fcd0084e602225ae39d92edb0a685a83c838fb8ebec285058b03deb429376",
+            "contentSha256": "7a653692a274fb031b8d658abbbd03a35cc660a4eb248792f475955420bffe61"
+          },
+          "zudo-long-cat-stars-F_Cu.gbr": {
+            "sha256": "da2d4cb79c1cdbbbf73d66b0bf90b255be6d796369061e444110b042b67e572d",
+            "contentSha256": "b991f8a8a974da9ee79b68cd592fc09460b344461bc86f7137ea6cc974ca888a"
+          },
+          "zudo-long-cat-stars-F_Mask.gbr": {
+            "sha256": "fed129a283d8af0460cb7358fbe0cdfc1d25c7e3d7b0ee871849fa564ac3bc32",
+            "contentSha256": "719c7a186869c7cde49a8996ecff0b9ef4c346fdeddc99d45028611abc25c220"
+          },
+          "zudo-long-cat-stars-F_Silkscreen.gbr": {
+            "sha256": "694c4d99beb8d99fbabd027dc23fceda48c69e1ed761edbb7075cc51ff50561c",
+            "contentSha256": "a699aecae0b6c5a4010e94c204292062cb4b4da97496cace5574534db9aaa38f"
+          },
+          "zudo-long-cat-stars-NPTH.drl": {
+            "sha256": "1be73c02068f07fdde0521f6e51c150a3ef44eb58bd3b70b5e825aa00c20db06",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-stars-PTH.drl": {
+            "sha256": "2471acdcfc2582e9a584f1548b2ec3236d586b00a382a89aa9928d2f868ad52f",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-stars-job.gbrjob": {
+            "sha256": "9067e9ee74e2ff632157efcac1a7680617116714720481a9b452713a6ade45df",
+            "contentSha256": "500419bfc22c199afd5f2b0b73c3b932c378b906aad9d48b94b3a3902b00409b"
+          }
+        }
+      }
+    },
+    "zudo-long-cat-crystal": {
+      "outcome": "pass",
+      "problems": [],
+      "board": {
+        "path": "panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb",
+        "sha256": "ab6b6b66d2a0fac42ce7bc15e6eda4c0e7324775a6fc4d69fc936dea011e4c8b"
+      },
+      "drc": {
+        "kicad": "10.0.8",
+        "violations": 0,
+        "unconnected": 0,
+        "ignoredChecks": [
+          "missing_courtyard"
+        ]
+      },
+      "outline": {
+        "closedRectangle": true,
+        "widthMm": 30.0,
+        "heightMm": 128.5
+      },
+      "drill": {
+        "npthSlots": [
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              6.62,
+              3.0
+            ],
+            "endMm": [
+              13.7,
+              3.0
+            ],
+            "overallMm": 10.28
+          },
+          {
+            "toolMm": 3.2,
+            "startMm": [
+              16.3,
+              125.5
+            ],
+            "endMm": [
+              23.38,
+              125.5
+            ],
+            "overallMm": 10.28
+          }
+        ],
+        "npthRoundHits": 0,
+        "pthHits": 0,
+        "matchesReferenceRecords": true
+      },
+      "measuredMm": {
+        "F": {
+          "copperToEdge": 0.8884,
+          "copperToDrill": 3.4029,
+          "maskToEdge": 0.9432,
+          "maskToDrill": 3.4576,
+          "maskToMountAperture": 3.0576,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 334.32,
+          "copperMm2": 410.92,
+          "copperCoveragePercent": 10.7
+        },
+        "B": {
+          "copperToEdge": 0.545,
+          "copperToDrill": 0.5979,
+          "maskToEdge": 0.6,
+          "maskToDrill": 0.6531,
+          "maskToMountAperture": 0.2531,
+          "goldWithoutCopperMarginMm2": 0.0,
+          "copperBelowMinimumWidthMm2": 0,
+          "copperGapBelowMinimumMm2": 0,
+          "goldBelowMinimumWidthMm2": 0,
+          "maskWebBelowMinimumMm2": 0,
+          "exposedGoldMm2": 1095.01,
+          "copperMm2": 1229.14,
+          "copperCoveragePercent": 31.9
+        },
+        "silk": {
+          "silkToMaskOpening": 0.1535,
+          "silkToEdge": 0.304,
+          "silkToDrill": 0.5538,
+          "silkBelowMinimumWidthMm2": 0,
+          "silkGapBelowMinimumMm2": 0,
+          "areaMm2": 1153.31
+        }
+      },
+      "approvedArtworkComparison": {
+        "front": {
+          "goldOverlap": 0.9842,
+          "goldOverlapIfMirrored": 0.07,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0,
+          "silkOverlap": 0.9999
+        },
+        "back": {
+          "goldOverlap": 0.9885,
+          "goldOverlapIfMirrored": 0.4885,
+          "goldAddedBeyondCorrectionsMm2": 0.0,
+          "goldLostBeyondCorrectionsMm2": 0.0
+        }
+      },
+      "decorativeRings": {},
+      "package": {
+        "file": "zudo-long-cat-crystal-gerbers.zip",
+        "bytes": 222664,
+        "sha256": "edcf0fd5292b6048785ac9a883b01a61207d80beed9a18bc817be707dc04f155",
+        "files": {
+          "zudo-long-cat-crystal-B_Cu.gbr": {
+            "sha256": "70b217f5cc4c2d625f628e09b288bee342c35f9d44e21ad06fa253d01a4fec92",
+            "contentSha256": "eb8a956088881e00fa9dee71b798e79efdd68ae529e5c974bb4d5d7e1a3dae11"
+          },
+          "zudo-long-cat-crystal-B_Mask.gbr": {
+            "sha256": "4fae0a413d5610cb1cb4dacc51077d606cf2edcfff98b2aeed3dc6a26c146176",
+            "contentSha256": "6395772b58eb21d24e28b18d5bff5aa848772b62b992f8eb804692277c9a79d7"
+          },
+          "zudo-long-cat-crystal-Edge_Cuts.gbr": {
+            "sha256": "e28bb3b85746056cde7eaa6368e9efae7c887f020957251574a1be91c2084d38",
+            "contentSha256": "3dd890720467c1944a207ca1ceb897e1a124c0a27fb0164e3002649e7d5a7498"
+          },
+          "zudo-long-cat-crystal-F_Cu.gbr": {
+            "sha256": "a43d6f35fd32b252163fa947b304d6650555e3fe44362d4defcdde83023b2083",
+            "contentSha256": "b067f220fc8cc8a4bf746edaf81dd2a3bf2e002c9723417265c5a3e05f92eaa8"
+          },
+          "zudo-long-cat-crystal-F_Mask.gbr": {
+            "sha256": "5601992e61e8daa4d5ac28583bee606e1644947ad8e1bdbc1942dc913152bbfc",
+            "contentSha256": "cbfd33a433cb72365719e4da829b781653e407de1171391db3d23a403caa440e"
+          },
+          "zudo-long-cat-crystal-F_Silkscreen.gbr": {
+            "sha256": "349a26fe1340d216fd99c8d403e76597b490867a1afc4218e3120c3aba4b5d5c",
+            "contentSha256": "c89738597b5d2a76942c94035e09b61dd740c4f6afa4cf7d3b223347f6361b70"
+          },
+          "zudo-long-cat-crystal-NPTH.drl": {
+            "sha256": "1be73c02068f07fdde0521f6e51c150a3ef44eb58bd3b70b5e825aa00c20db06",
+            "contentSha256": "8996e725665e14a32b78cd04f94c21f4a34adb2dd1734ca4633c3627625c2dbe"
+          },
+          "zudo-long-cat-crystal-PTH.drl": {
+            "sha256": "2471acdcfc2582e9a584f1548b2ec3236d586b00a382a89aa9928d2f868ad52f",
+            "contentSha256": "a30ccb8114ad08ca9c188947c0f3238274f07a6307827cdaf0dcaba3aecbc5f6"
+          },
+          "zudo-long-cat-crystal-job.gbrjob": {
+            "sha256": "b2aabadb68c38cf1f952c1bff2b6f82fac0d6184c8ebe4ff4f3fa7109e2a7cd1",
+            "contentSha256": "37fe10e3a879ecdfe0ee77cb8c59cc8aeacd82b514f9276824208887a1ac865b"
+          }
+        }
+      }
+    }
+  }
+}
