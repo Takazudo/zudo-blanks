@@ -24,6 +24,7 @@ from svg_regions import polygons
 
 REPO = ROOT.parents[1]
 REFERENCE = REPO / "panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb"
+SLOT_FOOTPRINT = ROOT / "footprints/zudo-long-cat.pretty/rail-slot-10.28x3.2-tight-mask.kicad_mod"
 NAMESPACE = uuid.UUID("6b0c5a5e-5d0b-5f43-9a38-0a7c9f2f6c01")
 SEAM = 0.02  # overlap between split pieces, so no hairline appears between them
 STACKUP = '''		(stackup
@@ -103,6 +104,19 @@ def emit(geometry, layer, seed):
     return blocks, drift
 
 
+def slot_footprint(match):
+    """The series slot at the position of the native one: same drill, tight mask opening."""
+    position = re.search(r"\n\t\t(\(at [^)]*\))\n", match[0])[1]
+    body = SLOT_FOOTPRINT.read_text().replace("(footprint \"", "(footprint \"zudo-long-cat:", 1)
+    body = re.sub(r'\t\((version|generator|generator_version) [^\n]*\n', "", body)
+    lines = body.rstrip().splitlines()
+    at = lines.index('\t(layer "F.Cu")') + 1
+    lines[at:at] = [f'\t(uuid "{uuid.uuid5(NAMESPACE, position)}")', f"\t{position}"]
+    # Item ids must differ between the two copies.
+    text = re.sub(r'\(uuid "([^"]+)"\)', lambda m: f'(uuid "{uuid.uuid5(NAMESPACE, position + m[1])}")', "\n".join(lines))
+    return "\n".join("\t" + line for line in text.splitlines()) + "\n"
+
+
 def reference_header(name):
     """Native board text up to the artwork, minus the User.1 drawing guides."""
     text = REFERENCE.read_text()
@@ -110,6 +124,9 @@ def reference_header(name):
     text, n = guides.subn("", text)
     if n != 4:
         raise ValueError(f"Expected four reference guides, found {n}")
+    text, n = re.subn(r'\t\(footprint "zudo-blanks:.*?\n\t\)\n', slot_footprint, text, flags=re.S)
+    if n != 2:
+        raise ValueError(f"Expected two reference slots, found {n}")
     text = text.replace("\t(setup\n", "\t(setup\n" + STACKUP, 1)
     text = re.sub(r'\(uuid "([^"]+)"\)', lambda m: f'(uuid "{uuid.uuid5(NAMESPACE, name + m[1])}")', text)
     tail = "\t(embedded_fonts no)\n)"
@@ -124,11 +141,8 @@ def project(name):
     settings = data["board"]["design_settings"]
     settings["rules"].update(min_clearance=0.0, min_copper_edge_clearance=0.30, min_hole_clearance=0.30,
                              min_silk_clearance=0.15, min_track_width=0.25, solder_mask_to_copper_clearance=0.0)
-    # Every check is an error. The single inherited exception is the courtyard
-    # check: the shared slot footprint has none, and it must not be changed here.
     for key in settings["rule_severities"]:
         settings["rule_severities"][key] = "error"
-    settings["rule_severities"]["missing_courtyard"] = "ignore"
     data["meta"]["filename"] = name + ".kicad_pro"
     return json.dumps(data, indent=2) + "\n"
 
@@ -155,7 +169,7 @@ def build(product):
     text, counts, drift = build_text(product, front, back)
     (directory / f"{name}.kicad_pcb").write_text(text)
     (directory / f"{name}.kicad_pro").write_text(project(name))
-    shutil.copyfile(ROOT / "reference/fp-lib-table", directory / "fp-lib-table")
+    shutil.copyfile(ROOT / "footprints/fp-lib-table", directory / "fp-lib-table")
     return name, {"front": front.log, "back": back.log, "polygons": counts, "serializationDriftMm2": drift}
 
 

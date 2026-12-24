@@ -7,9 +7,12 @@ only; results go to manufacturing/adapted/.
 """
 from __future__ import annotations
 
+import json
 import math
 import re
 from pathlib import Path
+
+from svg_regions import BLACK, GOLD
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -19,6 +22,9 @@ SCALE = BOARD_W / 350            # mm per artwork unit
 TOP = 40.0                       # units added above the approved frame
 HEIGHT = BOARD_H / SCALE         # 1499.1667 units
 BOTTOM = HEIGHT - TOP            # lower edge in approved coordinates
+SLOT_SIZE = (10.28, 3.2)          # mm, overall
+SLOTS = {"front": ((10.16, 3.0), (19.84, 125.5)), "back": ((19.84, 3.0), (10.16, 125.5))}
+TRIM = json.loads((ROOT / "manufacturing/policy.json").read_text())["trimMm"]
 REAR_MARGIN = 7.0                # rear artwork border of the approved proof
 
 STAR = ("M0 -24 Q2.5 -3 21 0 Q2.5 3 0 24 Q-2.5 3 -21 0 Q-2.5 -3 0 -24Z")
@@ -197,11 +203,43 @@ def crystal_back(e):
 EDITS = {f"{name}_{face}": globals()[f"{name}_{face}"] for name in PRODUCTS for face in ("front", "back")}
 
 
-def adapted(name, face):
+def trim(edit, face):
+    """Gold slot outlines and top and bottom borders, sized as on Fault Line layer 1.
+
+    Each starts with a black shape that keeps the artwork clear of the new gold.
+    """
+    mm = lambda v: v / SCALE
+    t = TRIM
+
+    def bar(x, y, w, h, colour, radius=0):
+        corner = f' rx="{mm(radius):.4f}"' if radius else ""
+        return f'<rect x="{mm(x):.4f}" y="{mm(y) - TOP:.4f}" width="{mm(w):.4f}" height="{mm(h):.4f}"{corner} fill="{colour}"/>'
+
+    def around(centre, grow, colour):
+        w, h = SLOT_SIZE[0] + 2 * grow, SLOT_SIZE[1] + 2 * grow
+        return bar(centre[0] - w / 2, centre[1] - h / 2, w, h, colour, h / 2)
+
+    ring_in, ring_out = t["slotGap"], t["slotGap"] + t["slotRing"]
+    band = t["borderInset"] + t["borderWidth"] + t["artGap"]
+    border = BOARD_W - 2 * t["borderInset"]
+    shapes = [bar(0, 0, BOARD_W, band, BLACK), bar(0, BOARD_H - band, BOARD_W, band, BLACK)]
+    shapes += [around(c, ring_out + t["artGap"], BLACK) for c in SLOTS[face]]
+    shapes += [bar(t["borderInset"], y, border, t["borderWidth"], GOLD)
+               for y in (t["borderInset"], BOARD_H - t["borderInset"] - t["borderWidth"])]
+    shapes += [around(c, ring_out, GOLD) for c in SLOTS[face]] + [around(c, ring_in, BLACK) for c in SLOTS[face]]
+    head, _, tail = edit.text.rpartition("</svg>")
+    edit.text = head + "".join(shapes) + "</svg>" + tail
+    edit.log.append("Gold outline added around both rail slots, and a gold border along the top and bottom edges. "
+                    "Artwork stops 0.28 mm before them.")
+
+
+def adapted(name, face, with_trim=True):
     source = (ROOT / f"artwork/zudo-long-cat-{name}/{face}.svg").read_text()
     edit = Edit(source)
     frame(edit, face)
     EDITS[f"{name}_{face}"](edit)
+    if with_trim:
+        trim(edit, face)
     return edit.text, edit.log
 
 

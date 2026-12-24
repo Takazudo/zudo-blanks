@@ -34,6 +34,8 @@ All seven boards share the same outline, slots and finish.
 | Gold | ENIG on copper, exposed through the solder mask on the same face |
 | Silkscreen | White on the front; none on the back |
 
+Both faces have a 0.35 mm gold outline around each slot and a 0.32 mm gold border along the top and bottom edges, sized as on [Fault Line](./fault-line.mdx) layer 1. The slots keep the shared drill size but use a series footprint whose mask opening is no larger than the slot.
+
 The slots are at the top left and bottom right of the front. Turning the panel over left to right moves them to the top right and bottom left, with the top still up. The black circles inside gold rings are solder mask, not holes.
 
 ## Files
@@ -57,8 +59,6 @@ Local KiCad DRC and independent checks of the exported Gerber and drill files pa
 - **Supplier acceptance.** Decorative ENIG widths, narrow mask webs, 1:1 mask data and artwork registration need confirmation, as does leaving out thieving or balancing copper. The [manufacturing policy](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/manufacturing/policy.json) lists the questions.
 - **Sample inspection.** No manufactured board has been inspected.
 - **Physical fit.** No board has been tested in a 6HP rack space.
-
-A narrow ring of bare laminate is visible around each slot, mostly under the screw head. The shared slot footprint opens the solder mask 0.4 mm beyond the slot, and artwork copper stays outside that strip. Other panels with this footprint look the same.
 
 ## Previews
 

@@ -25,7 +25,7 @@ from shapely.ops import unary_union
 
 from adapt import BOARD_H, BOARD_W, PRODUCTS, ROOT, SCALE, TOP
 from cam import drill_records, read_drill, read_gerber, read_outline
-from fabricate import POLICY, SLOTS, apertures, closed, drills, grow, mirror, opened
+from fabricate import POLICY, closed, drills, grow, mirror, opened, trim_gold, trim_zone
 from svg_regions import BLACK, EMPTY, GOLD, WHITE, polygons, resolve_svg
 
 REPO = ROOT.parents[1]
@@ -125,8 +125,8 @@ def approved_regions(product, face):
 
 
 def split_mounts(mask, face_or_board):
-    """Separate the two inherited footprint apertures from decorative openings."""
-    zone = grow(apertures(face_or_board), 0.05)
+    """Separate the two slot openings from decorative openings."""
+    zone = grow(drills(face_or_board), 0.05)
     mounts = [p for p in mask.geoms if zone.covers(p)]
     decor = [p for p in mask.geoms if not zone.covers(p)]
     return MultiPolygon(mounts), MultiPolygon(decor)
@@ -146,7 +146,7 @@ def check(args):
     ignored = sorted(c["key"] for c in drc.get("ignored_checks", []))
     kinds = [v["type"] for v in drc["violations"]] + [v["type"] for v in drc["unconnected_items"]]
     need(not kinds, f"DRC: {kinds}")
-    need(set(ignored) <= {"missing_courtyard"}, f"DRC ignored checks: {ignored}")
+    need(not ignored, f"DRC ignored checks: {ignored}")
     text = (REPO / f"panels/art-{name}/{name}.kicad_pcb").read_text()
     for token in ("(via", "(segment", "(arc", "(zone", "(gr_text", "(net "):
         need(token not in text, f"Unexpected board item {token}")
@@ -171,16 +171,15 @@ def check(args):
         need(empty.is_empty and not count, f"{layer} is not empty")
 
     holes = drills("front")
-    mount = apertures("front")
     measured = {}
     for side in "FB":
         copper = geometry[f"{side}.Cu"]
         mounts, decor = split_mounts(geometry[f"{side}.Mask"], "front")
-        need(len(mounts.geoms) == 2 and mounts.symmetric_difference(mount).area < 0.02, f"{side} mounting apertures")
+        need(len(mounts.geoms) == 2 and mounts.symmetric_difference(holes).area < 0.02, f"{side} slot openings")
         edge = box(0, 0, BOARD_W, BOARD_H).exterior
         m = {
             "copperToEdge": gap(copper, edge), "copperToDrill": gap(copper, holes),
-            "maskToEdge": gap(decor, edge), "maskToDrill": gap(decor, holes), "maskToMountAperture": gap(decor, mount),
+            "maskToEdge": gap(decor, edge), "maskToDrill": gap(decor, holes),
             "goldWithoutCopperMarginMm2": round(decor.difference(grow(copper, -(RULE["copperUnderMaskMargin"] - TOL))).area, 5),
             "copperBelowMinimumWidthMm2": residue(copper, RULE["minimumCopperWidth"], "width"),
             "copperGapBelowMinimumMm2": residue(copper, RULE["minimumSeparateCopperGap"], "gap"),
@@ -191,8 +190,7 @@ def check(args):
         }
         measured[side] = m
         for key, rule in (("copperToEdge", "copperToEdgeOrDrill"), ("copperToDrill", "copperToEdgeOrDrill"),
-                          ("maskToEdge", "decorativeMaskToEdgeOrDrill"), ("maskToDrill", "decorativeMaskToEdgeOrDrill"),
-                          ("maskToMountAperture", "decorativeMaskToMountingAperture")):
+                          ("maskToEdge", "decorativeMaskToEdgeOrDrill"), ("maskToDrill", "decorativeMaskToSlotOpening")):
             need(m[key] >= RULE[rule] - TOL, f"{side} {key} {m[key]}")
         for key in [k for k in m if "Below" in k or "Without" in k]:
             need(m[key] <= 0.001, f"{side} {key} {m[key]}")
@@ -210,6 +208,17 @@ def check(args):
     band = box(0, TOP * SCALE + 0.7, BOARD_W, (TOP + 1290) * SCALE)
     seen = {"front": split_mounts(geometry["F.Mask"], "front")[1],
             "back": mirror(split_mounts(geometry["B.Mask"], "front")[1])}
+    trim_record = {}
+    for face in ("front", "back"):
+        want, zone = trim_gold(face), grow(trim_zone(face), -0.02)
+        have = seen[face].intersection(zone)
+        # The only extra gold allowed is the filled wedge where outline and border meet.
+        extra = grow(polygons(have.difference(grow(want, 0.003))), -0.13).area
+        missing = want.difference(grow(have, 0.003)).area
+        trim_record[face] = {"goldMm2": round(have.area, 2), "missingMm2": round(missing, 4), "extraMm2": round(extra, 4)}
+        # Border ends lose about 0.025 mm2 in all, because their corners are rounded to the minimum width.
+        need(missing < 0.03 and extra < 0.01, f"{face} slot outlines and borders {trim_record[face]}")
+    seen = {face: polygons(g.difference(trim_zone(face))) for face, g in seen.items()}
     copper_seen = {"front": geometry["F.Cu"], "back": mirror(geometry["B.Cu"])}
     orientation, rings = {}, {}
     for face in ("front", "back"):
@@ -218,14 +227,14 @@ def check(args):
         o = {"goldOverlap": round(similarity(want, have), 4),
              "goldOverlapIfMirrored": round(similarity(want, mirror(have)), 4)}
         extra = grow(polygons(have.difference(want)), -0.13)
-        lost = grow(polygons(want.difference(have).intersection(box(0.36, 0, BOARD_W - 0.36, BOARD_H)).difference(grow(apertures(face), 0.27))), -0.13)
+        lost = grow(polygons(want.difference(have).intersection(box(0.36, 0, BOARD_W - 0.36, BOARD_H)).difference(grow(trim_zone(face), 0.02))), -0.13)
         o["goldAddedBeyondCorrectionsMm2"] = round(extra.area, 4)
         o["goldLostBeyondCorrectionsMm2"] = round(lost.area, 4)
         if face == "front":
             seen_silk = silk.intersection(band)
             changed = {"silkAddedBeyondCorrectionsMm2": seen_silk.difference(white),
                        "silkLostBeyondCorrectionsMm2": white.intersection(band).difference(silk).intersection(
-                           box(0.36, 0, BOARD_W - 0.36, BOARD_H)).difference(grow(apertures(face), 0.17))}
+                           box(0.36, 0, BOARD_W - 0.36, BOARD_H)).difference(grow(trim_zone(face), 0.02))}
             for key, delta in changed.items():
                 # Anything wider than the 0.15 mm silkscreen limit counts.
                 o[key] = round(grow(polygons(delta), -0.08).area, 4)
@@ -262,7 +271,7 @@ def check(args):
         "outline": {"closedRectangle": bool(rectangle), "widthMm": BOARD_W, "heightMm": BOARD_H},
         "drill": {"npthSlots": [{"toolMm": t, "startMm": a, "endMm": b, "overallMm": round(b[0] - a[0] + t, 3)} for t, a, b in slots],
                   "npthRoundHits": len(hits), "pthHits": len(pth_slots) + len(pth_hits), "matchesReferenceRecords": same},
-        "measuredMm": measured, "approvedArtworkComparison": orientation, "decorativeRings": rings,
+        "measuredMm": measured, "approvedArtworkComparison": orientation, "decorativeRings": rings, "slotOutlinesAndBorders": trim_record,
         "package": {"file": archive.name, "bytes": archive.stat().st_size, "sha256": sha(archive),
                     "files": {f.name: {"sha256": sha(f), "contentSha256": content_sha(f)} for f in sorted(files)}},
     }

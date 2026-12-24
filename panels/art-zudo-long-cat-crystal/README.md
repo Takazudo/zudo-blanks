@@ -10,8 +10,8 @@ One reversible 3U 6HP blank panel. Either face can be mounted outward.
 ## Files
 
 - `zudo-long-cat-crystal.kicad_pcb`: native board. Generated; do not edit artwork by hand.
-- `zudo-long-cat-crystal.kicad_pro`: project rules. Every DRC check is an error except the courtyard check, because the shared slot footprint has no courtyard.
-- `fp-lib-table`: resolves the shared footprint from `footprints/kicad/zudo-blanks.pretty`.
+- `zudo-long-cat-crystal.kicad_pro`: project rules. Every DRC check is an error.
+- `fp-lib-table`: resolves the series slot footprint from `artwork-resources/zudo-long-cat/footprints`.
 
 ## Mechanical data
 
@@ -22,6 +22,7 @@ One reversible 3U 6HP blank panel. Either face can be mounted outward.
 ## Finish
 
 - Black solder mask on both sides, ENIG, white silkscreen on the front only.
+- Both faces have a gold outline around each slot and a gold border along the top and bottom edges.
 - Gold is a solder mask opening over copper on the same face. Black circles inside gold rings are solder mask, not holes.
 - The back artwork is stored reflected left to right once, as KiCad and Gerber expect.
 

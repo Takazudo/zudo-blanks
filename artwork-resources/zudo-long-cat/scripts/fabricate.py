@@ -13,12 +13,11 @@ from shapely.affinity import affine_transform
 from shapely.geometry import LineString, MultiPolygon, box
 from shapely.ops import unary_union
 
-from adapt import BOARD_H, BOARD_W, ROOT, SCALE, TOP, adapted
+from adapt import BOARD_H, BOARD_W, ROOT, SCALE, SLOT_SIZE, SLOTS, TOP, TRIM, adapted
 from svg_regions import EMPTY, polygons, resolve_svg
 
 POLICY = json.loads((ROOT / "manufacturing/policy.json").read_text())
 RULE, GEN = POLICY["rulesMm"], POLICY["generationMm"]
-SLOTS = {"front": ((10.16, 3.0), (19.84, 125.5)), "back": ((19.84, 3.0), (10.16, 125.5))}
 SEGS = 24
 
 
@@ -28,11 +27,22 @@ def slot(center, length, height):
 
 
 def drills(face):
-    return unary_union([slot(c, 10.28, 3.2) for c in SLOTS[face]])
+    return unary_union([slot(c, *SLOT_SIZE) for c in SLOTS[face]])
 
 
-def apertures(face):
-    return unary_union([slot(c, 11.08, 4.0) for c in SLOTS[face]])
+def trim_gold(face):
+    """The intended slot outlines and edge borders in the viewed face."""
+    ring = grow(drills(face), TRIM["slotGap"] + TRIM["slotRing"]).difference(grow(drills(face), TRIM["slotGap"]))
+    inset, width = TRIM["borderInset"], TRIM["borderWidth"]
+    return polygons(unary_union([ring] + [box(inset, y, BOARD_W - inset, y + width)
+                                          for y in (inset, BOARD_H - inset - width)]))
+
+
+def trim_zone(face):
+    """Everything the trim replaces: its gold plus the black gap next to the artwork."""
+    band = TRIM["borderInset"] + TRIM["borderWidth"] + TRIM["artGap"]
+    return polygons(unary_union([grow(drills(face), TRIM["slotGap"] + TRIM["slotRing"] + TRIM["artGap"]),
+                                 box(0, 0, BOARD_W, band), box(0, BOARD_H - band, BOARD_W, BOARD_H)]))
 
 
 def grow(g, d):
@@ -144,13 +154,14 @@ def settle(region, allowed, width, gap, join_separate=False):
     raise ValueError(f"Width and gap limits did not settle: {[p.bounds for p in pits + necks][:3]}")
 
 
-def drop_crumbs(region, art):
-    """Drop specks that a mount or edge cut off a larger shape. Whole small art stays."""
+def drop_crumbs(region, art, zone):
+    """Drop specks that a slot outline, border or edge cut off a larger shape. Whole small art stays."""
     tree = shapely.STRtree(list(art.geoms))
     kept, dropped = [], []
     for part in region.geoms:
         parent = max((art.geoms[i].area for i in tree.query(part, predicate="intersects")), default=0)
-        (dropped if part.area < 0.2 and part.area < 0.5 * parent else kept).append(part)
+        limit = 0.35 if part.intersects(zone) else 0.2
+        (dropped if part.area < limit and part.area < 0.5 * parent else kept).append(part)
     return MultiPolygon(kept), [[round(v, 2) for v in p.bounds] for p in dropped]
 
 
@@ -177,12 +188,18 @@ def build_face(name, face):
     white, gold, resolver = resolve_svg(svg, GEN["raisedStrokeWidth"] / SCALE)
     to_mm = lambda g: polygons(affine_transform(g, [SCALE, 0, 0, SCALE, 0, TOP * SCALE]))
     white, gold = to_mm(white), to_mm(gold)
+    uncut = to_mm(resolve_svg(adapted(name, face, with_trim=False)[0], GEN["raisedStrokeWidth"] / SCALE)[1])
     extra = GEN["clearanceExtra"]
-    mount = apertures(face)
+    holes = drills(face)
     allowed = polygons(frame(RULE["decorativeMaskToEdgeOrDrill"] + extra).difference(
-        grow(mount, RULE["decorativeMaskToMountingAperture"] + extra)))
-    visible, mask, gold_notes = settle(gold, allowed, width, width)
-    mask, crumbs = drop_crumbs(mask, gold)
+        grow(holes, RULE["decorativeMaskToEdgeOrDrill"] + extra)))
+    # Outlines and borders are settled on their own, so corrections to nearby
+    # artwork can never dent them.
+    zone = trim_zone(face)
+    edging_kept, edging, _ = settle(trim_gold(face), allowed, width, width)
+    visible, art, gold_notes = settle(gold, polygons(allowed.difference(zone)), width, width)
+    art, crumbs = drop_crumbs(art, uncut, grow(zone, 0.1))
+    visible, mask = polygons(visible.union(edging_kept)), polygons(art.union(edging))
     mask = tidy(mask)
 
     margin = GEN["copperMargin"]
@@ -195,7 +212,7 @@ def build_face(name, face):
 
     if face == "front":
         silk_room = polygons(frame(RULE["silkToEdge"] + extra).difference(
-            grow(mount, RULE["silkToMaskOpening"] + extra)).difference(grow(mask, RULE["silkToMaskOpening"] + extra)))
+            grow(holes, RULE["silkToEdge"] + extra)).difference(grow(mask, RULE["silkToMaskOpening"] + extra)))
         silk_kept, silk, silk_notes = settle(white, silk_room, GEN["silkWidth"], GEN["silkWidth"])
         silk = tidy(silk)
         silk_log = {**silk_notes, "removedBelowMinimumWidth": parts_log(polygons(white.intersection(silk_room)), silk_kept, 0.002),
@@ -213,7 +230,7 @@ def build_face(name, face):
         "layout": layout,
         "goldStrokesRaisedToMinimum": {"toMm": GEN["raisedStrokeWidth"], "countByOriginalWidthMm": dict(sorted(raised.items()))},
         "taperedRaysGivenConstantCore": len(resolver.rays),
-        "goldTrimmedAtEdgesAndMounts": parts_log(gold, clipped, 0.01),
+        "goldTrimmedAtEdgesAndSlots": parts_log(polygons(uncut.difference(trim_gold(face))), polygons(clipped.difference(trim_gold(face))), 0.01),
         "goldRemovedBelowMinimumWidth": parts_log(clipped, visible, 0.002),
         "blackGapsClosedBelowMinimumWeb": parts_log(mask, visible, 0.002),
         **gold_notes,

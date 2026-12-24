@@ -14,10 +14,10 @@ import shapely
 from shapely.affinity import scale
 from shapely.geometry import MultiPolygon, Point, box
 
-from adapt import BOARD_H, BOARD_W, PRODUCTS, ROOT
+from adapt import BOARD_H, BOARD_W, PRODUCTS, ROOT, SLOTS
 from build_boards import build_text, without_holes
 from cam import drill_records
-from fabricate import RULE, SLOTS, apertures, build_face, drills, separate, settle
+from fabricate import RULE, build_face, drills, grow, separate, settle, trim_gold, trim_zone
 from svg_regions import BLACK, GOLD, WHITE, resolve_svg
 
 REPO = ROOT.parents[1]
@@ -156,6 +156,21 @@ class Boards(unittest.TestCase):
                 self.assertGreater(right, 0.8, f"{name} {layer}")
                 self.assertGreater(right, wrong + 0.2, f"{name} {layer}")
 
+    def test_trim_is_complete_and_clear_of_the_artwork(self):
+        for (name, face), result in self.faces.items():
+            gold = trim_gold(face)
+            self.assertLess(gold.difference(result.mask.buffer(0.003)).area, 0.03, (name, face))
+            art = result.mask.difference(grow(trim_zone(face), -0.02))
+            self.assertGreaterEqual(art.distance(gold), 0.25, (name, face))
+            self.assertGreaterEqual(result.silk.distance(gold) if face == "front" else 1, 0.25, name)
+
+    def test_series_footprint_keeps_the_native_drill(self):
+        ours = (ROOT / "footprints/zudo-long-cat.pretty/rail-slot-10.28x3.2-tight-mask.kicad_mod").read_text()
+        native = (REPO / "footprints/kicad/zudo-blanks.pretty/modular-3M-screw-hole-size2-alumi-0604.kicad_mod").read_text()
+        drill = re.compile(r"\(at 0 0 90\)|\(drill oval [^)]*\)")
+        self.assertEqual(drill.findall(ours), drill.findall(native))
+        self.assertIn("(size 3.2 10.28)", ours)
+
     def test_no_long_channel_is_filled(self):
         # Small corner fills are expected. A drawn dividing line must stay open.
         for key, face in self.faces.items():
@@ -165,16 +180,16 @@ class Boards(unittest.TestCase):
     def test_layer_limits(self):
         edge = box(0, 0, BOARD_W, BOARD_H).exterior
         for key, face in self.faces.items():
-            holes, mounts = drills(key[1]), apertures(key[1])
+            holes = drills(key[1])
             self.assertGreaterEqual(face.copper.distance(edge), RULE["copperToEdgeOrDrill"] - 1e-3, key)
             self.assertGreaterEqual(face.copper.distance(holes), RULE["copperToEdgeOrDrill"] - 1e-3, key)
-            self.assertGreaterEqual(face.mask.distance(mounts), RULE["decorativeMaskToMountingAperture"] - 1e-3, key)
+            self.assertGreaterEqual(face.mask.distance(holes), RULE["decorativeMaskToSlotOpening"] - 1e-3, key)
             self.assertLess(face.mask.buffer(RULE["copperUnderMaskMargin"]).difference(face.copper).area, 1e-3, key)
             if key[1] == "back":
                 self.assertTrue(face.silk.is_empty)
             else:
                 self.assertGreaterEqual(face.silk.distance(face.mask), RULE["silkToMaskOpening"] - 1e-3, key)
-                self.assertGreaterEqual(face.silk.distance(mounts), RULE["silkToMaskOpening"] - 1e-3, key)
+                self.assertGreaterEqual(face.silk.distance(holes), RULE["silkToEdge"] - 1e-3, key)
 
 
 class Records(unittest.TestCase):
@@ -204,7 +219,7 @@ class Records(unittest.TestCase):
             self.assertEqual({p.name for p in folder.iterdir() if p.suffix not in (".kicad_prl", ".lck")},
                              {f"zudo-long-cat-{name}.kicad_pcb", f"zudo-long-cat-{name}.kicad_pro", "fp-lib-table", "README.md"})
             rules = json.loads((folder / f"zudo-long-cat-{name}.kicad_pro").read_text())["board"]["design_settings"]
-            self.assertEqual([k for k, v in rules["rule_severities"].items() if v != "error"], ["missing_courtyard"])
+            self.assertEqual([k for k, v in rules["rule_severities"].items() if v != "error"], [])
             self.assertEqual(rules.get("drc_exclusions", []), [])
 
 

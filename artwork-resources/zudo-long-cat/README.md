@@ -21,6 +21,7 @@ native projects are `panels/art-zudo-long-cat-*`.
 | `manufacturing/policy.json` | Local limits for this series and the factory figures they were checked against |
 | `manufacturing/adapted/` | The approved SVGs extended to the full board height |
 | `manufacturing/adaptations.json` | Every correction, per board and face, with position and area |
+| `footprints/` | Series slot footprint and the library table copied to each project |
 | `scripts/` | Generator, verifier, comparison sheets and tests |
 | `validation/` | `verification.json`, comparison sheets and detail crops |
 | `packages/` | One Gerber and drill ZIP per board, with an index and checksums |
@@ -57,7 +58,8 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
 3. `fabricate.py` applies the limits in the policy. Only features below a limit
    move. Separate gold shapes are trimmed apart, never joined.
 4. `build_boards.py` writes native polygons. Outline, slots and stack-up header
-   come from `panels/alumi-blanks-v1-3U-6hp`, never from artwork.
+   come from `panels/alumi-blanks-v1-3U-6hp`, never from artwork. Only the mask
+   opening of the slots differs.
 5. The back is reflected left to right once, in `fabricate.mirror`.
 
 ## Visible changes from the approved art
@@ -68,7 +70,8 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
   dot or quartz in the lower band.
 - Rear corner circles marked display-only in the archive are removed. So is one
   star at the extreme top of the Screw back, where the rail slot sits.
-- Artwork stops around each slot and at the board edge.
+- Both slots have a gold outline and the top and bottom edges have a gold border,
+  on both faces. Artwork stops 0.28 mm before them, and at the side edges.
 - Gold strokes thinner than 0.262 mm are raised to that width. Tapered rays keep
   their length with a constant-width core, so their tips are blunt.
 - Black gaps under 0.25 mm inside a single gold shape are filled. This rounds
@@ -82,12 +85,24 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
   browsers draw them as a hairline, but the approved picture does not show them.
   They are left out of the board and of the "Approved art" column in the sheets.
 
-## Known appearance limit
+## Slot outlines and edge borders
 
-The shared slot footprint opens the solder mask 0.4 mm beyond each slot. Artwork
-copper stays outside that strip, so it cannot cover it with gold.
-A narrow ring of bare laminate is therefore visible around each slot, mostly
-under the screw head. The comparison sheets show it in green. Existing panels with this footprint behave the same.
+The sizes come from layer 1 of `panels/art-fault-line`:
+
+| Item | Size |
+| --- | --- |
+| Slot outline | 0.35 mm gold ring, after a 0.355 mm black gap around the slot |
+| Edge border | 0.32 mm gold line, 0.39 mm from the top and bottom edges |
+
+The outline meets the border next to each slot, as on Fault Line. Copper stays
+0.30 mm from every routed edge, so no board limit was relaxed.
+
+The shared slot footprint opens the solder mask 0.4 mm beyond the slot, where the
+black gap has to be. The boards therefore use
+`footprints/zudo-long-cat.pretty/rail-slot-10.28x3.2-tight-mask`. It has the same
+position and drill as the shared footprint, and a mask opening equal to the slot.
+The archive in `reference/mounting.json` still records the original 11.08 x 4.0 mm
+opening.
 
 ## Open outside this repository
 

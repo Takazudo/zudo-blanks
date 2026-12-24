@@ -10,14 +10,13 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-from adapt import BOARD_H, BOARD_W, HEIGHT, PRODUCTS, ROOT, SCALE, TOP, adapted
-from fabricate import SLOTS
+from adapt import BOARD_H, BOARD_W, HEIGHT, PRODUCTS, ROOT, SCALE, SLOT_SIZE, SLOTS, TOP, adapted
 from svg_regions import BLACK, GOLD, WHITE
 
 PX = 4  # rendered pixels per artwork unit; sheets are reduced from this
 STAGES = ("approved", "adapted", "cam")
 TITLES = {"approved": "Approved art", "adapted": "Manufacturing adaptation", "cam": "Actual CAM"}
-NOTE = "CAM colours: gold = exposed copper, grey = slot, green rim = bare laminate in the mount aperture"
+NOTE = "CAM colours: gold = exposed copper, grey = slot"
 PAPER, INK = "#f4f1ea", "#24262b"
 CROPS = {  # face, centre in approved units, width in units
     "eyes": ("front", (177, 160), 130), "paw left": ("front", (70, 190), 130), "paw right": ("front", (280, 205), 130),
@@ -86,7 +85,7 @@ def render_check(work, product, face, dropped):
     edge = round(0.40 * unit)
     draw.rectangle((0, 0, w - 1, h - 1), outline=0, width=edge)
     for x, y in SLOTS[face]:
-        half_w, half_h = 11.08 / 2 + 0.3, 4.0 / 2 + 0.3
+        half_w, half_h = SLOT_SIZE[0] / 2 + 0.3, SLOT_SIZE[1] / 2 + 0.3
         draw.rounded_rectangle([v * unit for v in (x - half_w, y - half_h, x + half_w, y + half_h)], half_h * unit, fill=0)
     for bounds in dropped:
         draw.rectangle([v * unit + d for v, d in zip(bounds, (-3, -3, 3, 3))], fill=0)
