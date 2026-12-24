@@ -14,7 +14,7 @@ The site lives in `doc/`, native boards in `panels/`, and frozen visual geometry
 
 - Derive inventory from every top-level panel directory and every native board;
   classify primary, alternative, fabrication and test inputs. Archived copies are
-  evidence, not additional designs. Keep a small curated mapping to the 19 family
+  evidence, not additional designs. Keep a small curated mapping to the family
   pages and preserve widths/revisions as table rows with stable anchors.
 - Cards lead to internal documentation. Link exact repository sources secondarily.
   Use README/native facts for labels and status; nominal HP names are not measured
@@ -38,7 +38,9 @@ The site lives in `doc/`, native boards in `panels/`, and frozen visual geometry
 2. Run `cd doc && pnpm check:content` to check dynamic inventory and output drift.
    Fast metadata/content work must not require KiCad or macOS `sips`. Regenerate
    committed native preview images separately only when affected board sources
-   actually change, with the renderer's documented dependencies.
+   actually change, with the renderer's documented dependencies. A family with
+   `"faces": ["front", "back"]` in the mapping gets a preview of each face from
+   `doc/scripts/two_sided_preview.py`, which runs on Linux and macOS.
 3. Keep frozen viewer geometry unchanged unless separately authorized. Bundle the
    existing pinned dependencies locally (`npm ci --prefix
    artwork-resources/pcb-art/preview-source` from repository root). The canonical

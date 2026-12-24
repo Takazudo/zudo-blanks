@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import struct
 import subprocess
 import tempfile
 from pathlib import Path
@@ -99,6 +100,16 @@ def family_for(name: str, families: list[dict]) -> str:
     return "panels/" + matches[0]["slug"]
 
 
+def is_two_sided(record: dict) -> bool:
+    return "backPreview" in record
+
+
+def png_size(data: bytes) -> tuple[int, int]:
+    if data[:8] != b"\x89PNG\r\n\x1a\n":
+        raise ValueError("Not a PNG")
+    return struct.unpack(">II", data[16:24])
+
+
 def board_role(board: Path) -> str:
     parts = board.relative_to(PANELS).parts
     if "alternatives" in parts:
@@ -125,10 +136,28 @@ def inventory() -> list[dict]:
         if not boards:
             raise ValueError(f"No native boards in {directory}")
         name = directory.name
-        records.append({"directory": name, "family": family_for(name, families),
-                        "preview": f"assets/panels/{name}.png",
+        family = family_for(name, families)
+        back = {}
+        if any("panels/" + entry["slug"] == family and "back" in entry.get("faces", []) for entry in families):
+            if len(boards) != 1:
+                raise ValueError(f"A two-sided preview needs exactly one native board: {name}")
+            back = {"backPreview": f"assets/panels/{name}-back.png"}
+        records.append({"directory": name, "family": family,
+                        "preview": f"assets/panels/{name}.png", **back,
                         "boards": [{"path": str(board.relative_to(ROOT)), "role": board_role(board), "sha256": hashlib.sha256(board.read_bytes()).hexdigest()} for board in boards]})
     return records
+
+
+def preview_markup(record: dict) -> list[str]:
+    name = record["directory"]
+    if not is_two_sided(record):
+        return [f'<img class="design-preview" src="/{record["preview"]}" alt="Native KiCad preview of {name}" loading="lazy" />']
+    lines = ['<div class="face-previews">']
+    for face, key in (("Front", "preview"), ("Back", "backPreview")):
+        width, height = png_size((SITE / "public" / record[key]).read_bytes())
+        lines += ["<figure>", f'<img src="/{record[key]}" alt="{face} of {name}, rendered from the native KiCad board" width="{width}" height="{height}" loading="lazy" />',
+                  f"<figcaption>{face}</figcaption>", "</figure>"]
+    return lines + ["</div>"]
 
 
 def block(records: list[dict]) -> str:
@@ -143,7 +172,7 @@ def block(records: list[dict]) -> str:
     for record in records:
         name = record["directory"]
         lines += [f'<h3 id="{name}">{name}</h3>', "",
-                  f'<img class="design-preview" src="/{record["preview"]}" alt="Native KiCad preview of {name}" loading="lazy" />', "",
+                  *preview_markup(record), "",
                   f'[Project directory]({GITHUB}{name})', "", "| Native file | Role |", "| --- | --- |"]
         for board in record["boards"]:
             lines.append(f'| [{Path(board["path"]).name}](https://github.com/Takazudo/zudo-blanks/blob/main/{board["path"]}) | {board["role"]} |')
@@ -153,7 +182,7 @@ def block(records: list[dict]) -> str:
 
 def catalog(records: list[dict]) -> str:
     families = json.loads((SITE / "data/panel-pages.json").read_text())
-    lines = [START, "", f'{len(records)} panel directories contain {sum(len(r["boards"]) for r in records)} native board files. The 19 family pages preserve every width, revision and alternative. Fabrication sheets and test inputs are counted as files, not additional designs. Frozen archive copies are outside this inventory.', "", '<div class="panel-grid">']
+    lines = [START, "", f'{len(records)} panel directories contain {sum(len(r["boards"]) for r in records)} native board files. The {len(families)} family pages preserve every width, revision and alternative. Fabrication sheets and test inputs are counted as files, not additional designs. Frozen archive copies are outside this inventory.', "", '<div class="panel-grid">']
     for family in families:
         members = [r for r in records if r["family"] == "panels/" + family["slug"]]
         representative = members[0]
@@ -180,31 +209,39 @@ def generated_outputs(records: list[dict]) -> dict[Path, str]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check metadata/page drift without writing")
-    parser.add_argument("--images", action="store_true", help="Explicitly run native image generation (KiCad, Pillow, sips)")
+    parser.add_argument("--images", action="store_true", help="Explicitly run native image generation (KiCad and Pillow; Chromium for two-sided families, sips for the others)")
     parser.add_argument("--kicad-cli", default="kicad-cli")
     parser.add_argument("--only", nargs="*", help="Select preview directories; requires --images")
     args = parser.parse_args()
     if args.only is not None and not args.images:
         parser.error("--only requires --images; metadata always covers all directories")
     records = inventory()
-    outputs = generated_outputs(records)
-    drift = [str(path.relative_to(ROOT)) for path, content in outputs.items() if not path.exists() or path.read_text() != content]
-    if args.check:
-        if args.images:
-            parser.error("--check and --images cannot be combined")
-        if drift:
-            raise SystemExit("Generated output drift: " + ", ".join(drift))
-    else:
-        for path, content in outputs.items():
-            path.write_text(content)
+    if args.check and args.images:
+        parser.error("--check and --images cannot be combined")
+    # Images come first: two-sided page markup records their pixel size.
     if args.images:
         selected = set(args.only) if args.only is not None else {r["directory"] for r in records}
         unknown = selected - {r["directory"] for r in records}
         if unknown:
             raise SystemExit(f"Unknown panel directories: {sorted(unknown)}")
+        two_sided = {r["directory"]: (SITE / "public" / r["preview"], SITE / "public" / r["backPreview"])
+                     for r in records if is_two_sided(r)}
         for name in sorted(selected):
+            if name in two_sided:
+                from two_sided_preview import render_faces
+                front, back = two_sided[name]
+                render_faces(boards_for(PANELS / name)[0], args.kicad_cli, front, back)
+                continue
             image = panel_preview(name, boards_for(PANELS / name), args.kicad_cli)
             image.save(PREVIEWS / f"{name}.png", optimize=True)
+    outputs = generated_outputs(records)
+    drift = [str(path.relative_to(ROOT)) for path, content in outputs.items() if not path.exists() or path.read_text() != content]
+    if args.check:
+        if drift:
+            raise SystemExit("Generated output drift: " + ", ".join(drift))
+    else:
+        for path, content in outputs.items():
+            path.write_text(content)
     print(f"Metadata {'checked' if args.check else 'generated'}: {len(records)} directories, {sum(len(r['boards']) for r in records)} native files")
 
 
