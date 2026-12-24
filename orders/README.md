@@ -1,7 +1,7 @@
 # Orders
 
 Every factory order has one folder here: `<YYYY-MM-DD>--<name>/`. The folder holds
-the exact files sent to the factory. Editable boards stay in `panels/`, and artwork
+the exact files sent, or prepared to be sent, to the factory. Editable boards stay in `panels/`, and artwork
 and generators stay in `artwork-resources/`.
 
 | Folder | Status | Contents |
@@ -14,7 +14,8 @@ Strip Mine was ordered before this layout existed. Its files stay in its own pro
 
 ## Rules
 
-- The date is the reported order date. A prepared order uses its preparation date
+- The date is the reported order date. The aluminum folder uses its commit date,
+  because no order date was recorded. A prepared order uses its preparation date
   and keeps that folder name afterwards.
 - `README.md` states the status, the settings and what is not known.
 - New orders keep factory ZIPs in `gerbers/`, one per cart line, with `order.json`

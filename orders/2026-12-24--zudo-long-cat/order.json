@@ -22,7 +22,8 @@
     "markOnPcb": "Remove Mark",
     "confirmProductionFile": true,
     "assembly": false,
-    "stencil": false
+    "stencil": false,
+    "remark": "Both faces are artwork. Please do not add any marks, order numbers or copper thieving, and do not change the mask openings. Front silkscreen only, no silkscreen on the back."
   },
   "lines": [
     {

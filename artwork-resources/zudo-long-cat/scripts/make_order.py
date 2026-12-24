@@ -22,6 +22,8 @@ SETTINGS = {
     "deliveryFormat": "Single PCB", "thicknessMm": 1.6, "colour": "Black", "silkscreen": "White",
     "surfaceFinish": "ENIG", "goldThickness": "1U\"", "outerCopperWeightOz": 1, "markOnPcb": "Remove Mark",
     "confirmProductionFile": True, "assembly": False, "stencil": False,
+    "remark": "Both faces are artwork. Please do not add any marks, order numbers or copper thieving, and do not change "
+              "the mask openings. Front silkscreen only, no silkscreen on the back.",
 }
 
 
