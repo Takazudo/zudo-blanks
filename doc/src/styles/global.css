@@ -50,6 +50,29 @@
   margin-block: 1rem;
 }
 
+.face-previews {
+  display: flex;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.face-previews figure {
+  flex: 0 1 16.25rem;
+  min-width: 0;
+  margin: 0;
+}
+
+.face-previews img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.face-previews figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
 .viewer-frame {
   display: block;
   width: 100%;

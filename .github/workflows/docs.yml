@@ -40,3 +40,4 @@ jobs:
         run: |
           python3 -m pip install -r scripts/art-order/requirements.txt
           python3 artwork-resources/pcb-art/manufacturing/verify_ordered.py
+          for sums in orders/*/SHA256SUMS; do (cd "$(dirname "$sums")" && sha256sum --check --quiet SHA256SUMS); done

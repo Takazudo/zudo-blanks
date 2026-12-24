@@ -15,7 +15,7 @@ from verify_ordered import DEFAULT, verify_ordered
 
 class CompletedOrderTests(unittest.TestCase):
     def test_exporters_reject_completed_storage_before_writing(self):
-        target = ROOT / 'order-packages/never-generated'
+        target = ROOT / 'orders/never-generated'
         self.assertFalse(target.exists())
         with self.assertRaisesRegex(ValueError, 'cannot be generation outputs'):
             run(SimpleNamespace(output=target))

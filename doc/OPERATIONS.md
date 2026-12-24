@@ -66,7 +66,7 @@ are a baseline, and later legitimate revisions stay in the same continuity.
 Keep the helper until a published fix passes the same original-date and
 History/Compare checks. No manufacturing data depends on this metadata.
 
-`check:accessories` walks `_3dp/` separately from the 19 panel families. Supported
+`check:accessories` walks `_3dp/` separately from the panel families. Supported
 printable/model extensions are `.3mf`, `.stl`, `.step`, `.stp`, and `.fcstd`.
 Each such file needs an entry in the `models` map in `scripts/stage_viewers.mjs`
 or a non-empty exclusion reason. The mapped M3 spacer project is copied unchanged

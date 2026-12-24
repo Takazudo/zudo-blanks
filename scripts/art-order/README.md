@@ -1,8 +1,8 @@
 # Four-series order tools and completed archive
 
-The canonical completed order is [order-packages/four-art-series/ordered](../../order-packages/four-art-series/ordered/README.md). The owner reported completion on 2026-10-10 JST, accepting choice B: compact grouped lowers, red6+4, 25 stacks each of Coral Vault, Fault Line, Kumiko Void wide and Spider Nest. Its 13 order ZIPs and unchanged native/CAM evidence are committed in ordinary Git.
+The canonical completed order is [orders/2026-10-10--four-art-series](../../orders/2026-10-10--four-art-series/README.md). The owner reported completion on 2026-10-10 JST, accepting choice B: compact grouped lowers, red6+4, 25 stacks each of Coral Vault, Fault Line, Kumiko Void wide and Spider Nest. Its 13 order ZIPs and unchanged native/CAM evidence are committed in ordinary Git.
 
-Source/generation material stays in `panels/` and `artwork-resources/pcb-art/`; completed deliverables stay in `order-packages/`. `panels/art-grouped-lowers` and the existing manufacturing policy/records are historical five-series sources, including Woven Maze. Strip Mine is a separate already ordered project and remains untouched.
+Source/generation material stays in `panels/` and `artwork-resources/pcb-art/`; completed deliverables stay in `orders/`. `panels/art-grouped-lowers` and the existing manufacturing policy/records are historical five-series sources, including Woven Maze. Strip Mine is a separate already ordered project and remains untouched.
 
 ## Verify the completed archive
 
@@ -31,7 +31,7 @@ ART_ORDER_PYTHON=/tmp/art-order-venv/bin/python \
   --variant split-red --output /tmp/four-art-series-development
 ```
 
-Use a fresh empty output directory under `/tmp` or the ignored `artwork-resources/pcb-art/generated/` tree. The default is `split-red`; explicit `all`, `individual` and `grouped` modes retain historical comparison support. Their outputs are disposable candidates and must not be retained as canonical completed deliverables. The profile-aware lower builder also defaults to split-red; legacy no-profile generation retains its historical default. Never point generation at `order-packages/`.
+Use a fresh empty output directory under `/tmp` or the ignored `artwork-resources/pcb-art/generated/` tree. The default is `split-red`; explicit `all`, `individual` and `grouped` modes retain historical comparison support. Their outputs are disposable candidates and must not be retained as canonical completed deliverables. The profile-aware lower builder also defaults to split-red; legacy no-profile generation retains its historical default. Never point generation at `orders/`.
 
 The workflow runs focused regressions and frozen archive verification on pull requests. Manual dispatch optionally generates a fresh split-red bundle and uploads it for three days when `upload_bundle` is enabled. No workflow pushes files, replaces the archive, deploys or purchases anything. Exact source/head/base/run identity is recorded. Failure diagnostics expire after three days. Use an exact run/artifact, never an unspecified latest artifact:
 

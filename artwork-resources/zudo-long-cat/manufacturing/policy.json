@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "decisionId": "long-cat-fabrication-2026-12-24",
+  "status": "local design rules; supplier acceptance pending",
+  "material": {
+    "substrate": "FR-4", "thicknessMm": 1.6, "copperLayers": 2, "copperOz": 1,
+    "solderMask": "black, both sides", "finish": "ENIG", "frontSilkscreen": "white",
+    "rearSilkscreen": false, "solderPaste": false, "platedHoles": false, "decorativeHoles": false
+  },
+  "rulesMm": {
+    "copperToEdgeOrDrill": 0.30,
+    "decorativeMaskToEdgeOrDrill": 0.35,
+    "decorativeMaskToSlotOpening": 0.35,
+    "copperUnderMaskMargin": 0.05,
+    "minimumCopperWidth": 0.25,
+    "minimumSeparateCopperGap": 0.25,
+    "minimumVisibleGoldWidth": 0.25,
+    "minimumMaskWeb": 0.25,
+    "minimumSilkWidth": 0.15,
+    "minimumSilkGap": 0.15,
+    "silkToMaskOpening": 0.15,
+    "silkToEdge": 0.30
+  },
+  "generationMm": {
+    "note": "Construction values sit slightly above the rules so that 1 um serialization and arc flattening never fall below them.",
+    "featureWidth": 0.256, "raisedStrokeWidth": 0.262, "silkWidth": 0.156, "clearanceExtra": 0.004, "copperMargin": 0.055,
+    "simplify": 0.001, "grid": 0.0001
+  },
+  "trimMm": {
+    "source": "Measured from panels/art-fault-line/13-fault-line-L01-black-enig-art.kicad_pcb",
+    "slotGap": 0.355, "slotRing": 0.35, "borderInset": 0.39, "borderWidth": 0.32, "artGap": 0.28
+  },
+  "toleranceMm": 0.002,
+  "targetKind": "Every value in rulesMm is a conservative local target, not a manufacturer guarantee.",
+  "factory": {
+    "name": "JLCPCB",
+    "checkedOn": "2026-12-24",
+    "source": "https://jlcpcb.com/capabilities/Capab",
+    "publishedMm": {
+      "silkscreenLineWidthMin": 0.15, "padToSilkscreen": 0.15,
+      "maskOpeningToTrace": 0.09, "blackMaskBridge1oz": 0.13,
+      "traceWidthSpacing1oz": 0.10, "copperToRoutedEdge": 0.20,
+      "nonPlatedSlotWidthMin": 1.0, "hatchedGridWidthAndSpacing": 0.25,
+      "cncOutlineTolerance": 0.20
+    },
+    "openQuestions": [
+      "The page publishes no rule for decorative exposed-copper width; 0.25 mm follows its hatched-grid figure.",
+      "Confirm that mask data is used 1:1. An automatic expansion above 0.05 mm per side would expose laminate beside the gold.",
+      "Confirm that narrow black mask webs and isolated mask dots inside gold rings are kept.",
+      "Confirm mask and silkscreen registration for artwork; none is guaranteed on the page.",
+      "Front and rear copper coverage differ per board; confirm that no thieving or balancing copper is added."
+    ]
+  }
+}

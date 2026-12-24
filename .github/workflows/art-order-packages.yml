@@ -15,7 +15,7 @@ on:
       - 'scripts/art-order/**'
       - 'doc/src/content/docs/manufacturing/**'
       - 'doc/src/content/docs/guides/assembly/**'
-      - 'order-packages/four-art-series/**'
+      - 'orders/**'
       - '.github/workflows/art-order-packages.yml'
   workflow_dispatch:
     inputs:

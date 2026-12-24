@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared",
+  "preparedOn": "2026-12-24",
+  "supplier": "JLCPCB",
+  "quantityBasis": "Proposal: the quantity of every line in the previous order. The owner confirms it before ordering.",
+  "settings": {
+    "baseMaterial": "FR-4",
+    "layers": 2,
+    "dimensionsMm": [
+      30.0,
+      128.5
+    ],
+    "differentDesigns": 1,
+    "deliveryFormat": "Single PCB",
+    "thicknessMm": 1.6,
+    "colour": "Black",
+    "silkscreen": "White",
+    "surfaceFinish": "ENIG",
+    "goldThickness": "1U\"",
+    "outerCopperWeightOz": 1,
+    "markOnPcb": "Remove Mark",
+    "confirmProductionFile": true,
+    "assembly": false,
+    "stencil": false,
+    "remark": "Both faces are artwork. Please do not add any marks, order numbers or copper thieving, and do not change the mask openings. Front silkscreen only, no silkscreen on the back."
+  },
+  "lines": [
+    {
+      "design": "zudo-long-cat-god",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-god-gerbers.zip",
+      "gerbersSha256": "c31d78d62b70701e6ae7e2d90e634e5358922efefa6ac4dadda9cbab3d62a043",
+      "preview": "previews/zudo-long-cat-god.png",
+      "board": "panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb",
+      "boardSha256": "e2b72dd9ebb8f79d9e9c6b8718226563a1b222a46f91981164158edc4ab9dd69"
+    },
+    {
+      "design": "zudo-long-cat-screw",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-screw-gerbers.zip",
+      "gerbersSha256": "422cc6c0b6d5e2eabd679a43335284c3984dd7d643ae4ead84c2288b65cdefdf",
+      "preview": "previews/zudo-long-cat-screw.png",
+      "board": "panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb",
+      "boardSha256": "9e90e5ef8664209e97b9d6a8b9e775faf02b209a834d871adcadf9c6d6cd070a"
+    },
+    {
+      "design": "zudo-long-cat-uneri",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-uneri-gerbers.zip",
+      "gerbersSha256": "0a7136dcb89e181c0532dd3d696bd7b3b390c97d546277d4bb3cedd53fd94db4",
+      "preview": "previews/zudo-long-cat-uneri.png",
+      "board": "panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb",
+      "boardSha256": "3cce937460684fce5839c297c1d1d7a0fbbce7c401919dcb5cec74578bf2ca46"
+    },
+    {
+      "design": "zudo-long-cat-drops",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-drops-gerbers.zip",
+      "gerbersSha256": "841948bf77f64df9c661c29bfd88546d0138bd765996a0bd85c191fe9333769f",
+      "preview": "previews/zudo-long-cat-drops.png",
+      "board": "panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb",
+      "boardSha256": "643a3e8cdee1586b59c86073660e2ab81151cc1b2fbc08704961d9966816c41c"
+    },
+    {
+      "design": "zudo-long-cat-earth",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-earth-gerbers.zip",
+      "gerbersSha256": "8338f9fba30031ee304b17bb7d6bac05b20fc277d5d24d0edec4114030419f51",
+      "preview": "previews/zudo-long-cat-earth.png",
+      "board": "panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb",
+      "boardSha256": "04c69b9de012bb564ff2c94f5a0c7cc73801c31f917457af0301593155f37f98"
+    },
+    {
+      "design": "zudo-long-cat-stars",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-stars-gerbers.zip",
+      "gerbersSha256": "bfc684dc65a20018f10569ca8ccf54fd89357defe270fbb2d81aef360147b726",
+      "preview": "previews/zudo-long-cat-stars.png",
+      "board": "panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb",
+      "boardSha256": "0dedc61c31719c5abfa7e65d3ea630e92e3c946e6f74eb3911ddbafcd3614a09"
+    },
+    {
+      "design": "zudo-long-cat-crystal",
+      "quantity": 25,
+      "gerbers": "gerbers/zudo-long-cat-crystal-gerbers.zip",
+      "gerbersSha256": "ca7e1730e20756f247a4d81933af17116ed7c9bd92ed17cf3ca052e2439bac04",
+      "preview": "previews/zudo-long-cat-crystal.png",
+      "board": "panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb",
+      "boardSha256": "8614bbe4fd63f7fb058820c3f9ce11e4043f543fcf28fe9a96161d61a2e8464c"
+    }
+  ]
+}
