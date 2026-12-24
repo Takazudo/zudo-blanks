@@ -1,0 +1,4941 @@
+{
+  "zudo-long-cat-crystal": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Lower body continued along its own tangent to the new bottom edge.",
+        "One quartz and one star of the existing kind added in the new lower band."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.064": 1,
+          "0.085": 3,
+          "0.098": 1,
+          "0.108": 1,
+          "0.118": 1,
+          "0.183": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 0,
+        "totalAreaMm2": 0,
+        "largest": []
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 25,
+        "totalAreaMm2": 0.3002,
+        "largest": [
+          {
+            "areaMm2": 0.02,
+            "boundsMm": [
+              12.56,
+              34.61,
+              12.82,
+              34.91
+            ]
+          },
+          {
+            "areaMm2": 0.0194,
+            "boundsMm": [
+              12.34,
+              35.73,
+              12.59,
+              36.02
+            ]
+          },
+          {
+            "areaMm2": 0.0189,
+            "boundsMm": [
+              12.08,
+              37.07,
+              12.33,
+              37.36
+            ]
+          },
+          {
+            "areaMm2": 0.0129,
+            "boundsMm": [
+              9.41,
+              60.99,
+              9.62,
+              61.22
+            ]
+          },
+          {
+            "areaMm2": 0.0128,
+            "boundsMm": [
+              9.35,
+              61.96,
+              9.56,
+              62.2
+            ]
+          },
+          {
+            "areaMm2": 0.0127,
+            "boundsMm": [
+              9.29,
+              63.14,
+              9.5,
+              63.38
+            ]
+          },
+          {
+            "areaMm2": 0.0126,
+            "boundsMm": [
+              20.04,
+              90.13,
+              20.24,
+              90.36
+            ]
+          },
+          {
+            "areaMm2": 0.0124,
+            "boundsMm": [
+              19.99,
+              88.96,
+              20.19,
+              89.19
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 76,
+        "totalAreaMm2": 2.2622,
+        "largest": [
+          {
+            "areaMm2": 0.0819,
+            "boundsMm": [
+              23.5,
+              53.35,
+              25.03,
+              55.38
+            ]
+          },
+          {
+            "areaMm2": 0.0818,
+            "boundsMm": [
+              4.8,
+              31.41,
+              5.5,
+              33.27
+            ]
+          },
+          {
+            "areaMm2": 0.0818,
+            "boundsMm": [
+              3.53,
+              110.33,
+              4.22,
+              112.23
+            ]
+          },
+          {
+            "areaMm2": 0.0812,
+            "boundsMm": [
+              2.54,
+              57.54,
+              3.16,
+              59.33
+            ]
+          },
+          {
+            "areaMm2": 0.0812,
+            "boundsMm": [
+              24.42,
+              84.03,
+              25.62,
+              85.5
+            ]
+          },
+          {
+            "areaMm2": 0.0811,
+            "boundsMm": [
+              3.19,
+              123.71,
+              4.48,
+              125.22
+            ]
+          },
+          {
+            "areaMm2": 0.0785,
+            "boundsMm": [
+              4.8,
+              88.7,
+              6.01,
+              90.39
+            ]
+          },
+          {
+            "areaMm2": 0.0746,
+            "boundsMm": [
+              22.95,
+              47.21,
+              24.04,
+              49.53
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 7,
+        "totalAreaMm2": 0.0691,
+        "largest": [
+          {
+            "areaMm2": 0.003,
+            "boundsMm": [
+              20.05,
+              89.68,
+              27.03,
+              93.76
+            ]
+          },
+          {
+            "areaMm2": 0.0028,
+            "boundsMm": [
+              2.9,
+              62.65,
+              9.52,
+              66.54
+            ]
+          },
+          {
+            "areaMm2": 0.0027,
+            "boundsMm": [
+              3.15,
+              93.46,
+              9.61,
+              97.62
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              3.04,
+              92.36,
+              9.51,
+              96.52
+            ]
+          },
+          {
+            "areaMm2": 0.0025,
+            "boundsMm": [
+              20.53,
+              66.3,
+              26.83,
+              70.36
+            ]
+          },
+          {
+            "areaMm2": 0.0022,
+            "boundsMm": [
+              4.31,
+              63.62,
+              9.47,
+              66.66
+            ]
+          },
+          {
+            "areaMm2": 0.0021,
+            "boundsMm": [
+              20.1,
+              90.65,
+              25.18,
+              93.62
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 1.536,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 12,
+          "totalAreaMm2": 0.101,
+          "largest": [
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0077,
+              "boundsMm": [
+                22.54,
+                44.51,
+                22.69,
+                44.7
+              ]
+            },
+            {
+              "areaMm2": 0.0053,
+              "boundsMm": [
+                19.34,
+                78.53,
+                19.46,
+                78.69
+              ]
+            },
+            {
+              "areaMm2": 0.0051,
+              "boundsMm": [
+                9.58,
+                74.0,
+                9.71,
+                74.15
+              ]
+            },
+            {
+              "areaMm2": 0.005,
+              "boundsMm": [
+                10.81,
+                105.98,
+                10.93,
+                106.13
+              ]
+            },
+            {
+              "areaMm2": 0.0047,
+              "boundsMm": [
+                20.24,
+                101.3,
+                20.37,
+                101.44
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 15,
+          "totalAreaMm2": 0.0452,
+          "largest": [
+            {
+              "areaMm2": 0.0163,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0023,
+              "boundsMm": [
+                21.6,
+                44.74,
+                22.65,
+                51.53
+              ]
+            },
+            {
+              "areaMm2": 0.0016,
+              "boundsMm": [
+                21.03,
+                51.59,
+                21.59,
+                55.96
+              ]
+            },
+            {
+              "areaMm2": 0.0014,
+              "boundsMm": [
+                8.91,
+                13.46,
+                11.06,
+                16.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                19.43,
+                79.84,
+                19.44,
+                82.25
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                14.59,
+                17.99,
+                15.75,
+                18.83
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 334.32,
+      "copperAreaMm2": 410.92,
+      "silkAreaMm2": 1153.31
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "The existing quartz rows at the top and bottom become fully visible."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {}
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 4,
+        "totalAreaMm2": 40.3105,
+        "largest": [
+          {
+            "areaMm2": 15.8232,
+            "boundsMm": [
+              8.6,
+              121.61,
+              14.2,
+              127.75
+            ]
+          },
+          {
+            "areaMm2": 11.3373,
+            "boundsMm": [
+              14.05,
+              0.75,
+              17.89,
+              6.59
+            ]
+          },
+          {
+            "areaMm2": 9.5763,
+            "boundsMm": [
+              19.66,
+              0.75,
+              25.26,
+              6.59
+            ]
+          },
+          {
+            "areaMm2": 3.5737,
+            "boundsMm": [
+              3.35,
+              121.61,
+              6.83,
+              127.75
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 101,
+        "totalAreaMm2": 2.7817,
+        "largest": [
+          {
+            "areaMm2": 0.3377,
+            "boundsMm": [
+              15.59,
+              0.6,
+              17.89,
+              0.85
+            ]
+          },
+          {
+            "areaMm2": 0.3102,
+            "boundsMm": [
+              8.6,
+              127.75,
+              10.72,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.1129,
+            "boundsMm": [
+              13.9,
+              2.25,
+              14.16,
+              3.14
+            ]
+          },
+          {
+            "areaMm2": 0.0983,
+            "boundsMm": [
+              29.15,
+              24.61,
+              29.4,
+              25.37
+            ]
+          },
+          {
+            "areaMm2": 0.0983,
+            "boundsMm": [
+              29.15,
+              52.72,
+              29.4,
+              53.48
+            ]
+          },
+          {
+            "areaMm2": 0.0983,
+            "boundsMm": [
+              29.15,
+              80.84,
+              29.4,
+              81.6
+            ]
+          },
+          {
+            "areaMm2": 0.0983,
+            "boundsMm": [
+              29.15,
+              108.95,
+              29.4,
+              109.71
+            ]
+          },
+          {
+            "areaMm2": 0.0973,
+            "boundsMm": [
+              13.6,
+              127.7,
+              14.2,
+              127.9
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 225,
+        "totalAreaMm2": 7.7581,
+        "largest": [
+          {
+            "areaMm2": 0.1106,
+            "boundsMm": [
+              27.8,
+              31.63,
+              29.33,
+              34.02
+            ]
+          },
+          {
+            "areaMm2": 0.1103,
+            "boundsMm": [
+              27.8,
+              115.97,
+              29.33,
+              118.37
+            ]
+          },
+          {
+            "areaMm2": 0.1103,
+            "boundsMm": [
+              27.8,
+              87.86,
+              29.33,
+              90.25
+            ]
+          },
+          {
+            "areaMm2": 0.1103,
+            "boundsMm": [
+              27.8,
+              3.52,
+              29.33,
+              5.91
+            ]
+          },
+          {
+            "areaMm2": 0.0849,
+            "boundsMm": [
+              27.77,
+              109.07,
+              29.31,
+              111.65
+            ]
+          },
+          {
+            "areaMm2": 0.0848,
+            "boundsMm": [
+              27.77,
+              24.73,
+              29.31,
+              27.31
+            ]
+          },
+          {
+            "areaMm2": 0.0848,
+            "boundsMm": [
+              27.77,
+              80.96,
+              29.31,
+              83.54
+            ]
+          },
+          {
+            "areaMm2": 0.0848,
+            "boundsMm": [
+              27.77,
+              52.84,
+              29.31,
+              55.43
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 8,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 12,
+        "totalAreaMm2": 0.1446,
+        "largest": [
+          {
+            "areaMm2": 0.0027,
+            "boundsMm": [
+              1.23,
+              37.14,
+              6.75,
+              45.85
+            ]
+          },
+          {
+            "areaMm2": 0.0027,
+            "boundsMm": [
+              1.23,
+              65.25,
+              6.83,
+              73.97
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              8.6,
+              9.03,
+              14.2,
+              13.04
+            ]
+          },
+          {
+            "areaMm2": 0.0025,
+            "boundsMm": [
+              13.91,
+              0.6,
+              15.71,
+              2.38
+            ]
+          },
+          {
+            "areaMm2": 0.0023,
+            "boundsMm": [
+              0.6,
+              3.75,
+              3.04,
+              7.16
+            ]
+          },
+          {
+            "areaMm2": 0.0022,
+            "boundsMm": [
+              20.86,
+              5.25,
+              24.07,
+              7.6
+            ]
+          },
+          {
+            "areaMm2": 0.0022,
+            "boundsMm": [
+              1.23,
+              121.48,
+              4.2,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0021,
+            "boundsMm": [
+              23.43,
+              93.37,
+              26.4,
+              97.14
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 4.887,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 1095.01,
+      "copperAreaMm2": 1229.14,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 60,
+      "F.Mask": 58,
+      "F.SilkS": 13,
+      "B.Cu": 146,
+      "B.Mask": 146
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 0.003558,
+      "F.Mask": 0.00383,
+      "F.SilkS": 0.000164,
+      "B.Cu": 0.016447,
+      "B.Mask": 0.015826
+    }
+  },
+  "zudo-long-cat-drops": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Lower body continued along its own tangent to the new bottom edge.",
+        "One star and one dot added in the new lower band."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.108": 2,
+          "0.139": 1,
+          "0.149": 1,
+          "0.154": 1,
+          "0.162": 2,
+          "0.183": 1,
+          "0.193": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 0,
+        "totalAreaMm2": 0,
+        "largest": []
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 32,
+        "totalAreaMm2": 0.2639,
+        "largest": [
+          {
+            "areaMm2": 0.0199,
+            "boundsMm": [
+              10.91,
+              35.83,
+              11.2,
+              36.1
+            ]
+          },
+          {
+            "areaMm2": 0.0168,
+            "boundsMm": [
+              11.96,
+              33.83,
+              12.29,
+              34.07
+            ]
+          },
+          {
+            "areaMm2": 0.0147,
+            "boundsMm": [
+              11.17,
+              92.52,
+              11.42,
+              92.76
+            ]
+          },
+          {
+            "areaMm2": 0.0141,
+            "boundsMm": [
+              26.93,
+              40.29,
+              27.14,
+              41.53
+            ]
+          },
+          {
+            "areaMm2": 0.0141,
+            "boundsMm": [
+              26.93,
+              68.57,
+              27.14,
+              70.59
+            ]
+          },
+          {
+            "areaMm2": 0.0141,
+            "boundsMm": [
+              26.93,
+              97.03,
+              27.14,
+              98.28
+            ]
+          },
+          {
+            "areaMm2": 0.0137,
+            "boundsMm": [
+              11.97,
+              90.59,
+              12.21,
+              91.01
+            ]
+          },
+          {
+            "areaMm2": 0.0085,
+            "boundsMm": [
+              2.95,
+              40.45,
+              3.48,
+              40.81
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 51,
+        "totalAreaMm2": 0.3424,
+        "largest": [
+          {
+            "areaMm2": 0.0147,
+            "boundsMm": [
+              26.09,
+              39.56,
+              26.73,
+              40.04
+            ]
+          },
+          {
+            "areaMm2": 0.0147,
+            "boundsMm": [
+              26.4,
+              96.31,
+              26.73,
+              96.79
+            ]
+          },
+          {
+            "areaMm2": 0.0147,
+            "boundsMm": [
+              26.22,
+              67.85,
+              26.73,
+              68.33
+            ]
+          },
+          {
+            "areaMm2": 0.0102,
+            "boundsMm": [
+              24.25,
+              40.88,
+              24.63,
+              41.47
+            ]
+          },
+          {
+            "areaMm2": 0.0102,
+            "boundsMm": [
+              23.8,
+              97.63,
+              24.63,
+              98.21
+            ]
+          },
+          {
+            "areaMm2": 0.0102,
+            "boundsMm": [
+              24.26,
+              69.17,
+              24.63,
+              69.75
+            ]
+          },
+          {
+            "areaMm2": 0.0082,
+            "boundsMm": [
+              21.6,
+              41.87,
+              22.46,
+              42.3
+            ]
+          },
+          {
+            "areaMm2": 0.0082,
+            "boundsMm": [
+              22.15,
+              98.61,
+              22.46,
+              99.05
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 3,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 3,
+        "totalAreaMm2": 0.1535,
+        "largest": [
+          {
+            "areaMm2": 0.0329,
+            "boundsMm": [
+              26.73,
+              96.14,
+              27.14,
+              97.01
+            ]
+          },
+          {
+            "areaMm2": 0.0329,
+            "boundsMm": [
+              26.73,
+              39.4,
+              27.14,
+              40.27
+            ]
+          },
+          {
+            "areaMm2": 0.0329,
+            "boundsMm": [
+              26.73,
+              67.68,
+              27.14,
+              68.56
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 0.445,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 17,
+          "totalAreaMm2": 0.1457,
+          "largest": [
+            {
+              "areaMm2": 0.0215,
+              "boundsMm": [
+                6.22,
+                45.31,
+                6.37,
+                45.69
+              ]
+            },
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0081,
+              "boundsMm": [
+                23.76,
+                74.19,
+                23.9,
+                74.38
+              ]
+            },
+            {
+              "areaMm2": 0.0078,
+              "boundsMm": [
+                20.22,
+                43.33,
+                20.41,
+                43.5
+              ]
+            },
+            {
+              "areaMm2": 0.0066,
+              "boundsMm": [
+                21.31,
+                99.74,
+                21.47,
+                99.9
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                12.2,
+                17.25,
+                12.34,
+                17.37
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 12,
+          "totalAreaMm2": 0.0483,
+          "largest": [
+            {
+              "areaMm2": 0.0161,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0015,
+              "boundsMm": [
+                26.4,
+                29.33,
+                26.51,
+                29.62
+              ]
+            },
+            {
+              "areaMm2": 0.0013,
+              "boundsMm": [
+                9.87,
+                34.52,
+                12.42,
+                38.89
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                14.59,
+                17.99,
+                15.75,
+                18.83
+              ]
+            },
+            {
+              "areaMm2": 0.0009,
+              "boundsMm": [
+                10.92,
+                16.32,
+                11.06,
+                16.52
+              ]
+            },
+            {
+              "areaMm2": 0.0008,
+              "boundsMm": [
+                3.26,
+                20.75,
+                5.16,
+                21.3
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 246.44,
+      "copperAreaMm2": 293.29,
+      "silkAreaMm2": 1270.88
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "One star and one dot added in the new lower band. Existing arcs continue without change."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.154": 1,
+          "0.257": 9
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 14,
+        "totalAreaMm2": 22.777,
+        "largest": [
+          {
+            "areaMm2": 3.6236,
+            "boundsMm": [
+              10.4,
+              123.25,
+              14.06,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 3.0935,
+            "boundsMm": [
+              14.84,
+              0.91,
+              17.19,
+              5.25
+            ]
+          },
+          {
+            "areaMm2": 2.2781,
+            "boundsMm": [
+              16.83,
+              0.6,
+              19.24,
+              5.67
+            ]
+          },
+          {
+            "areaMm2": 2.191,
+            "boundsMm": [
+              6.89,
+              123.21,
+              10.65,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 2.1319,
+            "boundsMm": [
+              8.72,
+              123.11,
+              12.36,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 2.0936,
+            "boundsMm": [
+              5.31,
+              122.94,
+              8.95,
+              127.69
+            ]
+          },
+          {
+            "areaMm2": 1.9869,
+            "boundsMm": [
+              12.97,
+              123.8,
+              15.78,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 1.5569,
+            "boundsMm": [
+              4.34,
+              122.92,
+              7.3,
+              126.52
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 299,
+        "totalAreaMm2": 4.5449,
+        "largest": [
+          {
+            "areaMm2": 0.2054,
+            "boundsMm": [
+              6.82,
+              93.56,
+              7.85,
+              94.68
+            ]
+          },
+          {
+            "areaMm2": 0.1505,
+            "boundsMm": [
+              21.4,
+              48.69,
+              22.49,
+              49.87
+            ]
+          },
+          {
+            "areaMm2": 0.1457,
+            "boundsMm": [
+              8.15,
+              100.5,
+              8.79,
+              101.46
+            ]
+          },
+          {
+            "areaMm2": 0.1254,
+            "boundsMm": [
+              10.4,
+              127.75,
+              11.37,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.1092,
+            "boundsMm": [
+              18.65,
+              0.6,
+              19.41,
+              0.75
+            ]
+          },
+          {
+            "areaMm2": 0.1063,
+            "boundsMm": [
+              3.61,
+              97.75,
+              4.51,
+              98.94
+            ]
+          },
+          {
+            "areaMm2": 0.0987,
+            "boundsMm": [
+              0.6,
+              30.03,
+              1.33,
+              30.3
+            ]
+          },
+          {
+            "areaMm2": 0.085,
+            "boundsMm": [
+              23.58,
+              39.29,
+              24.21,
+              39.57
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 56,
+        "totalAreaMm2": 0.6421,
+        "largest": [
+          {
+            "areaMm2": 0.0437,
+            "boundsMm": [
+              19.31,
+              65.56,
+              20.46,
+              68.15
+            ]
+          },
+          {
+            "areaMm2": 0.0315,
+            "boundsMm": [
+              19.75,
+              69.01,
+              20.46,
+              70.21
+            ]
+          },
+          {
+            "areaMm2": 0.0306,
+            "boundsMm": [
+              20.85,
+              69.51,
+              21.36,
+              71.33
+            ]
+          },
+          {
+            "areaMm2": 0.0254,
+            "boundsMm": [
+              19.77,
+              70.93,
+              20.46,
+              72.0
+            ]
+          },
+          {
+            "areaMm2": 0.0249,
+            "boundsMm": [
+              23.23,
+              69.27,
+              23.61,
+              72.01
+            ]
+          },
+          {
+            "areaMm2": 0.0249,
+            "boundsMm": [
+              20.85,
+              71.34,
+              21.13,
+              72.63
+            ]
+          },
+          {
+            "areaMm2": 0.0216,
+            "boundsMm": [
+              22.41,
+              68.51,
+              22.84,
+              71.29
+            ]
+          },
+          {
+            "areaMm2": 0.0212,
+            "boundsMm": [
+              20.19,
+              73.32,
+              20.46,
+              73.64
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 3,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [
+        [
+          0.6,
+          32.69,
+          0.86,
+          32.95
+        ]
+      ],
+      "goldRemovedAroundPits": {
+        "count": 6,
+        "totalAreaMm2": 0.4238,
+        "largest": [
+          {
+            "areaMm2": 0.0733,
+            "boundsMm": [
+              8.49,
+              52.22,
+              8.91,
+              52.76
+            ]
+          },
+          {
+            "areaMm2": 0.0543,
+            "boundsMm": [
+              0.6,
+              32.69,
+              0.87,
+              32.95
+            ]
+          },
+          {
+            "areaMm2": 0.0535,
+            "boundsMm": [
+              24.47,
+              84.66,
+              24.81,
+              85.06
+            ]
+          },
+          {
+            "areaMm2": 0.0293,
+            "boundsMm": [
+              20.46,
+              74.3,
+              20.55,
+              75.36
+            ]
+          },
+          {
+            "areaMm2": 0.0023,
+            "boundsMm": [
+              25.26,
+              39.37,
+              25.27,
+              45.68
+            ]
+          },
+          {
+            "areaMm2": 0.0021,
+            "boundsMm": [
+              22.98,
+              38.95,
+              29.28,
+              38.95
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 21.341,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 725.76,
+      "copperAreaMm2": 922.11,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 52,
+      "F.Mask": 49,
+      "F.SilkS": 13,
+      "B.Cu": 224,
+      "B.Mask": 252
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 0.00068,
+      "F.Mask": 0.000552,
+      "F.SilkS": 0.000163,
+      "B.Cu": 0.001947,
+      "B.Mask": 0.000102
+    }
+  },
+  "zudo-long-cat-earth": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Lower body continued along its own tangent to the new bottom edge.",
+        "More of the existing low globe becomes visible in the new lower band; its position is unchanged."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.064": 1,
+          "0.085": 1,
+          "0.139": 1,
+          "0.149": 2,
+          "0.172": 1,
+          "0.203": 9,
+          "0.237": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 9,
+        "totalAreaMm2": 5.2746,
+        "largest": [
+          {
+            "areaMm2": 4.2097,
+            "boundsMm": [
+              18.41,
+              122.93,
+              25.6,
+              127.95
+            ]
+          },
+          {
+            "areaMm2": 0.1895,
+            "boundsMm": [
+              0.0,
+              90.35,
+              0.44,
+              90.96
+            ]
+          },
+          {
+            "areaMm2": 0.1852,
+            "boundsMm": [
+              29.46,
+              109.92,
+              30.0,
+              111.29
+            ]
+          },
+          {
+            "areaMm2": 0.1836,
+            "boundsMm": [
+              0.0,
+              109.92,
+              0.49,
+              111.21
+            ]
+          },
+          {
+            "areaMm2": 0.1747,
+            "boundsMm": [
+              29.53,
+              47.25,
+              30.0,
+              47.82
+            ]
+          },
+          {
+            "areaMm2": 0.1057,
+            "boundsMm": [
+              24.54,
+              127.92,
+              25.15,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1001,
+            "boundsMm": [
+              22.03,
+              128.15,
+              22.46,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.0959,
+            "boundsMm": [
+              19.53,
+              128.02,
+              19.92,
+              128.5
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 39,
+        "totalAreaMm2": 0.5037,
+        "largest": [
+          {
+            "areaMm2": 0.0999,
+            "boundsMm": [
+              5.68,
+              118.99,
+              5.93,
+              119.93
+            ]
+          },
+          {
+            "areaMm2": 0.0666,
+            "boundsMm": [
+              7.02,
+              112.25,
+              7.32,
+              112.84
+            ]
+          },
+          {
+            "areaMm2": 0.0343,
+            "boundsMm": [
+              29.41,
+              110.26,
+              29.65,
+              110.7
+            ]
+          },
+          {
+            "areaMm2": 0.0337,
+            "boundsMm": [
+              0.35,
+              110.19,
+              0.59,
+              110.62
+            ]
+          },
+          {
+            "areaMm2": 0.0306,
+            "boundsMm": [
+              3.97,
+              126.08,
+              4.22,
+              126.47
+            ]
+          },
+          {
+            "areaMm2": 0.0134,
+            "boundsMm": [
+              8.37,
+              104.09,
+              8.59,
+              104.33
+            ]
+          },
+          {
+            "areaMm2": 0.0131,
+            "boundsMm": [
+              6.91,
+              104.85,
+              7.13,
+              105.07
+            ]
+          },
+          {
+            "areaMm2": 0.0128,
+            "boundsMm": [
+              21.53,
+              104.77,
+              21.73,
+              105.01
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 70,
+        "totalAreaMm2": 1.2181,
+        "largest": [
+          {
+            "areaMm2": 0.2911,
+            "boundsMm": [
+              21.05,
+              110.69,
+              23.53,
+              113.09
+            ]
+          },
+          {
+            "areaMm2": 0.0835,
+            "boundsMm": [
+              26.6,
+              121.51,
+              26.97,
+              122.44
+            ]
+          },
+          {
+            "areaMm2": 0.0442,
+            "boundsMm": [
+              27.06,
+              79.72,
+              27.57,
+              80.0
+            ]
+          },
+          {
+            "areaMm2": 0.043,
+            "boundsMm": [
+              1.12,
+              90.2,
+              1.65,
+              90.51
+            ]
+          },
+          {
+            "areaMm2": 0.0429,
+            "boundsMm": [
+              28.21,
+              47.09,
+              28.73,
+              47.37
+            ]
+          },
+          {
+            "areaMm2": 0.0418,
+            "boundsMm": [
+              2.07,
+              63.37,
+              2.57,
+              63.73
+            ]
+          },
+          {
+            "areaMm2": 0.0411,
+            "boundsMm": [
+              21.61,
+              105.48,
+              22.65,
+              106.08
+            ]
+          },
+          {
+            "areaMm2": 0.0398,
+            "boundsMm": [
+              2.27,
+              33.92,
+              2.75,
+              34.23
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 1,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [
+        [
+          22.24,
+          127.75,
+          22.55,
+          128.15
+        ],
+        [
+          19.66,
+          127.75,
+          19.95,
+          128.15
+        ]
+      ],
+      "goldRemovedAroundPits": {
+        "count": 4,
+        "totalAreaMm2": 0.3337,
+        "largest": [
+          {
+            "areaMm2": 0.0913,
+            "boundsMm": [
+              22.24,
+              127.75,
+              22.55,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.0897,
+            "boundsMm": [
+              19.66,
+              127.75,
+              19.95,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.0677,
+            "boundsMm": [
+              1.63,
+              108.63,
+              3.43,
+              110.71
+            ]
+          },
+          {
+            "areaMm2": 0.007,
+            "boundsMm": [
+              3.34,
+              107.09,
+              3.71,
+              107.48
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 1.786,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 14,
+          "totalAreaMm2": 0.1035,
+          "largest": [
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.013,
+              "boundsMm": [
+                19.97,
+                73.21,
+                20.13,
+                73.48
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0072,
+              "boundsMm": [
+                8.15,
+                58.12,
+                8.28,
+                58.3
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                21.81,
+                48.36,
+                21.94,
+                48.5
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                12.2,
+                17.25,
+                12.34,
+                17.37
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                18.15,
+                16.21,
+                18.27,
+                16.35
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 15,
+          "totalAreaMm2": 0.0603,
+          "largest": [
+            {
+              "areaMm2": 0.0162,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0019,
+              "boundsMm": [
+                26.4,
+                29.51,
+                26.48,
+                29.62
+              ]
+            },
+            {
+              "areaMm2": 0.0014,
+              "boundsMm": [
+                19.51,
+                65.17,
+                19.78,
+                69.54
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                2.32,
+                20.49,
+                5.46,
+                21.39
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                14.59,
+                17.99,
+                15.75,
+                18.83
+              ]
+            },
+            {
+              "areaMm2": 0.0009,
+              "boundsMm": [
+                19.82,
+                69.99,
+                20.0,
+                72.14
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 252.63,
+      "copperAreaMm2": 299.4,
+      "silkAreaMm2": 1252.42
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "More of both existing globes becomes visible; their positions are unchanged."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.257": 4
+        }
+      },
+      "taperedRaysGivenConstantCore": 40,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 2,
+        "totalAreaMm2": 61.1186,
+        "largest": [
+          {
+            "areaMm2": 32.3749,
+            "boundsMm": [
+              4.33,
+              121.19,
+              15.95,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 28.7437,
+            "boundsMm": [
+              13.12,
+              0.6,
+              25.52,
+              6.05
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 164,
+        "totalAreaMm2": 3.3413,
+        "largest": [
+          {
+            "areaMm2": 0.926,
+            "boundsMm": [
+              15.59,
+              0.6,
+              21.94,
+              0.85
+            ]
+          },
+          {
+            "areaMm2": 0.4303,
+            "boundsMm": [
+              11.41,
+              127.65,
+              14.41,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.2659,
+            "boundsMm": [
+              5.91,
+              127.65,
+              7.82,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.1093,
+            "boundsMm": [
+              22.4,
+              127.65,
+              23.44,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0945,
+            "boundsMm": [
+              20.64,
+              5.25,
+              21.76,
+              5.6
+            ]
+          },
+          {
+            "areaMm2": 0.0557,
+            "boundsMm": [
+              10.06,
+              127.75,
+              10.48,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0508,
+            "boundsMm": [
+              10.09,
+              69.66,
+              10.67,
+              69.96
+            ]
+          },
+          {
+            "areaMm2": 0.0463,
+            "boundsMm": [
+              29.16,
+              5.74,
+              29.4,
+              6.27
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 135,
+        "totalAreaMm2": 2.455,
+        "largest": [
+          {
+            "areaMm2": 0.1568,
+            "boundsMm": [
+              24.88,
+              20.23,
+              26.54,
+              21.53
+            ]
+          },
+          {
+            "areaMm2": 0.1568,
+            "boundsMm": [
+              3.64,
+              101.9,
+              5.12,
+              102.77
+            ]
+          },
+          {
+            "areaMm2": 0.0963,
+            "boundsMm": [
+              16.46,
+              23.17,
+              17.5,
+              23.46
+            ]
+          },
+          {
+            "areaMm2": 0.0963,
+            "boundsMm": [
+              22.96,
+              21.52,
+              23.88,
+              22.2
+            ]
+          },
+          {
+            "areaMm2": 0.0963,
+            "boundsMm": [
+              5.28,
+              101.23,
+              7.04,
+              102.24
+            ]
+          },
+          {
+            "areaMm2": 0.0963,
+            "boundsMm": [
+              12.5,
+              99.97,
+              13.54,
+              100.25
+            ]
+          },
+          {
+            "areaMm2": 0.0846,
+            "boundsMm": [
+              10.09,
+              5.36,
+              10.85,
+              7.65
+            ]
+          },
+          {
+            "areaMm2": 0.0803,
+            "boundsMm": [
+              19.42,
+              115.78,
+              19.91,
+              118.07
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 0,
+        "totalAreaMm2": 0.1844,
+        "largest": []
+      },
+      "hiddenCopperJoinAreaMm2": 1.764,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 747.15,
+      "copperAreaMm2": 860.99,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 35,
+      "F.Mask": 39,
+      "F.SilkS": 10,
+      "B.Cu": 93,
+      "B.Mask": 96
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 0.000187,
+      "F.Mask": 0.000116,
+      "F.SilkS": 0.000109,
+      "B.Cu": 0.000833,
+      "B.Mask": 0.000923
+    }
+  },
+  "zudo-long-cat-god": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four side rails lengthened by 99 units so their ends keep the approved distance from the bottom edge."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {}
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 78,
+        "totalAreaMm2": 24.5338,
+        "largest": [
+          {
+            "areaMm2": 2.5069,
+            "boundsMm": [
+              10.02,
+              1.64,
+              11.6,
+              5.25
+            ]
+          },
+          {
+            "areaMm2": 2.4751,
+            "boundsMm": [
+              14.66,
+              1.06,
+              15.34,
+              5.04
+            ]
+          },
+          {
+            "areaMm2": 2.0732,
+            "boundsMm": [
+              20.47,
+              123.25,
+              25.63,
+              125.41
+            ]
+          },
+          {
+            "areaMm2": 1.3577,
+            "boundsMm": [
+              5.7,
+              3.43,
+              7.29,
+              5.25
+            ]
+          },
+          {
+            "areaMm2": 0.4838,
+            "boundsMm": [
+              4.39,
+              128.15,
+              5.89,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.4838,
+            "boundsMm": [
+              24.11,
+              128.15,
+              25.61,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.3004,
+            "boundsMm": [
+              0.0,
+              38.05,
+              0.35,
+              39.25
+            ]
+          },
+          {
+            "areaMm2": 0.3004,
+            "boundsMm": [
+              0.0,
+              58.79,
+              0.35,
+              60.0
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 203,
+        "totalAreaMm2": 3.8167,
+        "largest": [
+          {
+            "areaMm2": 0.1703,
+            "boundsMm": [
+              1.9,
+              56.35,
+              2.18,
+              57.35
+            ]
+          },
+          {
+            "areaMm2": 0.1548,
+            "boundsMm": [
+              1.9,
+              59.32,
+              2.12,
+              60.57
+            ]
+          },
+          {
+            "areaMm2": 0.1354,
+            "boundsMm": [
+              1.84,
+              57.95,
+              2.09,
+              59.1
+            ]
+          },
+          {
+            "areaMm2": 0.1117,
+            "boundsMm": [
+              8.52,
+              96.07,
+              9.26,
+              96.98
+            ]
+          },
+          {
+            "areaMm2": 0.082,
+            "boundsMm": [
+              10.86,
+              92.2,
+              11.43,
+              92.92
+            ]
+          },
+          {
+            "areaMm2": 0.077,
+            "boundsMm": [
+              14.85,
+              1.03,
+              15.34,
+              1.46
+            ]
+          },
+          {
+            "areaMm2": 0.0767,
+            "boundsMm": [
+              13.27,
+              30.22,
+              13.61,
+              30.98
+            ]
+          },
+          {
+            "areaMm2": 0.0648,
+            "boundsMm": [
+              17.28,
+              119.53,
+              17.76,
+              120.16
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 231,
+        "totalAreaMm2": 5.1084,
+        "largest": [
+          {
+            "areaMm2": 0.0846,
+            "boundsMm": [
+              8.66,
+              34.65,
+              10.53,
+              36.51
+            ]
+          },
+          {
+            "areaMm2": 0.0484,
+            "boundsMm": [
+              28.07,
+              44.88,
+              28.76,
+              57.9
+            ]
+          },
+          {
+            "areaMm2": 0.0471,
+            "boundsMm": [
+              28.07,
+              65.62,
+              28.76,
+              78.65
+            ]
+          },
+          {
+            "areaMm2": 0.0471,
+            "boundsMm": [
+              28.07,
+              107.1,
+              28.76,
+              120.13
+            ]
+          },
+          {
+            "areaMm2": 0.0471,
+            "boundsMm": [
+              28.07,
+              86.36,
+              28.76,
+              99.39
+            ]
+          },
+          {
+            "areaMm2": 0.0443,
+            "boundsMm": [
+              1.24,
+              60.99,
+              1.97,
+              62.7
+            ]
+          },
+          {
+            "areaMm2": 0.0431,
+            "boundsMm": [
+              1.24,
+              86.36,
+              1.93,
+              99.39
+            ]
+          },
+          {
+            "areaMm2": 0.043,
+            "boundsMm": [
+              1.24,
+              107.1,
+              1.93,
+              120.13
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 2,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 1,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 30,
+        "totalAreaMm2": 0.2916,
+        "largest": [
+          {
+            "areaMm2": 0.034,
+            "boundsMm": [
+              1.93,
+              124.88,
+              2.36,
+              125.27
+            ]
+          },
+          {
+            "areaMm2": 0.0339,
+            "boundsMm": [
+              27.64,
+              124.88,
+              28.07,
+              125.27
+            ]
+          },
+          {
+            "areaMm2": 0.0055,
+            "boundsMm": [
+              23.59,
+              10.38,
+              26.55,
+              12.73
+            ]
+          },
+          {
+            "areaMm2": 0.0054,
+            "boundsMm": [
+              25.74,
+              17.23,
+              29.38,
+              18.02
+            ]
+          },
+          {
+            "areaMm2": 0.0051,
+            "boundsMm": [
+              23.22,
+              6.37,
+              27.43,
+              10.7
+            ]
+          },
+          {
+            "areaMm2": 0.0036,
+            "boundsMm": [
+              24.48,
+              10.53,
+              29.65,
+              13.98
+            ]
+          },
+          {
+            "areaMm2": 0.0034,
+            "boundsMm": [
+              25.21,
+              13.62,
+              28.42,
+              15.18
+            ]
+          },
+          {
+            "areaMm2": 0.0033,
+            "boundsMm": [
+              0.35,
+              10.53,
+              5.67,
+              14.29
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 3.29,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 8,
+          "totalAreaMm2": 0.0659,
+          "largest": [
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                12.2,
+                17.25,
+                12.34,
+                17.37
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                18.15,
+                16.21,
+                18.27,
+                16.35
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                17.18,
+                16.37,
+                17.32,
+                16.5
+              ]
+            },
+            {
+              "areaMm2": 0.0035,
+              "boundsMm": [
+                18.41,
+                123.23,
+                18.53,
+                123.35
+              ]
+            },
+            {
+              "areaMm2": 0.0025,
+              "boundsMm": [
+                20.37,
+                128.1,
+                20.47,
+                128.2
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 13,
+          "totalAreaMm2": 0.0393,
+          "largest": [
+            {
+              "areaMm2": 0.0162,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0013,
+              "boundsMm": [
+                6.62,
+                122.19,
+                8.07,
+                125.19
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                2.61,
+                20.57,
+                5.45,
+                21.39
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                14.59,
+                17.99,
+                15.75,
+                18.83
+              ]
+            },
+            {
+              "areaMm2": 0.001,
+              "boundsMm": [
+                10.09,
+                35.16,
+                11.49,
+                37.47
+              ]
+            },
+            {
+              "areaMm2": 0.0009,
+              "boundsMm": [
+                10.92,
+                16.32,
+                11.06,
+                16.52
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 561.04,
+      "copperAreaMm2": 688.76,
+      "silkAreaMm2": 1423.58
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "The alternating sun repeat continues with one more partial sun at the lower side edge."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {}
+      },
+      "taperedRaysGivenConstantCore": 288,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 7,
+        "totalAreaMm2": 19.5314,
+        "largest": [
+          {
+            "areaMm2": 7.3046,
+            "boundsMm": [
+              8.69,
+              121.4,
+              16.04,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 5.2929,
+            "boundsMm": [
+              10.61,
+              0.65,
+              20.28,
+              5.58
+            ]
+          },
+          {
+            "areaMm2": 2.4121,
+            "boundsMm": [
+              6.22,
+              123.32,
+              9.14,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 2.073,
+            "boundsMm": [
+              19.24,
+              0.62,
+              21.49,
+              5.25
+            ]
+          },
+          {
+            "areaMm2": 1.4475,
+            "boundsMm": [
+              4.83,
+              124.04,
+              6.64,
+              127.6
+            ]
+          },
+          {
+            "areaMm2": 0.9875,
+            "boundsMm": [
+              7.51,
+              122.44,
+              10.09,
+              125.61
+            ]
+          },
+          {
+            "areaMm2": 0.0129,
+            "boundsMm": [
+              14.71,
+              4.58,
+              14.89,
+              4.75
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 376,
+        "totalAreaMm2": 9.302,
+        "largest": [
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              0.6,
+              43.41,
+              0.86,
+              45.97
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              0.6,
+              77.97,
+              0.86,
+              80.53
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              0.6,
+              94.84,
+              0.86,
+              97.4
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              29.14,
+              120.55,
+              29.4,
+              123.11
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              29.14,
+              103.69,
+              29.4,
+              106.25
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              29.14,
+              69.12,
+              29.4,
+              71.68
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              29.14,
+              52.26,
+              29.4,
+              54.82
+            ]
+          },
+          {
+            "areaMm2": 0.5251,
+            "boundsMm": [
+              29.14,
+              17.69,
+              29.4,
+              20.25
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 374,
+        "totalAreaMm2": 6.0378,
+        "largest": [
+          {
+            "areaMm2": 0.1044,
+            "boundsMm": [
+              11.5,
+              97.78,
+              12.23,
+              98.44
+            ]
+          },
+          {
+            "areaMm2": 0.1044,
+            "boundsMm": [
+              11.39,
+              46.35,
+              12.23,
+              47.01
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              17.77,
+              51.22,
+              18.67,
+              51.87
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              17.77,
+              123.51,
+              18.5,
+              124.15
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              17.77,
+              20.64,
+              18.51,
+              21.29
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              17.77,
+              102.65,
+              18.51,
+              103.3
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              17.77,
+              72.07,
+              18.49,
+              72.72
+            ]
+          },
+          {
+            "areaMm2": 0.1043,
+            "boundsMm": [
+              11.5,
+              76.93,
+              12.23,
+              77.58
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 6,
+        "totalAreaMm2": 0.2567,
+        "largest": [
+          {
+            "areaMm2": 0.0028,
+            "boundsMm": [
+              28.98,
+              122.98,
+              29.4,
+              127.45
+            ]
+          },
+          {
+            "areaMm2": 0.0028,
+            "boundsMm": [
+              28.98,
+              71.55,
+              29.4,
+              76.03
+            ]
+          },
+          {
+            "areaMm2": 0.0028,
+            "boundsMm": [
+              28.98,
+              20.13,
+              29.4,
+              24.6
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              0.6,
+              73.67,
+              1.02,
+              78.1
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              0.6,
+              22.2,
+              1.02,
+              26.67
+            ]
+          },
+          {
+            "areaMm2": 0.0024,
+            "boundsMm": [
+              11.05,
+              3.07,
+              14.02,
+              4.95
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 3.36,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 1418.13,
+      "copperAreaMm2": 1622.95,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 110,
+      "F.Mask": 105,
+      "F.SilkS": 10,
+      "B.Cu": 206,
+      "B.Mask": 221
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 0.005653,
+      "F.Mask": 0.005499,
+      "F.SilkS": 0.000165,
+      "B.Cu": 0.003801,
+      "B.Mask": 0.003712
+    }
+  },
+  "zudo-long-cat-screw": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Ribbon continued behind the body after the fourth forward turn.",
+        "Lower body continued along its own tangent to the new bottom edge."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.064": 1,
+          "0.118": 1,
+          "0.129": 1,
+          "0.139": 2,
+          "0.149": 2,
+          "0.162": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 5,
+        "totalAreaMm2": 0.7983,
+        "largest": [
+          {
+            "areaMm2": 0.2305,
+            "boundsMm": [
+              3.53,
+              128.06,
+              4.24,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.2287,
+            "boundsMm": [
+              1.68,
+              128.02,
+              2.36,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1529,
+            "boundsMm": [
+              2.71,
+              128.15,
+              3.19,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1523,
+            "boundsMm": [
+              0.78,
+              128.09,
+              1.24,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.0339,
+            "boundsMm": [
+              4.65,
+              128.04,
+              4.88,
+              128.49
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 59,
+        "totalAreaMm2": 0.3841,
+        "largest": [
+          {
+            "areaMm2": 0.0223,
+            "boundsMm": [
+              24.67,
+              37.36,
+              24.91,
+              37.67
+            ]
+          },
+          {
+            "areaMm2": 0.0131,
+            "boundsMm": [
+              25.07,
+              36.0,
+              25.3,
+              36.23
+            ]
+          },
+          {
+            "areaMm2": 0.0107,
+            "boundsMm": [
+              8.71,
+              75.69,
+              8.92,
+              75.91
+            ]
+          },
+          {
+            "areaMm2": 0.0107,
+            "boundsMm": [
+              21.78,
+              82.73,
+              21.98,
+              82.94
+            ]
+          },
+          {
+            "areaMm2": 0.0106,
+            "boundsMm": [
+              25.33,
+              35.1,
+              25.55,
+              35.31
+            ]
+          },
+          {
+            "areaMm2": 0.0102,
+            "boundsMm": [
+              21.58,
+              81.48,
+              21.78,
+              81.69
+            ]
+          },
+          {
+            "areaMm2": 0.0102,
+            "boundsMm": [
+              8.95,
+              76.94,
+              9.15,
+              77.14
+            ]
+          },
+          {
+            "areaMm2": 0.01,
+            "boundsMm": [
+              4.64,
+              128.0,
+              4.88,
+              128.15
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 3,
+        "totalAreaMm2": 0.1638,
+        "largest": [
+          {
+            "areaMm2": 0.0034,
+            "boundsMm": [
+              5.09,
+              51.03,
+              5.24,
+              51.3
+            ]
+          },
+          {
+            "areaMm2": 0.0022,
+            "boundsMm": [
+              14.48,
+              44.84,
+              18.94,
+              45.75
+            ]
+          },
+          {
+            "areaMm2": 0.002,
+            "boundsMm": [
+              14.79,
+              90.37,
+              20.58,
+              91.73
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 1,
+        "totalAreaMm2": 0.1754,
+        "largest": [
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              14.08,
+              43.15,
+              19.59,
+              44.3
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 0.043,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 14,
+          "totalAreaMm2": 0.0978,
+          "largest": [
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0057,
+              "boundsMm": [
+                8.74,
+                118.71,
+                8.89,
+                118.87
+              ]
+            },
+            {
+              "areaMm2": 0.0056,
+              "boundsMm": [
+                20.56,
+                120.31,
+                20.71,
+                120.46
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                12.2,
+                17.25,
+                12.34,
+                17.37
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                18.15,
+                16.21,
+                18.27,
+                16.35
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                17.18,
+                16.37,
+                17.32,
+                16.5
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 23,
+          "totalAreaMm2": 0.0524,
+          "largest": [
+            {
+              "areaMm2": 0.0163,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0017,
+              "boundsMm": [
+                9.41,
+                76.23,
+                10.65,
+                82.96
+              ]
+            },
+            {
+              "areaMm2": 0.0015,
+              "boundsMm": [
+                12.01,
+                116.93,
+                14.55,
+                117.73
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                23.7,
+                36.96,
+                24.42,
+                39.58
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                15.03,
+                48.06,
+                17.14,
+                48.48
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                2.58,
+                20.56,
+                5.45,
+                21.39
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 449.55,
+      "copperAreaMm2": 546.78,
+      "silkAreaMm2": 1145.32
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "Three source strokes with invalid negative widths dropped; they do not paint in the approved render.",
+        "Star at the extreme top omitted: the upper rail slot takes its place."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.257": 9
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 3,
+        "totalAreaMm2": 5.3045,
+        "largest": [
+          {
+            "areaMm2": 3.9471,
+            "boundsMm": [
+              6.16,
+              123.2,
+              15.86,
+              124.85
+            ]
+          },
+          {
+            "areaMm2": 1.1711,
+            "boundsMm": [
+              10.46,
+              123.25,
+              15.3,
+              123.82
+            ]
+          },
+          {
+            "areaMm2": 0.1863,
+            "boundsMm": [
+              24.5,
+              2.57,
+              25.63,
+              4.96
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 11,
+        "totalAreaMm2": 0.5229,
+        "largest": [
+          {
+            "areaMm2": 0.3334,
+            "boundsMm": [
+              11.82,
+              122.99,
+              14.95,
+              123.58
+            ]
+          },
+          {
+            "areaMm2": 0.0914,
+            "boundsMm": [
+              6.91,
+              123.0,
+              7.84,
+              123.25
+            ]
+          },
+          {
+            "areaMm2": 0.0148,
+            "boundsMm": [
+              24.93,
+              0.6,
+              25.19,
+              0.8
+            ]
+          },
+          {
+            "areaMm2": 0.0121,
+            "boundsMm": [
+              15.65,
+              124.38,
+              15.89,
+              124.58
+            ]
+          },
+          {
+            "areaMm2": 0.01,
+            "boundsMm": [
+              25.53,
+              127.71,
+              25.74,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0097,
+            "boundsMm": [
+              26.09,
+              0.6,
+              26.3,
+              0.78
+            ]
+          },
+          {
+            "areaMm2": 0.0078,
+            "boundsMm": [
+              27.15,
+              0.6,
+              27.34,
+              0.77
+            ]
+          },
+          {
+            "areaMm2": 0.0077,
+            "boundsMm": [
+              26.59,
+              127.73,
+              26.77,
+              127.9
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 1,
+        "totalAreaMm2": 0.2495,
+        "largest": [
+          {
+            "areaMm2": 0.002,
+            "boundsMm": [
+              14.64,
+              109.3,
+              18.43,
+              109.73
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 0,
+        "totalAreaMm2": 0.2722,
+        "largest": []
+      },
+      "hiddenCopperJoinAreaMm2": 0.046,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 565.03,
+      "copperAreaMm2": 702.76,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 28,
+      "F.Mask": 28,
+      "F.SilkS": 14,
+      "B.Cu": 15,
+      "B.Mask": 15
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 0.0,
+      "F.Mask": 0.0,
+      "F.SilkS": 0.000163,
+      "B.Cu": 0.0,
+      "B.Mask": 0.0
+    }
+  },
+  "zudo-long-cat-stars": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Lower body continued along its own tangent to the new bottom edge.",
+        "Two stars and one dot added in the new lower band. The nine meteors are unchanged."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.098": 1,
+          "0.103": 1,
+          "0.108": 2,
+          "0.118": 1,
+          "0.129": 2,
+          "0.149": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 7,
+        "totalAreaMm2": 1.3417,
+        "largest": [
+          {
+            "areaMm2": 0.2446,
+            "boundsMm": [
+              29.65,
+              34.2,
+              30.0,
+              35.24
+            ]
+          },
+          {
+            "areaMm2": 0.2252,
+            "boundsMm": [
+              22.36,
+              84.1,
+              30.0,
+              92.24
+            ]
+          },
+          {
+            "areaMm2": 0.1931,
+            "boundsMm": [
+              0.0,
+              33.11,
+              13.16,
+              46.82
+            ]
+          },
+          {
+            "areaMm2": 0.1931,
+            "boundsMm": [
+              27.12,
+              16.27,
+              30.0,
+              19.15
+            ]
+          },
+          {
+            "areaMm2": 0.1931,
+            "boundsMm": [
+              0.0,
+              89.67,
+              14.8,
+              105.02
+            ]
+          },
+          {
+            "areaMm2": 0.1931,
+            "boundsMm": [
+              25.86,
+              74.47,
+              30.0,
+              79.16
+            ]
+          },
+          {
+            "areaMm2": 0.0994,
+            "boundsMm": [
+              14.68,
+              4.3,
+              15.54,
+              5.03
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 30,
+        "totalAreaMm2": 0.3249,
+        "largest": [
+          {
+            "areaMm2": 0.0522,
+            "boundsMm": [
+              12.75,
+              33.11,
+              13.16,
+              33.66
+            ]
+          },
+          {
+            "areaMm2": 0.034,
+            "boundsMm": [
+              14.5,
+              89.67,
+              14.8,
+              90.09
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              0.35,
+              46.15,
+              0.57,
+              46.46
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              29.43,
+              16.62,
+              29.65,
+              16.93
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              0.35,
+              104.35,
+              0.57,
+              104.66
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              29.43,
+              74.82,
+              29.65,
+              75.13
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              29.43,
+              34.55,
+              29.65,
+              34.86
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              29.43,
+              84.27,
+              29.65,
+              84.57
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 11,
+        "totalAreaMm2": 0.0733,
+        "largest": [
+          {
+            "areaMm2": 0.0067,
+            "boundsMm": [
+              13.4,
+              96.6,
+              22.92,
+              106.18
+            ]
+          },
+          {
+            "areaMm2": 0.0061,
+            "boundsMm": [
+              11.55,
+              90.44,
+              20.22,
+              102.62
+            ]
+          },
+          {
+            "areaMm2": 0.0061,
+            "boundsMm": [
+              11.75,
+              94.63,
+              20.95,
+              103.88
+            ]
+          },
+          {
+            "areaMm2": 0.0061,
+            "boundsMm": [
+              8.66,
+              42.12,
+              17.74,
+              51.26
+            ]
+          },
+          {
+            "areaMm2": 0.0041,
+            "boundsMm": [
+              9.23,
+              43.81,
+              19.39,
+              54.02
+            ]
+          },
+          {
+            "areaMm2": 0.0041,
+            "boundsMm": [
+              10.29,
+              44.82,
+              20.44,
+              55.03
+            ]
+          },
+          {
+            "areaMm2": 0.0041,
+            "boundsMm": [
+              8.32,
+              41.37,
+              18.47,
+              53.06
+            ]
+          },
+          {
+            "areaMm2": 0.0036,
+            "boundsMm": [
+              12.11,
+              95.59,
+              21.87,
+              105.4
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 9,
+        "totalAreaMm2": 0.1102,
+        "largest": [
+          {
+            "areaMm2": 0.0071,
+            "boundsMm": [
+              10.51,
+              45.01,
+              20.79,
+              55.31
+            ]
+          },
+          {
+            "areaMm2": 0.007,
+            "boundsMm": [
+              8.45,
+              43.07,
+              18.8,
+              53.37
+            ]
+          },
+          {
+            "areaMm2": 0.0062,
+            "boundsMm": [
+              9.0,
+              95.91,
+              22.29,
+              109.11
+            ]
+          },
+          {
+            "areaMm2": 0.0052,
+            "boundsMm": [
+              5.79,
+              44.1,
+              19.84,
+              58.15
+            ]
+          },
+          {
+            "areaMm2": 0.0045,
+            "boundsMm": [
+              4.85,
+              29.12,
+              8.8,
+              33.12
+            ]
+          },
+          {
+            "areaMm2": 0.0037,
+            "boundsMm": [
+              6.05,
+              88.54,
+              9.77,
+              92.27
+            ]
+          },
+          {
+            "areaMm2": 0.0028,
+            "boundsMm": [
+              9.32,
+              84.01,
+              11.98,
+              88.16
+            ]
+          },
+          {
+            "areaMm2": 0.0022,
+            "boundsMm": [
+              8.38,
+              24.42,
+              11.13,
+              27.15
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 0.062,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 29,
+          "totalAreaMm2": 10.9905,
+          "largest": [
+            {
+              "areaMm2": 1.5634,
+              "boundsMm": [
+                8.7,
+                43.55,
+                18.99,
+                53.9
+              ]
+            },
+            {
+              "areaMm2": 1.4674,
+              "boundsMm": [
+                12.81,
+                96.31,
+                22.46,
+                106.05
+              ]
+            },
+            {
+              "areaMm2": 1.4674,
+              "boundsMm": [
+                11.81,
+                95.32,
+                21.47,
+                105.05
+              ]
+            },
+            {
+              "areaMm2": 1.3313,
+              "boundsMm": [
+                9.7,
+                45.97,
+                18.54,
+                54.9
+              ]
+            },
+            {
+              "areaMm2": 1.2075,
+              "boundsMm": [
+                11.07,
+                62.77,
+                19.01,
+                70.76
+              ]
+            },
+            {
+              "areaMm2": 1.1882,
+              "boundsMm": [
+                11.84,
+                64.11,
+                19.65,
+                71.96
+              ]
+            },
+            {
+              "areaMm2": 0.8398,
+              "boundsMm": [
+                19.29,
+                34.16,
+                24.84,
+                39.8
+              ]
+            },
+            {
+              "areaMm2": 0.6555,
+              "boundsMm": [
+                21.77,
+                87.14,
+                26.06,
+                91.58
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 16,
+          "totalAreaMm2": 0.0461,
+          "largest": [
+            {
+              "areaMm2": 0.0161,
+              "boundsMm": [
+                24.48,
+                17.64,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0019,
+              "boundsMm": [
+                26.4,
+                29.51,
+                26.48,
+                29.62
+              ]
+            },
+            {
+              "areaMm2": 0.0016,
+              "boundsMm": [
+                15.73,
+                97.18,
+                23.56,
+                105.01
+              ]
+            },
+            {
+              "areaMm2": 0.0014,
+              "boundsMm": [
+                10.8,
+                35.59,
+                12.64,
+                39.48
+              ]
+            },
+            {
+              "areaMm2": 0.0013,
+              "boundsMm": [
+                23.63,
+                97.38,
+                24.34,
+                100.35
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                2.58,
+                20.56,
+                5.16,
+                21.3
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 215.06,
+      "copperAreaMm2": 271.95,
+      "silkAreaMm2": 1045.21
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "Two stars and one dot added in the new lower band. The nine meteor cores are unchanged."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.108": 1,
+          "0.159": 1,
+          "0.257": 10
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 1,
+        "totalAreaMm2": 0.1424,
+        "largest": [
+          {
+            "areaMm2": 0.1424,
+            "boundsMm": [
+              14.26,
+              3.95,
+              15.35,
+              5.04
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 20,
+        "totalAreaMm2": 0.2132,
+        "largest": [
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              10.18,
+              0.6,
+              10.49,
+              0.82
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              0.6,
+              34.78,
+              0.82,
+              35.09
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              0.6,
+              43.44,
+              0.82,
+              43.75
+            ]
+          },
+          {
+            "areaMm2": 0.0203,
+            "boundsMm": [
+              0.6,
+              107.55,
+              0.82,
+              107.86
+            ]
+          },
+          {
+            "areaMm2": 0.0112,
+            "boundsMm": [
+              29.21,
+              35.84,
+              29.4,
+              36.06
+            ]
+          },
+          {
+            "areaMm2": 0.0112,
+            "boundsMm": [
+              29.21,
+              32.0,
+              29.4,
+              32.22
+            ]
+          },
+          {
+            "areaMm2": 0.0112,
+            "boundsMm": [
+              29.21,
+              61.55,
+              29.4,
+              61.78
+            ]
+          },
+          {
+            "areaMm2": 0.0112,
+            "boundsMm": [
+              29.21,
+              57.02,
+              29.4,
+              57.25
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 198,
+        "totalAreaMm2": 1.9557,
+        "largest": [
+          {
+            "areaMm2": 0.1063,
+            "boundsMm": [
+              13.56,
+              20.82,
+              25.46,
+              32.64
+            ]
+          },
+          {
+            "areaMm2": 0.1055,
+            "boundsMm": [
+              9.17,
+              97.39,
+              20.74,
+              109.04
+            ]
+          },
+          {
+            "areaMm2": 0.1049,
+            "boundsMm": [
+              10.28,
+              63.44,
+              24.72,
+              77.92
+            ]
+          },
+          {
+            "areaMm2": 0.103,
+            "boundsMm": [
+              10.64,
+              63.08,
+              25.2,
+              77.52
+            ]
+          },
+          {
+            "areaMm2": 0.1029,
+            "boundsMm": [
+              13.2,
+              21.19,
+              24.84,
+              32.83
+            ]
+          },
+          {
+            "areaMm2": 0.0991,
+            "boundsMm": [
+              16.84,
+              50.81,
+              24.08,
+              58.14
+            ]
+          },
+          {
+            "areaMm2": 0.0907,
+            "boundsMm": [
+              20.63,
+              107.59,
+              21.26,
+              108.6
+            ]
+          },
+          {
+            "areaMm2": 0.077,
+            "boundsMm": [
+              24.09,
+              56.93,
+              24.62,
+              57.68
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [],
+      "goldRemovedAroundPits": {
+        "count": 0,
+        "totalAreaMm2": 0.093,
+        "largest": []
+      },
+      "hiddenCopperJoinAreaMm2": 14.682,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 226.47,
+      "copperAreaMm2": 290.7,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 55,
+      "F.Mask": 55,
+      "F.SilkS": 14,
+      "B.Cu": 36,
+      "B.Mask": 45
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 1.6e-05,
+      "F.Mask": 5e-06,
+      "F.SilkS": 0.000163,
+      "B.Cu": 1e-05,
+      "B.Mask": 1.4e-05
+    }
+  },
+  "zudo-long-cat-uneri": {
+    "front": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Both double traces continue the wave into the new lower band.",
+        "Lower body continued along its own tangent to the new bottom edge.",
+        "One small background star added in the new lower band."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {
+          "0.095": 1,
+          "0.103": 1,
+          "0.118": 2,
+          "0.129": 1,
+          "0.150": 1,
+          "0.197": 1,
+          "0.213": 1
+        }
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 6,
+        "totalAreaMm2": 4.7793,
+        "largest": [
+          {
+            "areaMm2": 2.1658,
+            "boundsMm": [
+              18.24,
+              123.07,
+              19.63,
+              127.81
+            ]
+          },
+          {
+            "areaMm2": 1.9687,
+            "boundsMm": [
+              19.09,
+              123.25,
+              20.44,
+              127.96
+            ]
+          },
+          {
+            "areaMm2": 0.169,
+            "boundsMm": [
+              18.13,
+              127.9,
+              18.71,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1687,
+            "boundsMm": [
+              8.12,
+              128.15,
+              8.65,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1537,
+            "boundsMm": [
+              19.0,
+              127.96,
+              19.49,
+              128.5
+            ]
+          },
+          {
+            "areaMm2": 0.1533,
+            "boundsMm": [
+              7.3,
+              128.15,
+              7.79,
+              128.5
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 20,
+        "totalAreaMm2": 0.1043,
+        "largest": [
+          {
+            "areaMm2": 0.0154,
+            "boundsMm": [
+              14.03,
+              79.32,
+              14.28,
+              79.55
+            ]
+          },
+          {
+            "areaMm2": 0.0116,
+            "boundsMm": [
+              13.85,
+              100.01,
+              14.05,
+              100.23
+            ]
+          },
+          {
+            "areaMm2": 0.0074,
+            "boundsMm": [
+              16.76,
+              89.87,
+              16.91,
+              90.09
+            ]
+          },
+          {
+            "areaMm2": 0.0053,
+            "boundsMm": [
+              18.58,
+              127.75,
+              18.73,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0053,
+            "boundsMm": [
+              19.4,
+              127.75,
+              19.56,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0052,
+            "boundsMm": [
+              18.18,
+              128.0,
+              18.34,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.0052,
+            "boundsMm": [
+              19.05,
+              128.0,
+              19.21,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.0051,
+            "boundsMm": [
+              8.18,
+              128.0,
+              8.33,
+              128.15
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 23,
+        "totalAreaMm2": 0.3815,
+        "largest": [
+          {
+            "areaMm2": 0.0243,
+            "boundsMm": [
+              15.09,
+              79.21,
+              15.89,
+              79.57
+            ]
+          },
+          {
+            "areaMm2": 0.0242,
+            "boundsMm": [
+              14.83,
+              99.95,
+              15.56,
+              100.41
+            ]
+          },
+          {
+            "areaMm2": 0.0202,
+            "boundsMm": [
+              2.21,
+              48.13,
+              2.43,
+              48.49
+            ]
+          },
+          {
+            "areaMm2": 0.0178,
+            "boundsMm": [
+              2.21,
+              49.09,
+              2.43,
+              49.46
+            ]
+          },
+          {
+            "areaMm2": 0.0175,
+            "boundsMm": [
+              2.89,
+              79.08,
+              3.11,
+              79.4
+            ]
+          },
+          {
+            "areaMm2": 0.0174,
+            "boundsMm": [
+              27.23,
+              109.74,
+              27.45,
+              110.08
+            ]
+          },
+          {
+            "areaMm2": 0.0173,
+            "boundsMm": [
+              14.79,
+              89.8,
+              16.08,
+              90.55
+            ]
+          },
+          {
+            "areaMm2": 0.0172,
+            "boundsMm": [
+              27.23,
+              110.72,
+              27.44,
+              111.04
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 2,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [
+        [
+          19.08,
+          127.75,
+          19.53,
+          128.15
+        ],
+        [
+          18.21,
+          127.75,
+          18.71,
+          128.15
+        ]
+      ],
+      "goldRemovedAroundPits": {
+        "count": 4,
+        "totalAreaMm2": 0.4648,
+        "largest": [
+          {
+            "areaMm2": 0.1724,
+            "boundsMm": [
+              18.21,
+              127.75,
+              18.71,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.1555,
+            "boundsMm": [
+              19.08,
+              127.75,
+              19.53,
+              128.15
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              19.83,
+              41.22,
+              20.39,
+              41.72
+            ]
+          },
+          {
+            "areaMm2": 0.0026,
+            "boundsMm": [
+              5.95,
+              37.9,
+              6.41,
+              38.48
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 0.597,
+      "silkscreen": {
+        "pairsSeparated": 0,
+        "pairsTooTightToSeparate": 0,
+        "gapsWidenedBetweenSeparateShapes": 0,
+        "pitsFilled": 1,
+        "pitsOpened": 0,
+        "removedBelowMinimumWidth": {
+          "count": 6,
+          "totalAreaMm2": 0.0643,
+          "largest": [
+            {
+              "areaMm2": 0.0132,
+              "boundsMm": [
+                10.83,
+                22.5,
+                11.11,
+                22.67
+              ]
+            },
+            {
+              "areaMm2": 0.0122,
+              "boundsMm": [
+                25.12,
+                17.88,
+                25.28,
+                18.1
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                13.17,
+                17.09,
+                13.29,
+                17.23
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                12.2,
+                17.25,
+                12.34,
+                17.37
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                18.15,
+                16.21,
+                18.27,
+                16.35
+              ]
+            },
+            {
+              "areaMm2": 0.0046,
+              "boundsMm": [
+                17.18,
+                16.37,
+                17.32,
+                16.5
+              ]
+            }
+          ]
+        },
+        "closedGapsBelowMinimum": {
+          "count": 10,
+          "totalAreaMm2": 0.0442,
+          "largest": [
+            {
+              "areaMm2": 0.0162,
+              "boundsMm": [
+                24.6,
+                17.67,
+                25.28,
+                18.2
+              ]
+            },
+            {
+              "areaMm2": 0.0012,
+              "boundsMm": [
+                11.32,
+                16.12,
+                13.9,
+                17.52
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                16.3,
+                15.25,
+                18.88,
+                16.15
+              ]
+            },
+            {
+              "areaMm2": 0.0011,
+              "boundsMm": [
+                14.59,
+                17.99,
+                15.75,
+                18.83
+              ]
+            },
+            {
+              "areaMm2": 0.0009,
+              "boundsMm": [
+                10.93,
+                16.32,
+                11.06,
+                16.51
+              ]
+            },
+            {
+              "areaMm2": 0.0009,
+              "boundsMm": [
+                3.26,
+                20.75,
+                5.46,
+                21.39
+              ]
+            },
+            {
+              "areaMm2": 0.0008,
+              "boundsMm": [
+                13.13,
+                76.93,
+                15.77,
+                78.26
+              ]
+            },
+            {
+              "areaMm2": 0.0007,
+              "boundsMm": [
+                13.8,
+                92.34,
+                15.52,
+                92.93
+              ]
+            }
+          ]
+        }
+      },
+      "exposedGoldAreaMm2": 264.59,
+      "copperAreaMm2": 328.08,
+      "silkAreaMm2": 1341.89
+    },
+    "back": {
+      "layout": [
+        "Frame extended from 1360 to 1499.17 units (40 above, 99.17 below) at unchanged scale to reach 30 x 128.5 mm.",
+        "Four display-only corner screw circles removed; the board uses two rail slots.",
+        "Seven strands continued with the same phase law above and below the approved band."
+      ],
+      "goldStrokesRaisedToMinimum": {
+        "toMm": 0.262,
+        "countByOriginalWidthMm": {}
+      },
+      "taperedRaysGivenConstantCore": 0,
+      "goldTrimmedAtEdgesAndMounts": {
+        "count": 2,
+        "totalAreaMm2": 15.6957,
+        "largest": [
+          {
+            "areaMm2": 12.67,
+            "boundsMm": [
+              14.31,
+              0.6,
+              25.63,
+              5.25
+            ]
+          },
+          {
+            "areaMm2": 3.0257,
+            "boundsMm": [
+              13.4,
+              2.78,
+              20.46,
+              5.39
+            ]
+          }
+        ]
+      },
+      "goldRemovedBelowMinimumWidth": {
+        "count": 25,
+        "totalAreaMm2": 0.9271,
+        "largest": [
+          {
+            "areaMm2": 0.1457,
+            "boundsMm": [
+              18.1,
+              0.6,
+              19.45,
+              0.75
+            ]
+          },
+          {
+            "areaMm2": 0.1258,
+            "boundsMm": [
+              21.36,
+              0.6,
+              22.51,
+              0.75
+            ]
+          },
+          {
+            "areaMm2": 0.0635,
+            "boundsMm": [
+              14.53,
+              0.6,
+              15.2,
+              0.85
+            ]
+          },
+          {
+            "areaMm2": 0.0597,
+            "boundsMm": [
+              10.99,
+              0.6,
+              11.63,
+              0.85
+            ]
+          },
+          {
+            "areaMm2": 0.0584,
+            "boundsMm": [
+              14.28,
+              127.65,
+              14.92,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0579,
+            "boundsMm": [
+              18.86,
+              5.25,
+              19.48,
+              5.5
+            ]
+          },
+          {
+            "areaMm2": 0.055,
+            "boundsMm": [
+              18.03,
+              127.66,
+              18.64,
+              127.9
+            ]
+          },
+          {
+            "areaMm2": 0.0481,
+            "boundsMm": [
+              7.71,
+              0.6,
+              8.26,
+              0.84
+            ]
+          }
+        ]
+      },
+      "blackGapsClosedBelowMinimumWeb": {
+        "count": 297,
+        "totalAreaMm2": 4.183,
+        "largest": [
+          {
+            "areaMm2": 0.0907,
+            "boundsMm": [
+              3.88,
+              70.38,
+              4.06,
+              71.4
+            ]
+          },
+          {
+            "areaMm2": 0.0894,
+            "boundsMm": [
+              3.94,
+              62.73,
+              4.29,
+              64.32
+            ]
+          },
+          {
+            "areaMm2": 0.0822,
+            "boundsMm": [
+              3.88,
+              73.55,
+              4.05,
+              74.48
+            ]
+          },
+          {
+            "areaMm2": 0.0807,
+            "boundsMm": [
+              25.75,
+              49.65,
+              26.06,
+              51.39
+            ]
+          },
+          {
+            "areaMm2": 0.0789,
+            "boundsMm": [
+              25.95,
+              43.28,
+              26.12,
+              44.18
+            ]
+          },
+          {
+            "areaMm2": 0.0749,
+            "boundsMm": [
+              3.88,
+              76.47,
+              4.05,
+              77.33
+            ]
+          },
+          {
+            "areaMm2": 0.0714,
+            "boundsMm": [
+              25.95,
+              40.54,
+              26.12,
+              41.36
+            ]
+          },
+          {
+            "areaMm2": 0.0653,
+            "boundsMm": [
+              3.88,
+              67.18,
+              4.02,
+              68.08
+            ]
+          }
+        ]
+      },
+      "pairsSeparated": 0,
+      "pairsTooTightToSeparate": 0,
+      "gapsWidenedBetweenSeparateShapes": 0,
+      "pitsFilled": 0,
+      "pitsOpened": 0,
+      "cutOffSpecksDroppedAtMm": [
+        [
+          15.07,
+          0.6,
+          15.7,
+          0.93
+        ]
+      ],
+      "goldRemovedAroundPits": {
+        "count": 1,
+        "totalAreaMm2": 0.2728,
+        "largest": [
+          {
+            "areaMm2": 0.1624,
+            "boundsMm": [
+              15.07,
+              0.6,
+              15.7,
+              0.93
+            ]
+          }
+        ]
+      },
+      "hiddenCopperJoinAreaMm2": 2.054,
+      "silkscreen": null,
+      "exposedGoldAreaMm2": 558.04,
+      "copperAreaMm2": 690.27,
+      "silkAreaMm2": 0.0
+    },
+    "polygons": {
+      "F.Cu": 27,
+      "F.Mask": 32,
+      "F.SilkS": 10,
+      "B.Cu": 119,
+      "B.Mask": 122
+    },
+    "serializationDriftMm2": {
+      "F.Cu": 4.7e-05,
+      "F.Mask": 4.4e-05,
+      "F.SilkS": 0.000163,
+      "B.Cu": 0.00195,
+      "B.Mask": 0.002384
+    }
+  }
+}
