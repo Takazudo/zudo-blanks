@@ -36,7 +36,7 @@ is its own cart item. The preview pictures show how the front and back should lo
 4. **zudo-long-cat-drops**: tilted rings with hanging ring pendants; back: large arcs with dotted orbits
    - ZIP: https://raw.githubusercontent.com/Takazudo/zudo-blanks/24bd854471831feb4201bf8e954c4896c6f4f543/orders/2026-12-24--zudo-long-cat/gerbers/zudo-long-cat-drops-gerbers.zip
    - Preview: https://raw.githubusercontent.com/Takazudo/zudo-blanks/24bd854471831feb4201bf8e954c4896c6f4f543/orders/2026-12-24--zudo-long-cat/previews/zudo-long-cat-drops.png
-5. **zudo-long-cat-earth**: clouds and a globe behind the cat; back: globes, clouds and a sun
+5. **zudo-long-cat-earth**: clouds drifting across the cat with a globe behind it at the bottom; back: globes, clouds and a sun
    - ZIP: https://raw.githubusercontent.com/Takazudo/zudo-blanks/24bd854471831feb4201bf8e954c4896c6f4f543/orders/2026-12-24--zudo-long-cat/gerbers/zudo-long-cat-earth-gerbers.zip
    - Preview: https://raw.githubusercontent.com/Takazudo/zudo-blanks/24bd854471831feb4201bf8e954c4896c6f4f543/orders/2026-12-24--zudo-long-cat/previews/zudo-long-cat-earth.png
 6. **zudo-long-cat-stars**: meteor lines with ring heads; back: shooting stars with sparks
@@ -94,8 +94,10 @@ missing or cannot be selected, stop and ask me. Do not swap the colour, finish,
 thickness or mark setting for something else.
 
 Small extra charges are expected for Remove Mark, the small board size, production
-file confirmation, and the gold area on the god and crystal designs. List them in
-the summary. If you see any other extra charge, stop and ask me.
+file confirmation, and the gold area on the god and crystal designs. Normal price
+lines for the options above (engineering fee, board, ENIG, colour), shipping, tax and
+duty are expected too. List them all in the summary. If you see any other charge,
+stop and ask me.
 
 ## Check each item before adding it to the cart
 
@@ -111,7 +113,7 @@ Open the Gerber viewer and compare it with the preview picture.
 
 Some viewers draw the back as if seen through the board, so it looks mirrored. That
 is fine. The viewer may also use other colours, so judge the shapes. The black
-circles inside gold rings are artwork, not missing holes. If anything else differs,
+circles inside gold rings and diamonds are artwork, not missing holes. If anything else differs,
 or JLCPCB shows a file error or warning, stop and send me a screenshot.
 
 ## Before payment, send me
@@ -119,10 +121,11 @@ or JLCPCB shows a file error or warning, stop and send me a screenshot.
 - A table of the seven items with file name, quantity, settings and price.
 - Every extra charge by name.
 - The shipping options with price and estimated delivery time.
-- The total, the currency, and any tax, duty or coupon.
+- The total for each shipping option, the currency, and any tax, duty or coupon.
 - A screenshot of the cart.
 
-Then wait for my approval. If the total or any setting changes after I approve, ask
+Then wait for my approval, which must name one shipping option. If it does not, ask
+me before submitting. If the total or any setting changes after I approve, ask
 me again.
 
 ## After I approve and the order is placed
