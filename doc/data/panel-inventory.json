@@ -682,6 +682,97 @@
     ]
   },
   {
+    "directory": "art-zudo-long-cat-crystal",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-crystal.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-crystal-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb",
+        "role": "panel source",
+        "sha256": "ab6b6b66d2a0fac42ce7bc15e6eda4c0e7324775a6fc4d69fc936dea011e4c8b"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-drops",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-drops.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-drops-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb",
+        "role": "panel source",
+        "sha256": "e909c41739281c68bb4f3f68ac58699bdb7a799f3496cdf9a0370b90e03b69ed"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-earth",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-earth.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-earth-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb",
+        "role": "panel source",
+        "sha256": "19a424b2a320913091644563088f5e715a0602a98fe3e437ef214cae3a721ba3"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-god",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-god.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-god-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb",
+        "role": "panel source",
+        "sha256": "e7c162426be04f61425e31e1749962d62ca2e2ea86fcf637a6cd66c25b1b1abf"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-screw",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-screw.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-screw-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb",
+        "role": "panel source",
+        "sha256": "c842f90259db2d0750ca8248046d7f8cbc14548ba313482f9f3ddbba7a55f1ff"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-stars",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-stars.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-stars-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb",
+        "role": "panel source",
+        "sha256": "18736132320ae56f8f42139dc45bf2fa75861ffbee32ee82a06678311fd96678"
+      }
+    ]
+  },
+  {
+    "directory": "art-zudo-long-cat-uneri",
+    "family": "panels/art/zudo-long-cat",
+    "preview": "assets/panels/art-zudo-long-cat-uneri.png",
+    "backPreview": "assets/panels/art-zudo-long-cat-uneri-back.png",
+    "boards": [
+      {
+        "path": "panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb",
+        "role": "panel source",
+        "sha256": "fac31b1a5f22356a63b1ce428013556312afbbb07538e97f85a5f5908ce34141"
+      }
+    ]
+  },
+  {
     "directory": "saucer1-slow-wave-12hp",
     "family": "panels/saucer/slow-wave",
     "preview": "assets/panels/saucer1-slow-wave-12hp.png",

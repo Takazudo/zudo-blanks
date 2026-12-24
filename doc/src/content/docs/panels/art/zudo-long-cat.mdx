@@ -1,0 +1,218 @@
+---
+title: "Zudo Long Cat"
+description: "Seven reversible 3U 6HP panels with a white cat on the front and gold artwork on both faces."
+---
+
+The front shows a long white cat with gold artwork; the back carries a gold pattern on black. Either face can be mounted outward, so one board gives two panel designs.
+
+## Variants
+
+The numbers are the approved artwork IDs.
+
+| Panel | Front | Back |
+| --- | --- | --- |
+| [God](#art-zudo-long-cat-god) | **25M**: Fixed sunburst and stepped rails behind the waving cat | **25M-06**: Partial suns at the side edges with crossing ring systems |
+| [Screw](#art-zudo-long-cat-screw) | **04C**: A ribbon of gold rails winds four times around the cat | **04C-01**: One continuous serpentine rail with small stars |
+| [Uneri](#art-zudo-long-cat-uneri) | **03B**: Double traces follow the wave of the body | **03B-03**: Seven woven strands crossing at the side edges |
+| [Drops](#art-zudo-long-cat-drops) | **22B**: Three tilted rings with hanging ring pendants | **22B-17**: Large concentric arcs, dotted orbits and pendant terminals |
+| [Earth](#art-zudo-long-cat-earth) | **21C**: Clouds around the cat and a globe behind the lower body | **21C-09**: Globe sections, clouds and a radiant sun |
+| [Stars](#art-zudo-long-cat-stars) | **27A**: Meteor traces with ring heads cross the cat | **27A-03**: Shooting stars with ring centres and radiating sparks |
+| [Crystal](#art-zudo-long-cat-crystal) | **29C**: Three angular portals and single crystals around the cat | **29C-09**: A regular field of quartz crystals |
+
+## Board data
+
+All seven boards share the same outline, slots and finish.
+
+| Item | Value |
+| --- | --- |
+| Outline | 30.0 × 128.5 mm |
+| Material | 1.6 mm FR-4, two copper layers |
+| Mounting | Two non-plated slots, 10.28 × 3.2 mm overall; no other holes or vias |
+| Slot centres, front view | (10.16, 3.0) and (19.84, 125.5) mm from the top left |
+| Slot centres, rear view | (19.84, 3.0) and (10.16, 125.5) mm from the top left |
+| Solder mask | Black on both sides |
+| Gold | ENIG on copper, exposed through the solder mask on the same face |
+| Silkscreen | White on the front; none on the back |
+
+The slots are at the top left and bottom right of the front. Turning the panel over left to right moves them to the top right and bottom left, with the top still up. The black circles inside gold rings are solder mask, not holes.
+
+## Files
+
+| Panel | Native board | Gerber and drill package |
+| --- | --- | --- |
+| God | [zudo-long-cat-god.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb) | [zudo-long-cat-god-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-god-gerbers.zip) |
+| Screw | [zudo-long-cat-screw.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb) | [zudo-long-cat-screw-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-screw-gerbers.zip) |
+| Uneri | [zudo-long-cat-uneri.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb) | [zudo-long-cat-uneri-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-uneri-gerbers.zip) |
+| Drops | [zudo-long-cat-drops.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb) | [zudo-long-cat-drops-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-drops-gerbers.zip) |
+| Earth | [zudo-long-cat-earth.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb) | [zudo-long-cat-earth-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-earth-gerbers.zip) |
+| Stars | [zudo-long-cat-stars.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb) | [zudo-long-cat-stars-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-stars-gerbers.zip) |
+| Crystal | [zudo-long-cat-crystal.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb) | [zudo-long-cat-crystal-gerbers.zip](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/zudo-long-cat-crystal-gerbers.zip) |
+
+The [series README](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/README.md) covers the approved sources, the generator, every change from the approved art and the comparison sheets. The [package checksums](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/packages/SHA256SUMS) and [verification record](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/validation/verification.json) belong to these exact ZIPs. The boards are generated; change the source and regenerate instead of editing artwork in KiCad.
+
+## Manufacturing status
+
+Local KiCad DRC and independent checks of the exported Gerber and drill files pass for all seven boards. These steps are **not done**:
+
+- **Supplier acceptance.** Decorative ENIG widths, narrow mask webs, 1:1 mask data and artwork registration need confirmation, as does leaving out thieving or balancing copper. The [manufacturing policy](https://github.com/Takazudo/zudo-blanks/blob/main/artwork-resources/zudo-long-cat/manufacturing/policy.json) lists the questions.
+- **Sample inspection.** No manufactured board has been inspected.
+- **Physical fit.** No board has been tested in a 6HP rack space.
+
+A narrow ring of bare laminate is visible around each slot, mostly under the screw head. The shared slot footprint opens the solder mask 0.4 mm beyond the slot, and artwork copper stays outside that strip. Other panels with this footprint look the same.
+
+## Previews
+
+The previews below are rendered from the copper, solder mask, silkscreen and drill shapes of each native board. The back is shown as seen from the rear. Colours approximate black mask, ENIG and white silkscreen; the images are not CAM approval.
+
+[Manufacturing records](/docs/manufacturing/) · [Assembly guidance](/docs/guides/assembly/) · [Source roles](/docs/guides/engineering/source-of-truth/)
+
+{/* BEGIN GENERATED INVENTORY */}
+
+## Variants and native file roles
+
+Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+
+| Variant | Native files | File roles |
+| --- | ---: | --- |
+| [art-zudo-long-cat-crystal](#art-zudo-long-cat-crystal) | 1 | panel source |
+| [art-zudo-long-cat-drops](#art-zudo-long-cat-drops) | 1 | panel source |
+| [art-zudo-long-cat-earth](#art-zudo-long-cat-earth) | 1 | panel source |
+| [art-zudo-long-cat-god](#art-zudo-long-cat-god) | 1 | panel source |
+| [art-zudo-long-cat-screw](#art-zudo-long-cat-screw) | 1 | panel source |
+| [art-zudo-long-cat-stars](#art-zudo-long-cat-stars) | 1 | panel source |
+| [art-zudo-long-cat-uneri](#art-zudo-long-cat-uneri) | 1 | panel source |
+
+<h3 id="art-zudo-long-cat-crystal">art-zudo-long-cat-crystal</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-crystal.png" alt="Front of art-zudo-long-cat-crystal, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-crystal-back.png" alt="Back of art-zudo-long-cat-crystal, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-crystal)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-crystal.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-drops">art-zudo-long-cat-drops</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-drops.png" alt="Front of art-zudo-long-cat-drops, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-drops-back.png" alt="Back of art-zudo-long-cat-drops, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-drops)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-drops.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-earth">art-zudo-long-cat-earth</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-earth.png" alt="Front of art-zudo-long-cat-earth, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-earth-back.png" alt="Back of art-zudo-long-cat-earth, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-earth)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-earth.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-god">art-zudo-long-cat-god</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-god.png" alt="Front of art-zudo-long-cat-god, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-god-back.png" alt="Back of art-zudo-long-cat-god, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-god)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-god.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-screw">art-zudo-long-cat-screw</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-screw.png" alt="Front of art-zudo-long-cat-screw, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-screw-back.png" alt="Back of art-zudo-long-cat-screw, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-screw)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-screw.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-stars">art-zudo-long-cat-stars</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-stars.png" alt="Front of art-zudo-long-cat-stars, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-stars-back.png" alt="Back of art-zudo-long-cat-stars, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-stars)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-stars.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb) | panel source |
+
+<h3 id="art-zudo-long-cat-uneri">art-zudo-long-cat-uneri</h3>
+
+<div class="face-previews">
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-uneri.png" alt="Front of art-zudo-long-cat-uneri, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Front</figcaption>
+</figure>
+<figure>
+<img src="/assets/panels/art-zudo-long-cat-uneri-back.png" alt="Back of art-zudo-long-cat-uneri, rendered from the native KiCad board" width="520" height="2096" loading="lazy" />
+<figcaption>Back</figcaption>
+</figure>
+</div>
+
+[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-zudo-long-cat-uneri)
+
+| Native file | Role |
+| --- | --- |
+| [zudo-long-cat-uneri.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb) | panel source |
+
+{/* END GENERATED INVENTORY */}

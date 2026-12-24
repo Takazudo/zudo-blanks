@@ -22,6 +22,16 @@ python3 doc/scripts/generate_panel_catalog.py --images --only art-spider-nest
 
 That optional image workflow requires KiCad CLI, Pillow and macOS `sips`; ordinary documentation builds do not. For a layer stack, retain the contact sheet of all selected boards, and preserve image proportions. Do not depict a whole stack as one fabricated PCB.
 
+A family with `"faces": ["front", "back"]` in `doc/data/panel-pages.json` gets one preview per face. `doc/scripts/two_sided_preview.py` draws them from the copper, mask, silkscreen and drill shapes of the native board, and reflects the back once so it appears as seen from the rear. This path runs on Linux and macOS without `sips`. It needs KiCad 10, Pillow, Node and the preview toolchain:
+
+```sh
+npm ci --prefix artwork-resources/pcb-art/preview-source
+python3 doc/scripts/generate_panel_catalog.py --images --only art-zudo-long-cat-god \
+  --kicad-cli artwork-resources/zudo-long-cat/scripts/kicad.sh
+```
+
+`kicad.sh` runs a pinned KiCad container; pass a local `kicad-cli` instead if you have one. Set `BROWSER_EXECUTABLE` to a native Chromium on macOS. Each PNG records its face and the board's SHA256, so the metadata check reports a missing, stale or swapped preview without KiCad.
+
 `python3 doc/scripts/stage_pcb_art_assets.py` stages the curated site resources and canonical viewers. The five-design bundle lives at `/viewers/pcb-art/`; use `?design=kumiko-void&variant=wide` or `variant=standard` for the complete variants. Strip Mine lives at `/viewers/strip-mine/` with its existing pattern 5, Strata/blobs selection. Viewer HTML stays outside `/assets` so the file-details rewriting cannot intercept it.
 
 The viewer build verifies frozen visual geometry; do not regenerate that geometry as a documentation maintenance step. Native PNGs and inspection vectors are illustrations, not fabrication release files. The completed archive is verified read-only by its existing independent verifier; never regenerate its ZIP or CAM bytes.
