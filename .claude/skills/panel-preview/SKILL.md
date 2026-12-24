@@ -7,7 +7,7 @@ description: Maintain source-derived previews and family documentation when a Ki
 
 The site lives in `doc/`, native boards in `panels/`, and frozen visual geometry in
 `artwork-resources/pcb-art/preview-source/`. The completed order archive is
-`order-packages/four-art-series/ordered/`; its setup entry point remains
+`orders/2026-10-10--four-art-series/`; its setup entry point remains
 `scripts/art-order/README.md`.
 
 ## Source and representation

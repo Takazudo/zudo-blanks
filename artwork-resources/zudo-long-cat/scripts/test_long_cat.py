@@ -21,6 +21,7 @@ from fabricate import RULE, build_face, drills, grow, separate, settle, trim_gol
 from svg_regions import BLACK, GOLD, WHITE, resolve_svg
 
 REPO = ROOT.parents[1]
+ORDER = REPO / "orders/2026-12-24--zudo-long-cat"
 PAIRS = {"god": ("25M", "25M-06"), "screw": ("04C", "04C-01"), "uneri": ("03B", "03B-03"), "drops": ("22B", "22B-17"),
          "earth": ("21C", "21C-09"), "stars": ("27A", "27A-03"), "crystal": ("29C", "29C-09")}
 
@@ -201,12 +202,13 @@ class Records(unittest.TestCase):
         render = json.loads((ROOT / "validation/render-comparison.json").read_text())
         self.assertEqual(render["outcome"], "pass")
         self.assertEqual(render["boardSha256"], {n: r["board"]["sha256"] for n, r in index["boards"].items()})
-        self.assertEqual((ROOT / "packages/index.json").read_text(), (ROOT / "validation/verification.json").read_text())
-        sums = dict(reversed(l.split()) for l in (ROOT / "packages/SHA256SUMS").read_text().splitlines())
+        order = json.loads((ORDER / "order.json").read_text())
+        self.assertEqual([line["gerbers"] for line in order["lines"]], [f"gerbers/zudo-long-cat-{p}-gerbers.zip" for p in PRODUCTS])
+        sums = {line["gerbers"].split("/")[1]: line["gerbersSha256"] for line in order["lines"]}
         for name, record in index["boards"].items():
             self.assertEqual(sha(REPO / record["board"]["path"]), record["board"]["sha256"])
             self.assertEqual((record["drc"]["violations"], record["drc"]["unconnected"]), (0, 0))
-            package = ROOT / "packages" / record["package"]["file"]
+            package = ORDER / "gerbers" / record["package"]["file"]
             self.assertEqual(sha(package), record["package"]["sha256"])
             self.assertEqual(sums[package.name], record["package"]["sha256"])
             with zipfile.ZipFile(package) as archive:

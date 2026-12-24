@@ -4,7 +4,7 @@ This directory contains the retained source, immutable revision references, comp
 
 ## Completed four-series order
 
-[Open the completed four-series order](../../order-packages/four-art-series/ordered/README.md). The owner reported completion on 2026-10-10 JST: compact grouped lowers with red6+4, 25 stacks per series, 13 lines each quantity 25. Exact fabrication bytes from PR #24 / storage PR #26 remain in ordinary Git; abandoned candidate exports were removed. The source/history below also includes Woven Maze and standard Kumiko, outside the completed order.
+[Open the completed four-series order](../../orders/2026-10-10--four-art-series/README.md). The owner reported completion on 2026-10-10 JST: compact grouped lowers with red6+4, 25 stacks per series, 13 lines each quantity 25. Exact fabrication bytes from PR #24 / storage PR #26 remain in ordinary Git; abandoned candidate exports were removed. The source/history below also includes Woven Maze and standard Kumiko, outside the completed order.
 
 ## Panel homes
 

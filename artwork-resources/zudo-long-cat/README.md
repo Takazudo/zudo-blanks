@@ -24,7 +24,7 @@ native projects are `panels/art-zudo-long-cat-*`.
 | `footprints/` | Series slot footprint and the library table copied to each project |
 | `scripts/` | Generator, verifier, comparison sheets and tests |
 | `validation/` | `verification.json`, comparison sheets and detail crops |
-| `packages/` | One Gerber and drill ZIP per board, with an index and checksums |
+| `../../orders/2026-12-24--zudo-long-cat/` | Factory ZIPs, order settings and previews |
 | `generated/` | Ignored working output |
 
 ## Regenerate
@@ -40,13 +40,13 @@ pip install -r scripts/requirements.txt
 python scripts/build_boards.py      # native projects and the adaptation log
 python scripts/verify.py            # DRC, export, CAM checks and packages
 python scripts/sheets.py            # approved, adapted and CAM comparison sheets
-cp generated/packages/* packages/   # publish a verified set
+python scripts/make_order.py        # refresh the prepared order folder
 python -m unittest discover -s scripts
 ```
 
 `build_boards.py` is deterministic: the same input gives the same bytes. KiCad
 writes the export time into Gerber files, so package hashes change with each
-export. `contentSha256` in the index leaves those lines out and stays stable.
+export. `contentSha256` in `verification.json` leaves those lines out and stays stable.
 
 ## Conversion
 

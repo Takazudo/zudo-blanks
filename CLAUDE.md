@@ -28,9 +28,8 @@ For the full file structure documentation, see `/doc/src/content/docs/overview/f
 - `/footprints/` - **Shared KiCad footprint library**
 - `/symbols/` - **Shared KiCad symbol library** (minimal)
 - `/artwork-resources/` - **Source artwork files** (AI, SVG)
-  - `zudo-long-cat/` - Approved art, board generator, checks and Gerber packages for the two-sided `art-zudo-long-cat-*` panels
-- `/jlcpcb-order-snapshots/` - **JLCPCB order history** (`{date}-{panel}/`)
-- `/order-packages/four-art-series/ordered/` - Frozen completed four-series order deliverables and provenance; source/generation material remains in panels and artwork-resources
+  - `zudo-long-cat/` - Approved art, board generator and checks for the two-sided `art-zudo-long-cat-*` panels
+- `/orders/` - **Factory orders**, one folder per order (`{date}--{name}/`); read `orders/README.md` first. Files of a placed order are frozen
 - `/doc/` - **zudo-doc documentation site**
 - `/__inbox/` - **Temporary files** (gitignored)
 

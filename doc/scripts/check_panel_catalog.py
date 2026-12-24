@@ -54,7 +54,7 @@ kumiko = (DOCS / "panels/art/kumiko-void.mdx").read_text()
 assert "variant=wide" in kumiko and "variant=standard" in kumiko and "reference only" in kumiko
 assert '/viewers/strip-mine/' in (DOCS / "panels/art/strip-mine.mdx").read_text()
 # The completed cart is external, pinned, and exact; no entire archive copied into site assets.
-completion = json.loads((ROOT / "order-packages/four-art-series/ordered/completion.json").read_text())
+completion = json.loads((ROOT / "orders/2026-10-10--four-art-series/completion.json").read_text())
 order_page = (DOCS / "manufacturing/order.mdx").read_text()
 commit = "f31c49d3cad0364033c18d4f91d07139ea4872f5"
 for package in completion["packages"]:

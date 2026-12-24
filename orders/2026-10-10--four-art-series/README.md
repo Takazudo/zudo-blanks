@@ -27,7 +27,7 @@ Run from the repository root:
 /tmp/art-order-venv/bin/python artwork-resources/pcb-art/manufacturing/verify_ordered.py
 ```
 
-See [setup and generation guidance](../../../scripts/art-order/README.md). Verification checks exact source/native membership, geometry partition, DRC bindings, ZIP/CAM completeness, settings, quantities, original provenance and current checksums. It does not repeat KiCad exports or the exhaustive width certificate, and does not verify supplier acceptance or delivered physical boards.
+See [setup and generation guidance](../../scripts/art-order/README.md). Verification checks exact source/native membership, geometry partition, DRC bindings, ZIP/CAM completeness, settings, quantities, original provenance and current checksums. It does not repeat KiCad exports or the exhaustive width certificate, and does not verify supplier acceptance or delivered physical boards.
 
 ## Cleanup and source boundaries
 

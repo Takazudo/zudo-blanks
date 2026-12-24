@@ -10,7 +10,7 @@ from retain_order_bundle import restore, local_editor_state
 
 SOURCE = '27481603195bb1318a0086d119294a5725dd36a0'
 RUN = '37833323671'
-DEFAULT = Path(__file__).resolve().parents[3] / 'order-packages/four-art-series/ordered'
+DEFAULT = Path(__file__).resolve().parents[3] / 'orders/2026-10-10--four-art-series'
 
 
 def verify_ordered(snapshot=DEFAULT):

@@ -31,9 +31,10 @@ from svg_regions import BLACK, EMPTY, GOLD, WHITE, polygons, resolve_svg
 REPO = ROOT.parents[1]
 KICAD = str(ROOT / "scripts/kicad.sh")
 RULE, TOL = POLICY["rulesMm"], POLICY["toleranceMm"]
-LAYERS = {"F.Cu": "F_Cu", "B.Cu": "B_Cu", "F.Mask": "F_Mask", "B.Mask": "B_Mask", "F.SilkS": "F_Silkscreen",
-          "Edge.Cuts": "Edge_Cuts"}
-ABSENT = {"B.SilkS": "B_Silkscreen", "F.Paste": "F_Paste", "B.Paste": "B_Paste"}
+# File endings are the ones KiCad uses for fabrication, as in the previous order.
+LAYERS = {"F.Cu": "F_Cu.gtl", "B.Cu": "B_Cu.gbl", "F.Mask": "F_Mask.gts", "B.Mask": "B_Mask.gbs",
+          "F.SilkS": "F_Silkscreen.gto", "Edge.Cuts": "Edge_Cuts.gm1"}
+ABSENT = {"B.SilkS": "B_Silkscreen.gbo", "F.Paste": "F_Paste.gtp", "B.Paste": "B_Paste.gbp"}
 REFERENCE_DRILL = REPO / "panels/alumi-blanks-v1-3U-6hp/gerber/6hp-NPTH.drl"
 RINGS = {"drops": 18, "stars": 9}
 LAMINATE = "#6f9a72"  # evidence colour for an opening without copper
@@ -63,7 +64,7 @@ def export(name, out):
     shutil.rmtree(target, ignore_errors=True)
     (target / "absent").mkdir(parents=True)
     run("pcb", "drc", "--format", "json", "--units", "mm", "--severity-all", "--output", f"{target}/drc.json", str(board))
-    common = ["--precision", "6", "--no-protel-ext"]
+    common = ["--precision", "6"]
     run("pcb", "export", "gerbers", "--layers", ",".join(LAYERS), *common, "--output", f"{target}/", str(board))
     run("pcb", "export", "gerbers", "--layers", ",".join(ABSENT), *common, "--output", f"{target}/absent/", str(board))
     run("pcb", "export", "drill", "--format", "excellon", "--drill-origin", "absolute", "--excellon-units", "mm",
@@ -152,7 +153,7 @@ def check(args):
         need(token not in text, f"Unexpected board item {token}")
     need(text.count("(pad ") == 2 and text.count("np_thru_hole") == 2, "Pad inventory")
 
-    outline = read_outline(cam / f"{name}-Edge_Cuts.gbr")
+    outline = read_outline(cam / f"{name}-Edge_Cuts.gm1")
     rectangle = outline.is_ring and Polygon(outline).equals(box(0, 0, BOARD_W, BOARD_H))
     need(rectangle, "Outline is not one closed 30 x 128.5 rectangle")
     slots, hits = read_drill(cam / f"{name}-NPTH.drl")
@@ -165,9 +166,9 @@ def check(args):
     geometry = {}
     for layer, suffix in LAYERS.items():
         if layer != "Edge.Cuts":
-            geometry[layer], _ = read_gerber(cam / f"{name}-{suffix}.gbr")
+            geometry[layer], _ = read_gerber(cam / f"{name}-{suffix}")
     for layer, suffix in ABSENT.items():
-        empty, count = read_gerber(cam / "absent" / f"{name}-{suffix}.gbr")
+        empty, count = read_gerber(cam / "absent" / f"{name}-{suffix}")
         need(empty.is_empty and not count, f"{layer} is not empty")
 
     holes = drills("front")
@@ -248,8 +249,9 @@ def check(args):
             rings[face] = check_rings(product, face, seen[face], copper_seen[face], drills(face))
             need(rings[face]["found"] == RINGS[product] and not rings[face]["failed"], f"{face} rings {rings[face]}")
 
-    files = [cam / f"{name}-{s}.gbr" for s in LAYERS.values()] + [cam / f"{name}-NPTH.drl", cam / f"{name}-PTH.drl",
-                                                                 cam / f"{name}-job.gbrjob"]
+    # The empty plated drill file and the job file stay out: the job file lists paste
+    # and rear silkscreen layers that these boards do not have.
+    files = [cam / f"{name}-{s}" for s in LAYERS.values()] + [cam / f"{name}-NPTH.drl"]
     archive = Path(out) / "packages" / f"{name}-gerbers.zip"
     archive.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
@@ -259,7 +261,7 @@ def check(args):
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, f.read_bytes(), compresslevel=9)
     with zipfile.ZipFile(archive) as z:
-        need(z.testzip() is None and len(z.namelist()) == 9, "Archive integrity")
+        need(z.testzip() is None and len(z.namelist()) == 7, "Archive integrity")
         for f in files:
             need(sha(z.read(f.name)) == sha(f), f"Archive bytes {f.name}")
     views(name, geometry, Path(out) / "views")
@@ -324,9 +326,6 @@ def main():
         text = json.dumps(index, indent=2) + "\n"
         (ROOT / "validation").mkdir(exist_ok=True)
         (ROOT / "validation/verification.json").write_text(text)
-        (out / "packages/index.json").write_text(text)
-        (out / "packages/SHA256SUMS").write_text("".join(
-            f'{b["package"]["sha256"]}  {b["package"]["file"]}\n' for b in boards.values()))
     raise SystemExit(any(b["outcome"] != "pass" for b in boards.values()))
 
 

@@ -26,7 +26,7 @@ separate). Develop with `cd doc && pnpm install --frozen-lockfile && pnpm dev` a
 - `footprints/` - Shared KiCad footprint library
 - `symbols/` - KiCad symbol library (minimal)
 - `artwork-resources/` - Source artwork files (AI, SVG)
-- `jlcpcb-order-snapshots/` - JLCPCB order history
+- `orders/` - Factory orders, one folder each ([index and rules](orders/README.md))
 - `doc/` - zudo-doc documentation site
 - `.github/` - GitHub Actions CI/CD
 
@@ -34,7 +34,7 @@ separate). Develop with `cd doc && pnpm install --frozen-lockfile && pnpm dev` a
 
 1. Design panel in KiCad (Edge.Cuts outline, mounting holes, silkscreen)
 2. Export Gerber files
-3. Order from JLCPCB
+3. Collect the factory files in a new folder under `orders/`, then order from JLCPCB
 
 ## Documentation maintenance and delivery
 
@@ -55,4 +55,4 @@ and [PR #28](https://github.com/Takazudo/zudo-blanks/pull/28) are merged.
 
 ## Completed PCB art order archive
 
-[Open the completed four-series order](order-packages/four-art-series/ordered/README.md): Coral Vault, Fault Line, Kumiko Void wide and Spider Nest, with compact grouped lowers and the red6+4 split. The owner reported completion on 2026-10-10 JST: 25 stacks per series, 100 artworks / 850 useful PCB pieces, 13 lines at quantity 25. The retained fabrication files are committed in ordinary Git. The last verified quote was ¥204,169 (¥189,963 manufacturing + ¥14,206 shipping); this is not a receipt or final paid amount.
+[Open the completed four-series order](orders/2026-10-10--four-art-series/README.md): Coral Vault, Fault Line, Kumiko Void wide and Spider Nest, with compact grouped lowers and the red6+4 split. The owner reported completion on 2026-10-10 JST: 25 stacks per series, 100 artworks / 850 useful PCB pieces, 13 lines at quantity 25. The retained fabrication files are committed in ordinary Git. The last verified quote was ¥204,169 (¥189,963 manufacturing + ¥14,206 shipping); this is not a receipt or final paid amount.

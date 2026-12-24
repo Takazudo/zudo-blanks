@@ -111,7 +111,7 @@ def rotate_drc_witness_loops(items, native, board_id, extra_witnesses=()):
 
 def build(output=OUT, *, profile=None, variant=None, evidence_path=None):
     variant = variant or ("split-red" if profile else "grouped")
-    if output.resolve().is_relative_to(ROOT / "order-packages"):
+    if output.resolve().is_relative_to(ROOT / "orders"):
         raise ValueError("Completed order archives cannot be generation outputs")
     policy = json.loads(POLICY.read_text())
     manifest = json.loads(PCB_MANIFEST.read_text())
