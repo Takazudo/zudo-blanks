@@ -183,7 +183,9 @@ class Records(unittest.TestCase):
         self.assertEqual(index["outcome"], "pass")
         self.assertEqual(index["policySha256"], sha(ROOT / "manufacturing/policy.json"))
         self.assertEqual(set(index["boards"]), {f"zudo-long-cat-{p}" for p in PRODUCTS})
-        self.assertEqual(json.loads((ROOT / "validation/render-comparison.json").read_text())["outcome"], "pass")
+        render = json.loads((ROOT / "validation/render-comparison.json").read_text())
+        self.assertEqual(render["outcome"], "pass")
+        self.assertEqual(render["boardSha256"], {n: r["board"]["sha256"] for n, r in index["boards"].items()})
         self.assertEqual((ROOT / "packages/index.json").read_text(), (ROOT / "validation/verification.json").read_text())
         sums = dict(reversed(l.split()) for l in (ROOT / "packages/SHA256SUMS").read_text().splitlines())
         for name, record in index["boards"].items():
@@ -199,7 +201,7 @@ class Records(unittest.TestCase):
     def test_native_projects(self):
         for name in PRODUCTS:
             folder = REPO / f"panels/art-zudo-long-cat-{name}"
-            self.assertEqual({p.name for p in folder.iterdir() if p.suffix not in (".kicad_prl",)},
+            self.assertEqual({p.name for p in folder.iterdir() if p.suffix not in (".kicad_prl", ".lck")},
                              {f"zudo-long-cat-{name}.kicad_pcb", f"zudo-long-cat-{name}.kicad_pro", "fp-lib-table", "README.md"})
             rules = json.loads((folder / f"zudo-long-cat-{name}.kicad_pro").read_text())["board"]["design_settings"]
             self.assertEqual([k for k, v in rules["rule_severities"].items() if v != "error"], ["missing_courtyard"])

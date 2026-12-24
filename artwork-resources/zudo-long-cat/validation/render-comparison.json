@@ -1,6 +1,15 @@
 {
   "method": "Chromium rendering of the adapted SVG against CAM, whole board; null means no unexplained difference",
   "outcome": "pass",
+  "boardSha256": {
+    "zudo-long-cat-god": "e7c162426be04f61425e31e1749962d62ca2e2ea86fcf637a6cd66c25b1b1abf",
+    "zudo-long-cat-screw": "c842f90259db2d0750ca8248046d7f8cbc14548ba313482f9f3ddbba7a55f1ff",
+    "zudo-long-cat-uneri": "fac31b1a5f22356a63b1ce428013556312afbbb07538e97f85a5f5908ce34141",
+    "zudo-long-cat-drops": "e909c41739281c68bb4f3f68ac58699bdb7a799f3496cdf9a0370b90e03b69ed",
+    "zudo-long-cat-earth": "4d5fdd36f7d26e9aabcb973dca7f14c8f78a0d7851e6ae78f25744e2b07cec9d",
+    "zudo-long-cat-stars": "18736132320ae56f8f42139dc45bf2fa75861ffbee32ee82a06678311fd96678",
+    "zudo-long-cat-crystal": "ab6b6b66d2a0fac42ce7bc15e6eda4c0e7324775a6fc4d69fc936dea011e4c8b"
+  },
   "boards": {
     "zudo-long-cat-god": {
       "front": {

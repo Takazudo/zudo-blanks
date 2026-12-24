@@ -28,7 +28,8 @@ native projects are `panels/art-zudo-long-cat-*`.
 
 ## Regenerate
 
-Python 3.13, Node 22 with Playwright Chromium, and Docker are needed. Set
+Python 3.13, Node 22 with Playwright Chromium, and Docker are needed. If Node
+cannot resolve `playwright`, install it and set `NODE_PATH` to its `node_modules`. Set
 `KICAD_CLI` to use a local KiCad 10 binary instead of the pinned image.
 
 ```sh
@@ -61,8 +62,12 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
 
 ## Visible changes from the approved art
 
-- Top and bottom bands are new, as described above. Rear corner circles marked
-  display-only in the archive are removed.
+`manufacturing/adaptations.json` holds the full list. The main ones are:
+
+- Top and bottom bands are new, as described above. Some fronts gain a small star,
+  dot or quartz in the lower band.
+- Rear corner circles marked display-only in the archive are removed. So is one
+  star at the extreme top of the Screw back, where the rail slot sits.
 - Artwork stops around each slot and at the board edge.
 - Gold strokes thinner than 0.262 mm are raised to that width. Tapered rays keep
   their length with a constant-width core, so their tips are blunt.
@@ -70,7 +75,7 @@ export. `contentSha256` in the index leaves those lines out and stays stable.
   acute corners in the Crystal facets, the crossings on God, Uneri and Drops, and
   the points where Stars meteor tails meet their sparks.
 - On the Earth front, the black line between the two right-hand landmasses is
-  widened to 0.26 mm so that they stay separate.
+  widened to 0.26 mm so that they stay visibly divided.
 - White hairlines about 0.1 mm wide between the Stars front meteor traces are left
   black. They are below the 0.15 mm silkscreen limit.
 - Three strokes in 04C-01 have an invalid negative width in the source. Some

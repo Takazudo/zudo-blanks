@@ -115,7 +115,7 @@ def earth_front(e):
            "Q147 1056 65 1388 C 56 1424 50 1447 46 1470 L197 1470 C 201 1447 207 1424 215 1388 C305 982", 2, BODY)
     # The hairline between two landmasses is 0.05 to 0.2 mm wide in the proof.
     e.swap("M69-158L124-162L165-113L129-66", "M69-158L120.9-159.1L163.6-111.6L129-66", 1,
-           "Black line between the two right-hand landmasses widened to 0.26 mm so that they stay separate.")
+           "Black line between the two right-hand landmasses widened to 0.26 mm so that they stay visibly divided.")
     e.log.append("More of the existing low globe becomes visible in the new lower band; its position is unchanged.")
 
 

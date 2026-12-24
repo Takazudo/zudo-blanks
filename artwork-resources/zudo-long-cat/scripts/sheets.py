@@ -5,6 +5,7 @@ import argparse
 import json
 import re
 import subprocess
+from hashlib import sha256
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
@@ -174,7 +175,9 @@ def main():
     failed = [f"{n} {face} {k} {v}" for n, faces in checks.items() for face, r in faces.items() for k, v in r.items() if v]
     (out / "render-comparison.json").write_text(json.dumps({
         "method": "Chromium rendering of the adapted SVG against CAM, whole board; null means no unexplained difference",
-        "outcome": "fail" if failed else "pass", "boards": checks}, indent=2) + "\n")
+        "outcome": "fail" if failed else "pass",
+        "boardSha256": {n: sha256((ROOT.parents[1] / f"panels/art-{n}/{n}.kicad_pcb").read_bytes()).hexdigest() for n in checks},
+        "boards": checks}, indent=2) + "\n")
     print("render comparison", "fail" if failed else "pass", *failed, sep="\n  " if failed else " ")
     for product in PRODUCTS:
         sheet(work, product, out)
