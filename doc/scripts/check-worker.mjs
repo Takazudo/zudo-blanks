@@ -8,8 +8,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = path.join(root, 'dist');
-const ignored = (await readFile(path.join(dist, '.assetsignore'), 'utf8')).split(/\r?\n/);
-const hidden = ['_worker.js', '_zfb_inner.mjs', ...(await readdir(dist)).filter(p => p.endsWith('.wasm'))];
+const ignored = (await readFile(path.join(dist, '.assetsignore'), 'utf8')).split(/\r?\n/).map(line => line.replace(/^\//, ''));
+const hidden = ['_worker.js', '_zfb_inner.mjs', '.zfb-cloudflare-modules.json', ...(await readdir(dist)).filter(p => p.endsWith('.wasm'))];
 for (const name of hidden) assert(ignored.includes(name), `Missing generated asset exclusion: ${name}`);
 async function inspect(dir) {
   for (const item of await readdir(dir, { withFileTypes: true })) {
@@ -69,7 +69,7 @@ try {
     assert.equal(target.pathname, to, `Redirect target ${from}`);
     assert.equal(target.searchParams.get('verification'), 'preserved', `Query lost ${from}`);
   }
-  for (const [from, to] of [['/pj/zblanks/assets/models/adapter-3u-to-1u.step','/assets/models/adapter-3u-to-1u.step'], ['/pj/zblanks/files/models/plain-3u-8hp.stl/', '/files/models/plain-3u-8hp.stl/'], ['/pj/zblanks/docs/claude-md/', '/docs/claude-md/']]) {
+  for (const [from, to] of [['/pj/zblanks/assets/models/adapter-3u-to-1u.step','/assets/models/adapter-3u-to-1u.step'], ['/pj/zblanks/files/models/plain-3u-8hp.stl/', '/files/models/plain-3u-8hp.stl/'], ['/pj/zblanks/docs/claude-md/', '/docs/claude/instructions/']]) {
     const response = await fetch(base + from + '?state=kept', { redirect: 'manual' });
     assert.equal(response.status, 301);
     const location = new URL(response.headers.get('location'), base);

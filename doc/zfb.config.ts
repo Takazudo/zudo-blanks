@@ -9,6 +9,10 @@ export default defineConfig({
     siteUrl: "https://zudo-blanks.zudolab.dev",
     base: "/",
     githubUrl: "https://github.com/Takazudo/zudo-blanks",
+    // Keep the original look and the full-width layout of pages without headings;
+    // newer zudo-doc releases default to the Graphite pack and a reserved TOC column.
+    themePack: "classic",
+    reserveTocSpace: false,
     onBrokenMarkdownLinks: "error",
     llmsTxt: true,
     sidebarResizer: true,
@@ -24,16 +28,14 @@ export default defineConfig({
     agentExport: false,
     mcp: false,
     adapter: "@takazudo/zfb-adapter-cloudflare",
-    siteTreeNavSecondary: ["claude", "claude-md", "claude-skills", "archive"],
+    siteTreeNavSecondary: ["claude", "archive"],
     home: {
       wide: true,
       introMarkdown: "Blank panels, layered PCB art and practical source files for modular synthesizers.\n\n[Browse panels](/docs/panels/) · [Explore 3D & files](/docs/models/)",
     },
-    claudeResources: {
-      claudeDir: "../.claude",
-      projectRoot: ".",
-      scanRoot: "..",
-    },
+    docSources: [
+      { id: "claude", preset: "claude-code", root: "../.claude", scanRoot: "..", mount: "claude" },
+    ],
     footer: {
       links: [],
       copyright: "Copyright © 2026 Takazudo. Built with zudo-doc.",
