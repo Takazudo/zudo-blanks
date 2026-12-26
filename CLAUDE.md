@@ -8,7 +8,7 @@ This is a hardware project for designing blank panels for modular synthesizers. 
 
 ## Documentation delivery
 
-The documentation uses published zudo-doc 6.0.2, zfb 4.3.2, and the Cloudflare
+The documentation uses published zudo-doc 19.3.1, zfb 10.2.0, and the Cloudflare
 Workers Static Assets adapter. Its prepared URL is https://zudo-blanks.zudolab.dev
 with base `/`. Validation is credential-free; no automatic remote deployment is
 configured. Production activation and the old-host cutover remain a separate

@@ -22,9 +22,5 @@ pnpm-debug.log*
 # Cloudflare Wrangler
 .wrangler/
 
-# Generated Claude resource mirrors
+# Generated from repository instructions and skills by docSources
 src/content/docs/claude/
-src/content/docs/claude-md/
-src/content/docs/claude-skills/
-src/content/docs/claude-agents/
-src/content/docs/claude-commands/

@@ -1,18 +1,18 @@
-import type { JSX } from "@takazudo/zfb/zudo-react/jsx-runtime";
+import type { PageContext, PathsContext, StaticPropsContext } from "@takazudo/zfb/content";
+import type { DocPageBaseProps } from "@takazudo/zudo-doc/doc-page-props";
 import { routeContext } from "virtual:zudo-doc-route-context";
 import {
-  createRouteContext,
+  getDocPageStaticProps,
   type RouteContextPayload,
 } from "@takazudo/zudo-doc/route-context";
-import { createChrome } from "@takazudo/zudo-doc/chrome";
+import { createChromeLoader } from "@takazudo/zudo-doc/chrome";
 import { DocHistoryBoundary as DocHistory } from "@takazudo/zudo-doc/doc-history-area";
 import { defineChromeBindings } from "@takazudo/zudo-doc/chrome-bindings";
 import { chromeBindings } from "virtual:zudo-doc-chrome-bindings";
 import migratedDocHistoryMeta from "../../.zfb/migrated-doc-history-meta.json";
 
 const ctx = routeContext as unknown as RouteContextPayload;
-const routeCtx = createRouteContext(ctx);
-const { renderDocPage } = createChrome(routeCtx, {
+const loadPage = createChromeLoader(ctx, {
   ...chromeBindings,
   ...defineChromeBindings({
     DocHistory,
@@ -27,7 +27,8 @@ const { renderDocPage } = createChrome(routeCtx, {
 
 export const frontmatter = { title: "Docs" };
 
-export function paths(): Array<{ params: { slug: string[] }; props: unknown }> {
+export async function paths({ content }: PathsContext) {
+  const { routeCtx } = await loadPage(content);
   const locale = routeCtx.defaultLocale;
   const source = routeCtx.resolveNavSource(locale, undefined);
   return routeCtx.buildDocRouteEntries({
@@ -40,10 +41,15 @@ export function paths(): Array<{ params: { slug: string[] }; props: unknown }> {
   }));
 }
 
-type PageArgs = { params: { slug: string[] } } & Record<string, unknown>;
+export const getStaticProps = (context: StaticPropsContext) =>
+  getDocPageStaticProps(context, ctx.settings);
 
-export default function DocsPage(props: PageArgs): JSX.Element {
-  return renderDocPage(props as never, {
+export default async function DocsPage(
+  props: DocPageBaseProps,
+  { content }: PageContext,
+) {
+  const { routeCtx, chrome } = await loadPage(content);
+  return chrome.renderDocPage(props, {
     locale: routeCtx.defaultLocale,
     docHistoryContentDir: routeCtx.settings.docsDir,
   });
