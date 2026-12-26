@@ -3,15 +3,15 @@
 The source is `doc/`; hardware remains in `panels/`. The prepared destination is
 https://zudo-blanks.zudolab.dev with `base: "/"` and framework `/docs/` routes.
 The site uses published `@takazudo/zudo-doc` / `@takazudo/zudo-doc-history-server`
-6.0.2 and `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
-`@takazudo/zfb-adapter-cloudflare` 4.3.2. Cloudflare root hosting is configured
+19.3.1 and `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
+`@takazudo/zfb-adapter-cloudflare` 10.2.0. Cloudflare root hosting is configured
 in `wrangler.jsonc` and validated without credentials. Production activation and
 the old-host cutover have not been established. Documentation maintenance
 authorizes no deployment, DNS change, or release.
 
 ## Local and CI verification
 
-Use Node 22 and the package's pinned pnpm. From the repository root:
+Use Node 26.15 or later and the package's pinned pnpm. From the repository root:
 
 ```bash
 pnpm --dir doc install --frozen-lockfile
@@ -35,6 +35,11 @@ python3 -m pip install -r scripts/art-order/requirements.txt
 python3 artwork-resources/pcb-art/manufacturing/verify_ordered.py
 ```
 
+A checkout that was built with zudo-doc 13 or earlier can still hold generated
+pages in `doc/src/content/docs/claude/`, `claude-md/`, and `claude-skills/`.
+`docSources` refuses to overwrite files it did not write, so delete the ones whose
+frontmatter has `generated: true` before the first build.
+
 Use the personal heavy-test guard around a local production build or browser suite
 when that guard is installed. GitHub-hosted CI uses an isolated runner and a job
 timeout. The documentation workflow tests a pull request's merge result against
@@ -52,12 +57,12 @@ when Git rename detection follows duplicate overlays or misses edited moves.
 It supplies supported chrome metadata before rendering and reconciles history
 JSON afterward; `check:history` verifies both against full Git history.
 
-Published zudo-doc 6.0.2 still bounds default first/last metadata queries to the
+Published zudo-doc 19.3.1 still bounds default first/last metadata queries to the
 configured content roots. A page that arrives from outside those roots can receive
 the move date as its creation date, while the revision-history API retains the
 earlier revisions. The [upstream reproduction](https://github.com/zudolab/zudo-doc/issues/2517#issuecomment-6111082841)
 tracks that metadata defect; closing the older issue did not change this
-pre-build behavior between 6.0.0 and 6.0.2. `scripts/reconcile-history.mjs` uses
+pre-build behavior, and 19.3.1 still reproduces it. `scripts/reconcile-history.mjs` uses
 `collectContentFiles` / `getDocHistoryAsync` and `data/route-migration.json` to
 restore original creation metadata before rendering and canonical revisions
 afterward. `check:history` verifies both against full Git history. The current
@@ -79,8 +84,9 @@ Pillow or macOS `sips`. Normal builds reuse committed images. Native board image
 regeneration is a separate, intentional maintenance task; never refresh frozen
 geometry or retained order files to make a docs check pass.
 
-For interactive review, run `pnpm exec wrangler dev --local` from `doc/` after a
-build. `check:browser` launches the preview toolchain's Linux Chromium. On a host
+For interactive review, run `pnpm exec wrangler dev --local` (or `pnpm preview`)
+from `doc/` after a build. `zfb preview` needs a separate Cloudflare Build Output
+package that this site does not configure. `check:browser` launches the preview toolchain's Linux Chromium. On a host
 that cannot execute that binary, set `BROWSER_EXECUTABLE` to a native Chromium and
 leave it unset in CI. Review desktop/mobile and light/dark pages; search; History/Compare;
 transitions; sidebar focus, broaden and restore; direct reloads; query/hash links;

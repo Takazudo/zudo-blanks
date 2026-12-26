@@ -8,7 +8,7 @@ This project contains KiCad PCB designs for blank panels in various HP widths fo
 
 ## Documentation
 
-The zudo-doc 6.0.2 site organizes [Panels](doc/src/content/docs/panels/index.mdx),
+The zudo-doc 19.3.1 site organizes [Panels](doc/src/content/docs/panels/index.mdx),
 [3D & Files](doc/src/content/docs/models/index.mdx),
 [Manufacturing](doc/src/content/docs/manufacturing/index.mdx),
 [Guides](doc/src/content/docs/guides/index.mdx), and

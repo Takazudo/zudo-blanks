@@ -1,9 +1,9 @@
 # doc/ — zudo-doc documentation
 
-Use Node 22+, pinned pnpm 10.28.1, and the committed lockfile. The installed
-packages are `@takazudo/zudo-doc` and `@takazudo/zudo-doc-history-server` 6.0.2,
+Use Node 26.15+, pinned pnpm 10.28.1, and the committed lockfile. The installed
+packages are `@takazudo/zudo-doc` and `@takazudo/zudo-doc-history-server` 19.3.1,
 with `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
-`@takazudo/zfb-adapter-cloudflare` 4.3.2. All content is English. The site root
+`@takazudo/zfb-adapter-cloudflare` 10.2.0. All content is English. The site root
 is `/`; documentation routes retain `/docs/`.
 
 Write pages in `src/content/docs/`. The five main sections are panels, models,
@@ -13,14 +13,15 @@ archive navigation. Use relative MDX links and add compatibility mappings whenev
 moving a published page. Keep useful editorial prose outside generated regions.
 
 Use native MDX/HTML and authored CSS. Intrinsic markup uses `class`, not
-`className`. Released 6.0.1 accepts MDX components that declare required typed
+`className`. zudo-doc accepts MDX components that declare required typed
 props; this site keeps native MDX/HTML and has no custom-component registration.
 Keep released CSS layers, package-base tsconfig and route seams, and
-`DocHistoryBoundary` integration. Published 6.0.2 has no `initialPathMode`
-sidebar option, so the native filesystem hierarchy stays in place.
+`DocHistoryBoundary` integration. The native filesystem hierarchy stays in
+place; no custom sidebar definition is configured.
 
-Project Claude resources are generated from repository instructions and skills;
-do not edit generated `claude-*` pages or publish machine-global skills. Keep
+Project Claude resources are generated from repository instructions and skills by
+`docSources` into the gitignored `src/content/docs/claude/`; do not edit those
+generated pages or publish machine-global skills. Keep
 history, comparison and generated history JSON; leave history-skip variables unset.
 `scripts/reconcile-history.mjs` restores original dates and canonical revisions
 for pages moved across content roots, using the published history API and
