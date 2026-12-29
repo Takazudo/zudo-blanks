@@ -2,7 +2,7 @@
 
 The source is `doc/`; hardware remains in `panels/`. The prepared destination is
 https://zudo-blanks.zudolab.dev with `base: "/"` and framework `/docs/` routes.
-The site uses published `@takazudo/zudo-doc` / `@takazudo/zudo-doc-history-server`
+The site uses published `@takazudo/zudo-circuit-doc` 0.7.1, `@takazudo/zudo-doc` / `@takazudo/zudo-doc-history-server`
 19.3.1 and `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
 `@takazudo/zfb-adapter-cloudflare` 10.2.0. Cloudflare root hosting is configured
 in `wrangler.jsonc` and validated without credentials. Production activation and
@@ -14,8 +14,9 @@ authorizes no deployment, DNS change, or release.
 Use Node 26.15 or later and the package's pinned pnpm. From the repository root:
 
 ```bash
-pnpm --dir doc install --frozen-lockfile
+pnpm install --frozen-lockfile
 npm ci --prefix artwork-resources/pcb-art/preview-source
+pnpm exec zudo-circuit-doc check
 cd doc
 pnpm check:content
 pnpm check:accessories
@@ -31,9 +32,18 @@ pnpm check:history
 pnpm exec wrangler deploy --dry-run --outdir /tmp/zudo-blanks-worker-dry-run
 pnpm check:worker
 cd ..
+pnpm exec zudo-circuit-doc check-built
+pnpm exec zudo-circuit-doc scan
 python3 -m pip install -r scripts/art-order/requirements.txt
 python3 artwork-resources/pcb-art/manufacturing/verify_ordered.py
 ```
+
+The lockfile is at the repository root, and `doc/` is the only workspace package.
+`zudo-circuit-doc check` compares the generated component pages with the evidence,
+which is empty because panels have no components. After a build, `check-built` checks
+those pages and `scan` fails on any restricted file under `doc/public/` that is not
+listed in `circuit/publication/assets.json`. See
+[circuit/checks/README.md](../circuit/checks/README.md) for what each check proves.
 
 A checkout that was built with zudo-doc 13 or earlier can still hold generated
 pages in `doc/src/content/docs/claude/`, `claude-md/`, and `claude-skills/`.
@@ -88,7 +98,8 @@ For interactive review, run `pnpm exec wrangler dev --local` (or `pnpm preview`)
 from `doc/` after a build. `zfb preview` needs a separate Cloudflare Build Output
 package that this site does not configure. `check:browser` launches the preview toolchain's Linux Chromium. On a host
 that cannot execute that binary, set `BROWSER_EXECUTABLE` to a native Chromium and
-leave it unset in CI. Review desktop/mobile and light/dark pages; search; History/Compare;
+leave it unset in CI. `node circuit/checks/model-stage.mjs`, run from the repository root with
+the same variables, checks the 3D view on `/docs/overview/`. Review desktop/mobile and light/dark pages; search; History/Compare;
 transitions; sidebar focus, broaden and restore; direct reloads; query/hash links;
 all viewer controls including Kumiko wide/standard and Strip Mine pattern 5,
 Strata/blobs; representative redirects; mechanical downloads; and the M3 spacer

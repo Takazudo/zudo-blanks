@@ -21,14 +21,18 @@ export default defineConfig({
     imageEnlarge: true,
     dynamicPageTransition: true,
     docHistory: true,
+    // Generated from the component evidence, so these pages have no edit history of their own.
+    docHistoryExclude: ["components", "components/**"],
     assetViewer: true,
     assetViewerIndex: true,
     assetViewerExclude: ["panels/**", "pcb-art/**"],
     assetViewerIndexing: false,
     agentExport: false,
     mcp: false,
+    // Registers <ModelStage> and the evidence components for MDX pages.
+    chromeBindingsModule: "./src/chrome-bindings.tsx",
     adapter: "@takazudo/zfb-adapter-cloudflare",
-    siteTreeNavSecondary: ["claude", "archive"],
+    siteTreeNavSecondary: ["claude", "components", "archive"],
     home: {
       wide: true,
       introMarkdown: "Blank panels, layered PCB art and practical source files for modular synthesizers.\n\n[Browse panels](/docs/panels/) · [Explore 3D & files](/docs/models/)",
@@ -48,6 +52,7 @@ export default defineConfig({
       { label: "About", path: "/docs/overview/", children: [
         { label: "About the project", path: "/docs/overview/", categoryMatch: "overview" },
         { label: "Contributor resources", path: "/docs/claude/", categoryMatch: "claude" },
+        { label: "Component records", path: "/docs/components/", categoryMatch: "components" },
         { label: "Historical references", path: "/docs/archive/", categoryMatch: "archive" },
       ] },
     ],

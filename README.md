@@ -15,8 +15,8 @@ The zudo-doc 19.3.1 site organizes [Panels](doc/src/content/docs/panels/index.md
 [About](doc/src/content/docs/overview/index.mdx).
 
 The prepared production URL is https://zudo-blanks.zudolab.dev (activation is
-separate). Develop with `cd doc && pnpm install --frozen-lockfile && pnpm dev` at
-`http://localhost:4321/`. Browse family pages for every width/revision and use the
+separate). Develop with `pnpm install --frozen-lockfile && pnpm dev` from the
+repository root (Node 26.15 or later, pnpm 10.28.1) at `http://localhost:4321/`. Browse family pages for every width/revision and use the
 3D index for the canonical PCB art and Strip Mine viewers.
 
 ## Repository Structure
@@ -29,6 +29,10 @@ separate). Develop with `cd doc && pnpm install --frozen-lockfile && pnpm dev` a
 - `jlcpcb-order-snapshots/` - JLCPCB order history
 - `doc/` - zudo-doc documentation site
 - `.github/` - GitHub Actions CI/CD
+- `circuit/`, `circuit.config.ts` - Agent workflow, checks and the list of published files, run by [zudo-circuit-doc](https://zudo-circuit-doc.zudolab.dev/)
+- `.claude/skills/` - Panel maintenance and the (empty) component evidence
+
+Each folder's role is described in [Repository structure](doc/src/content/docs/overview/file-structure.md). Open work is in [Next actions](doc/src/content/docs/overview/next-actions.mdx).
 
 ## Workflow
 
