@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "product": "stack",
+  "circuits": [
+    {
+      "id": "carrier",
+      "file": "circuits/carrier.json"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "face",
+      "circuit": "carrier",
+      "board": "front"
+    },
+    {
+      "id": "spacer",
+      "circuit": "carrier",
+      "board": "rear"
+    }
+  ],
+  "sheets": [],
+  "boards": [
+    {
+      "id": "front",
+      "file": "boards/front/board.json"
+    },
+    {
+      "id": "rear",
+      "file": "boards/rear/board.json"
+    }
+  ],
+  "assembly": "assembly.json"
+}
