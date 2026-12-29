@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "title": "Saucer 6: Grainscape, 3HP",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "saucer6-grainscape-3hp.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "board",
+   "label": "Board",
+   "match": "panel~*",
+   "explode": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Saucer 6: Grainscape, 3HP",
+   "facts": [
+    [
+     "Board",
+     "14.901 × 128.493 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Not recorded; colour is illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer6-grainscape-3hp/3hp.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Overview",
+   "view": "iso"
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "title": "M3 spacer",
+ "sources": [
+  {
+   "id": "model",
+   "url": "blank-module-spacer-m3.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "spacer",
+   "label": "Spacer",
+   "match": "spacer",
+   "explode": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "parts": {
+  "spacer": {
+   "label": "M3 spacer",
+   "facts": [
+    [
+     "Size",
+     "7 × 7 × 3 mm"
+    ],
+    [
+     "Source",
+     "One ring. The project file holds 476 copies."
+    ],
+    [
+     "Colour",
+     "Not recorded; illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/_3dp/blank-module-spacer-m3.3mf",
+   "linkLabel": "Printer project file"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Spacer",
+   "view": "iso",
+   "dimensions": true
+  }
+ ]
+}

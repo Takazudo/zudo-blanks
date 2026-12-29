@@ -20,6 +20,12 @@ runs:
     - name: Check component evidence and generated component pages
       shell: bash
       run: pnpm exec zudo-circuit-doc check
+    - name: Check that every panel has a current 3D model
+      shell: bash
+      run: |
+        python3 scripts/panel-models/check.py
+        python3 scripts/panel-models/test_models.py
+        node --test scripts/panel-models/stages.test.mjs
     - name: Check source, inventory, and generated content
       shell: bash
       working-directory: doc

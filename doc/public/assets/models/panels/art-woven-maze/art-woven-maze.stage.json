@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "title": "Woven Maze",
+ "sources": [
+  {
+   "id": "L01",
+   "url": "L01.glb",
+   "layer": "L01",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "L02",
+   "url": "L02.glb",
+   "layer": "L02",
+   "position": [
+    0.0,
+    0.0,
+    -4.6
+   ]
+  },
+  {
+   "id": "L03",
+   "url": "L03.glb",
+   "layer": "L03",
+   "position": [
+    0.0,
+    0.0,
+    -9.2
+   ]
+  },
+  {
+   "id": "L04",
+   "url": "L04.glb",
+   "layer": "L04",
+   "position": [
+    0.0,
+    0.0,
+    -13.8
+   ]
+  },
+  {
+   "id": "L05",
+   "url": "L05.glb",
+   "layer": "L05",
+   "position": [
+    0.0,
+    0.0,
+    -18.4
+   ]
+  },
+  {
+   "id": "L06",
+   "url": "L06.glb",
+   "layer": "L06",
+   "position": [
+    0.0,
+    0.0,
+    -23.0
+   ]
+  },
+  {
+   "id": "L07",
+   "url": "L07.glb",
+   "layer": "L07",
+   "position": [
+    0.0,
+    0.0,
+    -27.6
+   ]
+  },
+  {
+   "id": "L08",
+   "url": "L08.glb",
+   "layer": "L08",
+   "position": [
+    0.0,
+    0.0,
+    -32.2
+   ]
+  },
+  {
+   "id": "L09",
+   "url": "L09.glb",
+   "layer": "L09",
+   "position": [
+    0.0,
+    0.0,
+    -36.8
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "L01",
+   "label": "1. Black with gold",
+   "explode": [
+    0,
+    0,
+    56.0
+   ]
+  },
+  {
+   "id": "L02",
+   "label": "2. White",
+   "explode": [
+    0,
+    0,
+    42.0
+   ]
+  },
+  {
+   "id": "L03",
+   "label": "3. Black",
+   "explode": [
+    0,
+    0,
+    28.0
+   ]
+  },
+  {
+   "id": "L04",
+   "label": "4. White",
+   "explode": [
+    0,
+    0,
+    14.0
+   ]
+  },
+  {
+   "id": "L05",
+   "label": "5. Black",
+   "explode": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  {
+   "id": "L06",
+   "label": "6. White",
+   "explode": [
+    0,
+    0,
+    -14.0
+   ]
+  },
+  {
+   "id": "L07",
+   "label": "7. Black",
+   "explode": [
+    0,
+    0,
+    -28.0
+   ]
+  },
+  {
+   "id": "L08",
+   "label": "8. White",
+   "explode": [
+    0,
+    0,
+    -42.0
+   ]
+  },
+  {
+   "id": "L09",
+   "label": "9. Black",
+   "explode": [
+    0,
+    0,
+    -56.0
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "L01": {
+   "label": "1. Black with gold",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 128.5 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "8"
+    ],
+    [
+     "Routed openings",
+     "3"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Exposed copper",
+     "ENIG gold"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L01-black-enig-art.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L02": {
+   "label": "2. White",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "4"
+    ],
+    [
+     "Solder mask",
+     "White"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L02-white-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L03": {
+   "label": "3. Black",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "5"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L03-black-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L04": {
+   "label": "4. White",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "5"
+    ],
+    [
+     "Solder mask",
+     "White"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L04-white-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L05": {
+   "label": "5. Black",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "3"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L05-black-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L06": {
+   "label": "6. White",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "6"
+    ],
+    [
+     "Solder mask",
+     "White"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L06-white-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L07": {
+   "label": "7. Black",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "6"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L07-black-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L08": {
+   "label": "8. White",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Routed openings",
+     "6"
+    ],
+    [
+     "Solder mask",
+     "White"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L08-white-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  },
+  "L09": {
+   "label": "9. Black",
+   "facts": [
+    [
+     "Board",
+     "101.3 × 94.3 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "4"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L09-black-mask-only.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Assembled",
+   "view": "iso"
+  },
+  {
+   "id": "exploded",
+   "label": "Exploded",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

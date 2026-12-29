@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "title": "Sun",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "art-12hp-sun.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "board",
+   "label": "Board",
+   "match": "panel~*",
+   "explode": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Sun",
+   "facts": [
+    [
+     "Board",
+     "60.599 × 128.496 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Not recorded; colour is illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-12hp-sun/12hp-sun.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Overview",
+   "view": "iso"
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

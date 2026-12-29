@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "title": "UFO",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "art-ufo.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "board",
+   "label": "Board",
+   "match": "panel~*",
+   "explode": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "UFO",
+   "facts": [
+    [
+     "Board",
+     "101.298 × 128.497 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Not recorded; colour is illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-ufo/ufo-panel.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Overview",
+   "view": "iso"
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}
