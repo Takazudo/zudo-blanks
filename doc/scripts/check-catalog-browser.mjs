@@ -98,10 +98,13 @@ await Promise.all(items.flatMap(item => [item.stage, ...item.models.map(m => m.m
 console.log(`PASS ${items.length} items: stage definitions and models are served`);
 
 const sizes = [['desktop', { width: 1440, height: 1000 }], ['phone', { width: 390, height: 844 }]];
-await Promise.all(sizes.flatMap(([size, viewport]) => ['light', 'dark'].map(async colorScheme => {
-  const name = `${size}-${colorScheme}`;
-  const options = { viewport, colorScheme, isMobile: size === 'phone', hasTouch: size === 'phone' };
-  await withPage(`${name}: catalog and filters`, options, page => catalog(page, name));
-  for (const view of views) await withPage(`${name}: ${view.item} loads and changes scene`, options, page => stage(page, name, view));
+const cases = sizes.flatMap(([size, viewport]) => ['light', 'dark'].map(colorScheme => ({
+  name: `${size}-${colorScheme}`,
+  options: { viewport, colorScheme, isMobile: size === 'phone', hasTouch: size === 'phone' },
 })));
+await Promise.all(cases.map(({ name, options }) => withPage(`${name}: catalog and filters`, options, page => catalog(page, name))));
+// One 3D view at a time: software WebGL uses every core, so parallel browsers starve each other until screenshots time out.
+for (const { name, options } of cases) {
+  for (const view of views) await withPage(`${name}: ${view.item} loads and changes scene`, options, page => stage(page, name, view));
+}
 await withPage('catalog without JavaScript', { viewport: sizes[0][1], javaScriptEnabled: false }, page => catalog(page, 'no-js'));
