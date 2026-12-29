@@ -140,7 +140,7 @@ See [the storage/update procedure](../../../scripts/art-order/README.md#ordinary
 
 
 def retain(bundle, destination, expected_source, expected_run_id):
-    if destination.resolve().is_relative_to(ROOT / 'order-packages'):
+    if destination.resolve().is_relative_to(ROOT / 'orders'):
         raise ValueError('Retain development candidates in ignored staging, not completed order storage')
     verification = verify_bundle(bundle, expected_source, expected_run_id)
     if verification['variants'] != ['individual', 'grouped', 'split-red']:

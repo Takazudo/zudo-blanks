@@ -1,0 +1,5 @@
+lxml==6.0.2
+shapely==2.1.2
+numpy==2.3.5
+Pillow==11.3.0
+gerbonara==1.6.3

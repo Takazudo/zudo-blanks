@@ -474,6 +474,62 @@
       "reason": "3D view definition of our own Woven Maze."
     },
     {
+      "path": "assets/models/panels/art-zudo-long-cat-crystal/art-zudo-long-cat-crystal.glb",
+      "reason": "3D model of our own Zudo Long Cat: Crystal, made from panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-crystal/art-zudo-long-cat-crystal.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Crystal."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-drops/art-zudo-long-cat-drops.glb",
+      "reason": "3D model of our own Zudo Long Cat: Drops, made from panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-drops/art-zudo-long-cat-drops.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Drops."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-earth/art-zudo-long-cat-earth.glb",
+      "reason": "3D model of our own Zudo Long Cat: Earth, made from panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-earth/art-zudo-long-cat-earth.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Earth."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-god/art-zudo-long-cat-god.glb",
+      "reason": "3D model of our own Zudo Long Cat: God, made from panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-god/art-zudo-long-cat-god.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: God."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-screw/art-zudo-long-cat-screw.glb",
+      "reason": "3D model of our own Zudo Long Cat: Screw, made from panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-screw/art-zudo-long-cat-screw.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Screw."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-stars/art-zudo-long-cat-stars.glb",
+      "reason": "3D model of our own Zudo Long Cat: Stars, made from panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-stars/art-zudo-long-cat-stars.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Stars."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-uneri/art-zudo-long-cat-uneri.glb",
+      "reason": "3D model of our own Zudo Long Cat: Uneri, made from panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-zudo-long-cat-uneri/art-zudo-long-cat-uneri.stage.json",
+      "reason": "3D view definition of our own Zudo Long Cat: Uneri."
+    },
+    {
       "path": "assets/models/panels/blank-module-spacer-m3/blank-module-spacer-m3.glb",
       "reason": "3D model of our own M3 spacer, made from _3dp/blank-module-spacer-m3.3mf; not manufacturing data."
     },
