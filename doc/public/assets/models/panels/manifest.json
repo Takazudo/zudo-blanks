@@ -6836,7 +6836,7 @@
   },
   {
    "subject": "Screws, spacers and nuts of the layered designs",
-   "reason": "The stacks keep the documented 3 mm gaps, but the purchased hardware has no recorded dimensions to model."
+   "reason": "The stacks keep the documented 3 mm gaps. Hardware is not a catalog item, and the size of the purchased screw heads and nuts is not recorded."
   }
  ]
 }

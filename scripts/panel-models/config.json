@@ -10,7 +10,7 @@
   ],
   "notModelled": [
     { "subject": "Strip Mine preview patterns 1 to 4 and 6 onward", "reason": "They exist only in panels/art-strip-mine/preview/geometry.js. Only pattern 5 has native boards, and those are modelled." },
-    { "subject": "Screws, spacers and nuts of the layered designs", "reason": "The stacks keep the documented 3 mm gaps, but the purchased hardware has no recorded dimensions to model." }
+    { "subject": "Screws, spacers and nuts of the layered designs", "reason": "The stacks keep the documented 3 mm gaps. Hardware is not a catalog item, and the size of the purchased screw heads and nuts is not recorded." }
   ],
   "stacks": [
     { "directory": "art-spider-nest", "boards": "01-spider-nest-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx" },
