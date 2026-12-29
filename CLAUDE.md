@@ -6,9 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a hardware project for designing blank panels for modular synthesizers. Unlike circuit-based projects, this contains **no electronic components, no BOM, no circuit design** - just blank PCB panels with mounting holes and optional silkscreen artwork. The panels are designed for manufacturing via JLCPCB.
 
+## Workflow
+
+Read [circuit/WORKFLOW.md](circuit/WORKFLOW.md) first. It is the working agreement for
+panel work, published files and 3D models. Panels are not electronic components: keep
+them in `panels/`, and never invent a part number or component record for one. Never
+hand-edit `doc/src/content/docs/components/` or `circuit/generated/`; run
+`pnpm circuit:generate`.
+
 ## Documentation delivery
 
-The documentation uses published zudo-doc 19.3.1, zfb 10.2.0, and the Cloudflare
+The documentation uses published zudo-circuit-doc 0.7.1, zudo-doc 19.3.1, zfb 10.2.0, and the Cloudflare
 Workers Static Assets adapter. Its prepared URL is https://zudo-blanks.zudolab.dev
 with base `/`. Validation is credential-free; no automatic remote deployment is
 configured. Production activation and the old-host cutover remain a separate
@@ -32,6 +40,8 @@ For the full file structure documentation, see `/doc/src/content/docs/overview/f
 - `/order-packages/four-art-series/ordered/` - Frozen completed four-series order deliverables and provenance; source/generation material remains in panels and artwork-resources
 - `/doc/` - **zudo-doc documentation site**
 - `/__inbox/` - **Temporary files** (gitignored)
+- `/circuit/`, `/circuit.config.ts` - **zudo-circuit-doc** workflow, checks and published-file list
+- `/package.json`, `/pnpm-workspace.yaml`, `/pnpm-lock.yaml` - Workspace root; `doc/` is its only package
 
 ## Documentation Language
 

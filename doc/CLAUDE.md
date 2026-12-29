@@ -1,8 +1,8 @@
 # doc/ — zudo-doc documentation
 
-Use Node 26.15+, pinned pnpm 10.28.1, and the committed lockfile. The installed
-packages are `@takazudo/zudo-doc` and `@takazudo/zudo-doc-history-server` 19.3.1,
-with `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
+Use Node 26.15+, pinned pnpm 10.28.1, and the lockfile at the repository root. The
+installed packages are `@takazudo/zudo-circuit-doc` 0.7.1, `@takazudo/zudo-doc` and
+`@takazudo/zudo-doc-history-server` 19.3.1, with `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
 `@takazudo/zfb-adapter-cloudflare` 10.2.0. All content is English. The site root
 is `/`; documentation routes retain `/docs/`.
 
@@ -13,8 +13,10 @@ archive navigation. Use relative MDX links and add compatibility mappings whenev
 moving a published page. Keep useful editorial prose outside generated regions.
 
 Use native MDX/HTML and authored CSS. Intrinsic markup uses `class`, not
-`className`. zudo-doc accepts MDX components that declare required typed
-props; this site keeps native MDX/HTML and has no custom-component registration.
+`className`. `src/chrome-bindings.tsx` registers the zudo-circuit-doc components, so
+`<ModelStage>` works in any `.mdx` page with no import. `pages/lib/_circuit-doc-islands.ts`
+registers their islands. The docs route merges those bindings with its own history
+override: keep both.
 Keep released CSS layers, package-base tsconfig and route seams, and
 `DocHistoryBoundary` integration. The native filesystem hierarchy stays in
 place; no custom sidebar definition is configured.
@@ -36,6 +38,10 @@ from native KiCad sources is separate; builds reuse committed images. Canonical
 viewer HTML lives under `/viewers/`, outside automatic asset-to-file-detail
 rewriting. Keep local model indexing selected and deliberate; never copy the
 frozen order archive wholesale into public assets.
+
+`src/content/docs/components/` is generated and stays empty of records: panels are not
+components. Never edit it. Every restricted file under `public/` (CAD, mesh, SVG, CSV,
+JSON) needs an entry with a reason in `../circuit/publication/assets.json`.
 
 See [OPERATIONS.md](OPERATIONS.md) for the complete source/built verification
 sequence, full-history CI, local Wrangler review, route compatibility and
