@@ -13,4 +13,6 @@ Report the real output of a check, including `SCOPE:` and `SKIP:` lines. A skipp
 
 `model-stage.mjs` needs the built site running, for example with `pnpm --dir doc preview`. It uses the same browser settings as `doc/scripts/check-browser.mjs`: `BROWSER_BASE`, `BROWSER_OUTPUT` and `BROWSER_EXECUTABLE`.
 
+`link-allowlist.txt` holds the one source link that cannot resolve before a build. The built-site link check still covers it.
+
 Exit codes of `zudo-circuit-doc`: `0` pass, `1` failed, `2` usage or configuration error, `4` not run because an optional tool is missing.

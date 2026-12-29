@@ -11,7 +11,7 @@
     "build": "node scripts/reconcile-history.mjs --metadata && GEN_DOC_HISTORY=1 zfb build && node scripts/reconcile-history.mjs",
     "preview": "wrangler dev --local",
     "check": "node scripts/reconcile-history.mjs --metadata && zfb check",
-    "check:links": "node scripts/check-links.js",
+    "check:links": "node scripts/check-links.js --allowlist=../circuit/checks/link-allowlist.txt",
     "check:images": "zudo-doc check images",
     "dev:zfb": "node scripts/reconcile-history.mjs --metadata && zfb dev",
     "dev:zfb:network": "node scripts/reconcile-history.mjs --metadata && zfb dev --host 0.0.0.0",
