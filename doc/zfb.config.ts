@@ -25,7 +25,7 @@ export default defineConfig({
     docHistoryExclude: ["components", "components/**"],
     assetViewer: true,
     assetViewerIndex: true,
-    assetViewerExclude: ["panels/**", "pcb-art/**"],
+    assetViewerExclude: ["panels/**", "pcb-art/**", "models/panels/**"],
     assetViewerIndexing: false,
     agentExport: false,
     mcp: false,

@@ -318,11 +318,14 @@ def facts(board: dict) -> list[list[str]]:
 def stage(item: dict, boards: list[dict]) -> dict:
     definition = {"version": 1, "title": item["title"]}
     prefix = f"{item['id']}/"
-    scenes = [{"id": "assembled", "label": "Assembled", "view": "iso"}, {"id": "exploded", "label": "Exploded", "view": "iso", "explode": 1},
-              {"id": "front", "label": "Front", "view": "front"}, {"id": "back", "label": "Back", "view": "back"}]
+    faces = [{"id": "front", "label": "Front", "view": "front"}, {"id": "back", "label": "Back", "view": "back"}]
+    scenes = [{"id": "assembled", "label": "Assembled", "view": "iso"}, {"id": "exploded", "label": "Exploded", "view": "iso", "explode": 1}, *faces]
+    # One solid thing has nothing to pull apart. A single layer with a written
+    # distance of zero also keeps the viewer's own Explode control from doing so.
+    whole = [0, 0, 0]
     if item["kind"] == "printable":
         return {**definition, "sources": [{"id": "model", "url": boards[0]["model"][len(prefix):]}],
-                "layers": [{"id": "spacer", "label": "Spacer", "match": "spacer"}],
+                "layers": [{"id": "spacer", "label": "Spacer", "match": "spacer", "explode": whole}],
                 "parts": {"spacer": {"label": item["title"], "facts": [["Size", " × ".join(f"{v:g}" for v in boards[0]["dimensionsMm"]) + " mm"], ["Source", item["note"]],
                                                                        ["Colour", "Not recorded; illustrative"]],
                                      "href": GITHUB + boards[0]["source"], "linkLabel": "Printer project file"}},
@@ -330,10 +333,9 @@ def stage(item: dict, boards: list[dict]) -> dict:
     part = lambda board: {"facts": facts(board), "href": GITHUB + board["source"], "linkLabel": "Native KiCad board"}
     if item["kind"] == "panel":
         return {**definition, "sources": [{"id": "panel", "url": boards[0]["model"][len(prefix):]}],
-                "layers": [{"id": "front", "label": "Front face", "match": "panel~front", "explode": [0, 0, 12]},
-                           {"id": "board", "label": "Board edge and holes", "match": ["panel~edge", "panel~plating"]},
-                           {"id": "back", "label": "Back face", "match": "panel~back", "explode": [0, 0, -12]}],
-                "partPattern": "^([^~]+)", "parts": {"panel": {"label": item["title"], **part(boards[0])}}, "scenes": scenes}
+                "layers": [{"id": "board", "label": "Board", "match": "panel~*", "explode": whole}],
+                "partPattern": "^([^~]+)", "parts": {"panel": {"label": item["title"], **part(boards[0])}},
+                "scenes": [{"id": "assembled", "label": "Overview", "view": "iso"}, *faces]}
     top = boards[0]["centreMm"]
     pitch = CONFIG["boardThicknessMm"] + item["gapMm"]
     sources, layers, parts = [], [], {}

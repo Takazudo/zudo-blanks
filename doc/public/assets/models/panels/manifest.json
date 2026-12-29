@@ -7,7 +7,7 @@
  "texturePixels": 3500000,
  "outlineToleranceMm": 0.01,
  "note": "Models illustrate the native boards. They are not manufacturing data. A colour marked illustrative has no recorded source.",
- "totalBytes": 16237647,
+ "totalBytes": 16217688,
  "items": [
   {
    "id": "alumi-3u-to-1u-v1",
@@ -17,8 +17,8 @@
    "directory": "panels/alumi-3u-to-1u-v1",
    "family": "panels/adapter",
    "stage": "alumi-3u-to-1u-v1/alumi-3u-to-1u-v1.stage.json",
-   "stageSha256": "d1850c87e17dbcaa5c72462f5cc9b7323cd20a0d4ca6f00336c4496de063de4a",
-   "bytes": 63014,
+   "stageSha256": "ababd2ed6b1129090dff7bb0d30606b6716e5586dbfd1575b51679707db508c1",
+   "bytes": 62675,
    "models": [
     {
      "source": "panels/alumi-3u-to-1u-v1/3u-to-1u-v1.kicad_pcb",
@@ -79,8 +79,8 @@
    "directory": "panels/alumi-blanks-v1-1U-10hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-10hp/alumi-blanks-v1-1U-10hp.stage.json",
-   "stageSha256": "62dd052e128dd1dbe74bc1306feef4ff881cb9644ca1d7f529336b908a54a015",
-   "bytes": 23715,
+   "stageSha256": "daf534485e31c92c1c3c965e970f14850bec46d01b6c9aea9dd791091e0805db",
+   "bytes": 23376,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-10hp/10hp.kicad_pcb",
@@ -141,8 +141,8 @@
    "directory": "panels/alumi-blanks-v1-1U-1hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-1hp/alumi-blanks-v1-1U-1hp.stage.json",
-   "stageSha256": "11cc32661512f0c5dfdb38eb70db7fa8b8c4768e233bc62e949e6f5a9e90e19e",
-   "bytes": 20699,
+   "stageSha256": "e5963ce7079a2dbb114c32511b3c51475a314a0cd49d7880b1e38b25b22d203c",
+   "bytes": 20360,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-1hp/1hp.kicad_pcb",
@@ -203,8 +203,8 @@
    "directory": "panels/alumi-blanks-v1-1U-2hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-2hp/alumi-blanks-v1-1U-2hp.stage.json",
-   "stageSha256": "c76191b52b73db47de536534ace58cc5936053f97bb9fd810ef1580f6e4de9a1",
-   "bytes": 21738,
+   "stageSha256": "dd3c92a85bea12d01785439a75ce5f5c2c255808aa78f275a5678a1129b85efc",
+   "bytes": 21399,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-2hp/2hp.kicad_pcb",
@@ -265,8 +265,8 @@
    "directory": "panels/alumi-blanks-v1-1U-3hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-3hp/alumi-blanks-v1-1U-3hp.stage.json",
-   "stageSha256": "c678ee11989886950a48220417f6bb9b7dff99451b01af90888dbc4aecea0389",
-   "bytes": 22034,
+   "stageSha256": "71899a802cc332e26424152eadc4864f7d0338ebf16c630ea16e072c5b3008c8",
+   "bytes": 21695,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-3hp/3hp.kicad_pcb",
@@ -327,8 +327,8 @@
    "directory": "panels/alumi-blanks-v1-1U-4hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-4hp/alumi-blanks-v1-1U-4hp.stage.json",
-   "stageSha256": "7627a3055d329eb5710795724951a7f647d20b67b3c3685a6651f0de7540f76f",
-   "bytes": 22228,
+   "stageSha256": "fb7ccfab7eba44620e1207ed7dcc7d2100f6f45a5b244eea23071eb74834aa34",
+   "bytes": 21889,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-4hp/4hp.kicad_pcb",
@@ -389,8 +389,8 @@
    "directory": "panels/alumi-blanks-v1-1U-5hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-5hp/alumi-blanks-v1-1U-5hp.stage.json",
-   "stageSha256": "371be678be84eff45c51244bc07183ddfc6a3511d6d94042003aadb3de8c12d1",
-   "bytes": 22500,
+   "stageSha256": "78bb53be72f921882f483fca472ad067542ab5d79c7b5fa6d48187e239abc875",
+   "bytes": 22161,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-5hp/5hp.kicad_pcb",
@@ -451,8 +451,8 @@
    "directory": "panels/alumi-blanks-v1-1U-6hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-6hp/alumi-blanks-v1-1U-6hp.stage.json",
-   "stageSha256": "519e2958554633740d9472f6a8b51aacfa58f67cf1fc62960c5b9371a9e678e8",
-   "bytes": 22680,
+   "stageSha256": "694b229f9208d56c1e3cae8934a7dd7e0ca0578149c5af17629cba4acc23072e",
+   "bytes": 22341,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-6hp/6hp.kicad_pcb",
@@ -513,8 +513,8 @@
    "directory": "panels/alumi-blanks-v1-1U-8hp",
    "family": "panels/plain-1u",
    "stage": "alumi-blanks-v1-1U-8hp/alumi-blanks-v1-1U-8hp.stage.json",
-   "stageSha256": "d063ccd32f742fefa17672b2e6ac0a2146beb35fedbc41f9cd16b0da83c53c0d",
-   "bytes": 23218,
+   "stageSha256": "944b6ebb48b3cbe0c90f7ed1f6653f6f7139301184d928ccc4385d829ad9a1aa",
+   "bytes": 22879,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-1U-8hp/8hp.kicad_pcb",
@@ -575,8 +575,8 @@
    "directory": "panels/alumi-blanks-v1-3U-10hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-10hp/alumi-blanks-v1-3U-10hp.stage.json",
-   "stageSha256": "f77aa888b3f4335547a6e0736192082c021e95a83fe3e2aff16da2fdda341ce6",
-   "bytes": 28604,
+   "stageSha256": "91b16992fd3e31e3da1889e124dc0b2fe3f0331d6a8d64eb49bb995883290a17",
+   "bytes": 28265,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-10hp/10hp.kicad_pcb",
@@ -637,8 +637,8 @@
    "directory": "panels/alumi-blanks-v1-3U-12hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-12hp/alumi-blanks-v1-3U-12hp.stage.json",
-   "stageSha256": "2a94a8c5bfd0c7f820ee461b1a24aea5af28d9bbb05b0bb52e87b63d4c1f8089",
-   "bytes": 42286,
+   "stageSha256": "3219cdd1c4fd237d5da22568d4500478252c28b1b0048d3715bba9c832cee2a7",
+   "bytes": 41947,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-12hp/12hp.kicad_pcb",
@@ -699,8 +699,8 @@
    "directory": "panels/alumi-blanks-v1-3U-14hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-14hp/alumi-blanks-v1-3U-14hp.stage.json",
-   "stageSha256": "360da68179818cbeeaf248f89d5d8adbb8cbf4783f41305153c4bd2b4207ee37",
-   "bytes": 42782,
+   "stageSha256": "fc5e2397a0c830b213412c5b1c43617d36cd814a122b7c7f98db4644a4a42102",
+   "bytes": 42443,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-14hp/14hp.kicad_pcb",
@@ -761,8 +761,8 @@
    "directory": "panels/alumi-blanks-v1-3U-16hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-16hp/alumi-blanks-v1-3U-16hp.stage.json",
-   "stageSha256": "1307c7dbec9a84509d3b0dd39b35cb22b5e9ce498b567e1711b2f4e84170b2ae",
-   "bytes": 42458,
+   "stageSha256": "0ca7162c8fba43ba14c3cb2b39e2fa6f5e969ddbea7e8fc857dd4ed7ad403508",
+   "bytes": 42119,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-16hp/16hp.kicad_pcb",
@@ -823,8 +823,8 @@
    "directory": "panels/alumi-blanks-v1-3U-1hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-1hp/alumi-blanks-v1-3U-1hp.stage.json",
-   "stageSha256": "802056de3f9115754eb539d8bde07351b3bd034e7c209ac2bc2b7007e41d278c",
-   "bytes": 21050,
+   "stageSha256": "5392ae259e6a0f626e3498ae76dc6175a245a5d6787d51909f094984676bd323",
+   "bytes": 20711,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-1hp/1hp.kicad_pcb",
@@ -885,8 +885,8 @@
    "directory": "panels/alumi-blanks-v1-3U-2hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-2hp/alumi-blanks-v1-3U-2hp.stage.json",
-   "stageSha256": "375893cdfb3379dcc0c59a29bf46cffe407b2cefa1f831adcce2eb8256923088",
-   "bytes": 22640,
+   "stageSha256": "e74f033e7e34cd5b743d9cf4c4bc5d575fcccf4ade28b482208f90ca6abfdbf8",
+   "bytes": 22301,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-2hp/2hp.kicad_pcb",
@@ -947,8 +947,8 @@
    "directory": "panels/alumi-blanks-v1-3U-3hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-3hp/alumi-blanks-v1-3U-3hp.stage.json",
-   "stageSha256": "87ba96be925092be21273a96dc37c935d882b6fdac67a3cba696a0543ef40098",
-   "bytes": 23617,
+   "stageSha256": "56ca6a95b8e27f816d73e5939c8735d257d5c3da5ddda2620e8ffbe1a3fcd5de",
+   "bytes": 23278,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-3hp/3hp.kicad_pcb",
@@ -1009,8 +1009,8 @@
    "directory": "panels/alumi-blanks-v1-3U-4hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-4hp/alumi-blanks-v1-3U-4hp.stage.json",
-   "stageSha256": "85bb63f37529d83144838b36289ea826a18241305d28185a113c3a0e0c59bee3",
-   "bytes": 24641,
+   "stageSha256": "6ce1bc678594b91b285c4f5f2c1c370cd68ca4f8c8f89218a3c9e1fe5b9b3dbb",
+   "bytes": 24302,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-4hp/4hp.kicad_pcb",
@@ -1071,8 +1071,8 @@
    "directory": "panels/alumi-blanks-v1-3U-5hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-5hp/alumi-blanks-v1-3U-5hp.stage.json",
-   "stageSha256": "d26a9250d148545678aff3fb2f7f3e8648f3febcb932057d1dda83fef0188bfa",
-   "bytes": 25139,
+   "stageSha256": "dc784ff12ab7acfe7f28873937cb519a82adbce6de544f4e8c55fa01de695697",
+   "bytes": 24800,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-5hp/5hp.kicad_pcb",
@@ -1133,8 +1133,8 @@
    "directory": "panels/alumi-blanks-v1-3U-6hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-6hp/alumi-blanks-v1-3U-6hp.stage.json",
-   "stageSha256": "0d5257c6b437bd406fbb999ee896319c80810ef46b9e742e77df780ec4f00972",
-   "bytes": 25795,
+   "stageSha256": "62df4390c477bc1d8a1fcdd29387bd90698c43e997163a76d1e0521168c13893",
+   "bytes": 25456,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb",
@@ -1195,8 +1195,8 @@
    "directory": "panels/alumi-blanks-v1-3U-8hp",
    "family": "panels/plain-3u",
    "stage": "alumi-blanks-v1-3U-8hp/alumi-blanks-v1-3U-8hp.stage.json",
-   "stageSha256": "47128f1093ef37c826cd7e8c26665340228fd5a1d4876f51f1b2d5b2c21b58df",
-   "bytes": 27497,
+   "stageSha256": "89a49c341664d2e4478dbd717fcff6e767f9752bda1ecc4d579a9df3ea198c9c",
+   "bytes": 27158,
    "models": [
     {
      "source": "panels/alumi-blanks-v1-3U-8hp/8hp.kicad_pcb",
@@ -1257,8 +1257,8 @@
    "directory": "panels/art-10hp-takazudo-modular",
    "family": "panels/art/takazudo-modular",
    "stage": "art-10hp-takazudo-modular/art-10hp-takazudo-modular.stage.json",
-   "stageSha256": "0c57bf2034fa200e1bc07a1ebf1abd135fd6dd7144b1ea454b6384852f7821aa",
-   "bytes": 302622,
+   "stageSha256": "4ed25c4927dfef339f7b2a8819549c0985bf23de3aa2e831610f050654002cd0",
+   "bytes": 302283,
    "models": [
     {
      "source": "panels/art-10hp-takazudo-modular/10hp-z-gold.kicad_pcb",
@@ -1319,8 +1319,8 @@
    "directory": "panels/art-12hp-sun",
    "family": "panels/art/sun",
    "stage": "art-12hp-sun/art-12hp-sun.stage.json",
-   "stageSha256": "6d6a88345e069b7153ab47f7dede16e9f8e51cd17adbab2f17ff268fea0a1dbc",
-   "bytes": 329145,
+   "stageSha256": "4b0520622e1f5b5fa1c2172438725924ff114afd814b6ed97257e8decc88549d",
+   "bytes": 328806,
    "models": [
     {
      "source": "panels/art-12hp-sun/12hp-sun.kicad_pcb",
@@ -4019,8 +4019,8 @@
    "directory": "panels/art-ufo",
    "family": "panels/art/ufo",
    "stage": "art-ufo/art-ufo.stage.json",
-   "stageSha256": "307eef4e16f34c50fdeccfdc859113175c08e61e7b35c1fb06a125558db8cfab",
-   "bytes": 280745,
+   "stageSha256": "b8b6d49bce2f6842e862bda516aa84362f5e32980fdb97ecf6bf4f8f840408ac",
+   "bytes": 280406,
    "models": [
     {
      "source": "panels/art-ufo/ufo-panel.kicad_pcb",
@@ -4081,8 +4081,8 @@
    "directory": "panels/art-ufo-v2",
    "family": "panels/art/ufo",
    "stage": "art-ufo-v2/art-ufo-v2.stage.json",
-   "stageSha256": "a340824c38423359728044bf2c04b4c202ce42273febaa55ae569a6d509ee9e5",
-   "bytes": 293213,
+   "stageSha256": "b15cd78f7b9459eb607e2b83c7a0e2e08ee5ad150538c7a2ebfebe3962968482",
+   "bytes": 292874,
    "models": [
     {
      "source": "panels/art-ufo-v2/ufo-panel.kicad_pcb",
@@ -4598,8 +4598,8 @@
    "role": "selected",
    "directory": "_3dp",
    "stage": "blank-module-spacer-m3/blank-module-spacer-m3.stage.json",
-   "stageSha256": "45651fd80cf134fa754943e12bef5edd5be6914cf4f67e9f7ec2f038f4e0b571",
-   "bytes": 63303,
+   "stageSha256": "f56864bc903049489bf31778a9bf1b301a92005c936e0e45822ca39d212be034",
+   "bytes": 63345,
    "models": [
     {
      "source": "_3dp/blank-module-spacer-m3.3mf",
@@ -4632,8 +4632,8 @@
    "directory": "panels/saucer1-slow-wave-12hp",
    "family": "panels/saucer/slow-wave",
    "stage": "saucer1-slow-wave-12hp/saucer1-slow-wave-12hp.stage.json",
-   "stageSha256": "133825fa41a70a72197f4a19cfd0c0189ef6d942edc09cdbd22ff82f85a35027",
-   "bytes": 411759,
+   "stageSha256": "9b72be468d442139e1d73afb8118eabbf40923d5c83bdba0850a6b40d52a19b1",
+   "bytes": 411420,
    "models": [
     {
      "source": "panels/saucer1-slow-wave-12hp/12hp.kicad_pcb",
@@ -4694,8 +4694,8 @@
    "directory": "panels/saucer1-slow-wave-1hp",
    "family": "panels/saucer/slow-wave",
    "stage": "saucer1-slow-wave-1hp/saucer1-slow-wave-1hp.stage.json",
-   "stageSha256": "e7feeb03792f8f9eb575040bc32379dd5ea023be04e068fc84b3ba720bb746ea",
-   "bytes": 54083,
+   "stageSha256": "b753a186e7675e4f0d6793bdf2521840052f6a5873245eaf16753d9a8e324ed5",
+   "bytes": 53744,
    "models": [
     {
      "source": "panels/saucer1-slow-wave-1hp/1hp.kicad_pcb",
@@ -4756,8 +4756,8 @@
    "directory": "panels/saucer1-slow-wave-2hp",
    "family": "panels/saucer/slow-wave",
    "stage": "saucer1-slow-wave-2hp/saucer1-slow-wave-2hp.stage.json",
-   "stageSha256": "9e3f6e2c0d9652f894e8fdaecc6cd998c8a37972f39590323711fc31d25b6e09",
-   "bytes": 97505,
+   "stageSha256": "d2b8d39792f38e1512b952e4e2cc49bfb8c2c6dd1148853535426eb24b79a7bd",
+   "bytes": 97166,
    "models": [
     {
      "source": "panels/saucer1-slow-wave-2hp/2hp.kicad_pcb",
@@ -4818,8 +4818,8 @@
    "directory": "panels/saucer1-slow-wave-3hp",
    "family": "panels/saucer/slow-wave",
    "stage": "saucer1-slow-wave-3hp/saucer1-slow-wave-3hp.stage.json",
-   "stageSha256": "e392b705fdd40ab21aecccaedbf1ad772e1775b0333c5a63ec5c0d940564caf4",
-   "bytes": 127820,
+   "stageSha256": "4fffb0ec22556c6d31049f5c4cea2c424f45dcd2ee31dc33a46a55592a62e0f6",
+   "bytes": 127481,
    "models": [
     {
      "source": "panels/saucer1-slow-wave-3hp/3hp.kicad_pcb",
@@ -4880,8 +4880,8 @@
    "directory": "panels/saucer1-slow-wave-4hp",
    "family": "panels/saucer/slow-wave",
    "stage": "saucer1-slow-wave-4hp/saucer1-slow-wave-4hp.stage.json",
-   "stageSha256": "24ba65a48c81714362283828478fdcdb283b7a044fe5da9d554b564740afe6f9",
-   "bytes": 160304,
+   "stageSha256": "e8007232f6c36a59da2aac520a3dfc97f9dd403483ccf598161be1eb408f2e37",
+   "bytes": 159965,
    "models": [
     {
      "source": "panels/saucer1-slow-wave-4hp/4hp.kicad_pcb",
@@ -4942,8 +4942,8 @@
    "directory": "panels/saucer2-crystal-flow-12hp",
    "family": "panels/saucer/crystal-flow",
    "stage": "saucer2-crystal-flow-12hp/saucer2-crystal-flow-12hp.stage.json",
-   "stageSha256": "80facc45d19900f798556231e7fc86cee7d1d962baf737feabb04e2cb0383921",
-   "bytes": 493859,
+   "stageSha256": "f3751c81c94a3bcba8ed7ca2de27ac5509407f9620385d6092aeeb404749eee5",
+   "bytes": 493520,
    "models": [
     {
      "source": "panels/saucer2-crystal-flow-12hp/12hp.kicad_pcb",
@@ -5004,8 +5004,8 @@
    "directory": "panels/saucer2-crystal-flow-1hp",
    "family": "panels/saucer/crystal-flow",
    "stage": "saucer2-crystal-flow-1hp/saucer2-crystal-flow-1hp.stage.json",
-   "stageSha256": "45680605139bf10f23a53fe8f3facc5f63e837333840c6f7d4fa685fa33ae0e0",
-   "bytes": 58995,
+   "stageSha256": "55671c96e66cc3ba53f1d2bea64a71611968d068d89cb8ca0900e212a9d42c08",
+   "bytes": 58656,
    "models": [
     {
      "source": "panels/saucer2-crystal-flow-1hp/1hp.kicad_pcb",
@@ -5066,8 +5066,8 @@
    "directory": "panels/saucer2-crystal-flow-2hp",
    "family": "panels/saucer/crystal-flow",
    "stage": "saucer2-crystal-flow-2hp/saucer2-crystal-flow-2hp.stage.json",
-   "stageSha256": "f29cf50b8e77c7d9fcc378adf11cef1482042fb01be91b76feb1507af06aebc7",
-   "bytes": 104777,
+   "stageSha256": "d17a050fc184420a16f8cc23dd233385379cb73ea55231c41c0277fed3697b39",
+   "bytes": 104438,
    "models": [
     {
      "source": "panels/saucer2-crystal-flow-2hp/2hp.kicad_pcb",
@@ -5128,8 +5128,8 @@
    "directory": "panels/saucer2-crystal-flow-3hp",
    "family": "panels/saucer/crystal-flow",
    "stage": "saucer2-crystal-flow-3hp/saucer2-crystal-flow-3hp.stage.json",
-   "stageSha256": "3cd695dfb3332199ff5dd46fcc9c6c456dd9b5907831a376ef64d098954785dd",
-   "bytes": 148060,
+   "stageSha256": "eec2b0eccdb2c7a0c4430608fccd36d49a187a6f53055aa63bb62e4259f55c84",
+   "bytes": 147721,
    "models": [
     {
      "source": "panels/saucer2-crystal-flow-3hp/3hp.kicad_pcb",
@@ -5190,8 +5190,8 @@
    "directory": "panels/saucer2-crystal-flow-4hp",
    "family": "panels/saucer/crystal-flow",
    "stage": "saucer2-crystal-flow-4hp/saucer2-crystal-flow-4hp.stage.json",
-   "stageSha256": "358e04336530bc74818fcd768da0a88f259ddb8db5a05804c98de7837cef75f9",
-   "bytes": 213764,
+   "stageSha256": "bc4031f43c955934f28c1373b5ef9ee7ea09a1f0f8f94bc4ac2a60242f992309",
+   "bytes": 213425,
    "models": [
     {
      "source": "panels/saucer2-crystal-flow-4hp/4hp.kicad_pcb",
@@ -5252,8 +5252,8 @@
    "directory": "panels/saucer3-grid-play-12hp",
    "family": "panels/saucer/grid-play",
    "stage": "saucer3-grid-play-12hp/saucer3-grid-play-12hp.stage.json",
-   "stageSha256": "ce46022bfe4428b4ac653a021b4321263d02364d7aac63c75535e0cb59df03db",
-   "bytes": 199195,
+   "stageSha256": "13aa279e1968babc0c630f8f8088202c241fbdaf575aab5e36c1346f995cfdfe",
+   "bytes": 198856,
    "models": [
     {
      "source": "panels/saucer3-grid-play-12hp/12hp.kicad_pcb",
@@ -5314,8 +5314,8 @@
    "directory": "panels/saucer3-grid-play-1hp",
    "family": "panels/saucer/grid-play",
    "stage": "saucer3-grid-play-1hp/saucer3-grid-play-1hp.stage.json",
-   "stageSha256": "dd77d2bd1205dc8bfa4d08020268a1363720e220b9600b03c0a659d28c9ef331",
-   "bytes": 39531,
+   "stageSha256": "5ed1d48a106bd70e678cae2dfe720bcf9b7072caf229758404f785d5d5d28efa",
+   "bytes": 39192,
    "models": [
     {
      "source": "panels/saucer3-grid-play-1hp/1hp.kicad_pcb",
@@ -5376,8 +5376,8 @@
    "directory": "panels/saucer3-grid-play-2hp",
    "family": "panels/saucer/grid-play",
    "stage": "saucer3-grid-play-2hp/saucer3-grid-play-2hp.stage.json",
-   "stageSha256": "aed90fbcf9ff49311dff10fdecd6ba175201fa98532e9b3c25f6be80103f4424",
-   "bytes": 58625,
+   "stageSha256": "aabf94e10c02df2a69b88d2a3e66a0d5c43fbc4542d6f97e037613bf6fc5bc7b",
+   "bytes": 58286,
    "models": [
     {
      "source": "panels/saucer3-grid-play-2hp/2hp.kicad_pcb",
@@ -5438,8 +5438,8 @@
    "directory": "panels/saucer3-grid-play-3hp",
    "family": "panels/saucer/grid-play",
    "stage": "saucer3-grid-play-3hp/saucer3-grid-play-3hp.stage.json",
-   "stageSha256": "13d8d9a7fd3f45cc298ab91a6a7ef44d9caad8407cc4541cf16146ad58360043",
-   "bytes": 75900,
+   "stageSha256": "c44e42c2cd5b972eb962ab107627493e8b0770ecc2c11d397f82aaaf7125294c",
+   "bytes": 75561,
    "models": [
     {
      "source": "panels/saucer3-grid-play-3hp/3hp.kicad_pcb",
@@ -5500,8 +5500,8 @@
    "directory": "panels/saucer3-grid-play-4hp",
    "family": "panels/saucer/grid-play",
    "stage": "saucer3-grid-play-4hp/saucer3-grid-play-4hp.stage.json",
-   "stageSha256": "cda21f065f334eb48b912e088e15c56e052f5d45c509e53cc9ae351e2df48bbc",
-   "bytes": 92640,
+   "stageSha256": "50b1afd7f9c9e760dd690c07a94c6cfc07522ea7ab9a23e41fc447a35e9d605c",
+   "bytes": 92301,
    "models": [
     {
      "source": "panels/saucer3-grid-play-4hp/4hp.kicad_pcb",
@@ -5562,8 +5562,8 @@
    "directory": "panels/saucer4-streamlines-12hp",
    "family": "panels/saucer/streamlines",
    "stage": "saucer4-streamlines-12hp/saucer4-streamlines-12hp.stage.json",
-   "stageSha256": "dcc492aa9f372bb0457e7ffb3255edbee8574b9ec195d0c1133212faec1bc2a1",
-   "bytes": 700667,
+   "stageSha256": "40363054b6ed5bbaaf70d30ab536f11dcf9963d68ea77bd87dc381804f89cac5",
+   "bytes": 700328,
    "models": [
     {
      "source": "panels/saucer4-streamlines-12hp/12hp.kicad_pcb",
@@ -5624,8 +5624,8 @@
    "directory": "panels/saucer4-streamlines-1hp",
    "family": "panels/saucer/streamlines",
    "stage": "saucer4-streamlines-1hp/saucer4-streamlines-1hp.stage.json",
-   "stageSha256": "ade81ff23480b41da8c1fa406eb7ff65218c100d66b71133e1db9a794e392472",
-   "bytes": 85499,
+   "stageSha256": "fb6be8386e066792a71e33f4ed51ac3e6a6c60bfe90da7f616ce0565fe323925",
+   "bytes": 85160,
    "models": [
     {
      "source": "panels/saucer4-streamlines-1hp/1hp.kicad_pcb",
@@ -5686,8 +5686,8 @@
    "directory": "panels/saucer4-streamlines-2hp",
    "family": "panels/saucer/streamlines",
    "stage": "saucer4-streamlines-2hp/saucer4-streamlines-2hp.stage.json",
-   "stageSha256": "45b34bbb4b1f77abc620fdd8313c65ce7dbe8245628bd5d4456af9fcd6b11fbc",
-   "bytes": 147225,
+   "stageSha256": "375073fdd93d54808c6b185149439a2ea97606bb0d71c17b7269172eb72f38e9",
+   "bytes": 146886,
    "models": [
     {
      "source": "panels/saucer4-streamlines-2hp/2hp.kicad_pcb",
@@ -5748,8 +5748,8 @@
    "directory": "panels/saucer4-streamlines-3hp",
    "family": "panels/saucer/streamlines",
    "stage": "saucer4-streamlines-3hp/saucer4-streamlines-3hp.stage.json",
-   "stageSha256": "6d99dcf60e2e7afac93cf2536a1ec43d2fbdedcc23fd6d8e6f4d4fb6d1e22a68",
-   "bytes": 208876,
+   "stageSha256": "ae6f061aab911b72fe93c38903b5841f3e969f26ad392502f73410bb00ee250e",
+   "bytes": 208537,
    "models": [
     {
      "source": "panels/saucer4-streamlines-3hp/3hp.kicad_pcb",
@@ -5810,8 +5810,8 @@
    "directory": "panels/saucer4-streamlines-4hp",
    "family": "panels/saucer/streamlines",
    "stage": "saucer4-streamlines-4hp/saucer4-streamlines-4hp.stage.json",
-   "stageSha256": "a5d70a72fb7d4050a41d7ebb335d24596c96803a9a17250a710f4d2459c55f15",
-   "bytes": 236500,
+   "stageSha256": "3718a7aed9be2105dcc40c05bb4930f620ee4f4e60c0e3338cd730e2c0665214",
+   "bytes": 236161,
    "models": [
     {
      "source": "panels/saucer4-streamlines-4hp/4hp.kicad_pcb",
@@ -5872,8 +5872,8 @@
    "directory": "panels/saucer5-rhythm-wave-12hp",
    "family": "panels/saucer/rhythm-wave",
    "stage": "saucer5-rhythm-wave-12hp/saucer5-rhythm-wave-12hp.stage.json",
-   "stageSha256": "9fdd12338007bd4ec5c4a658b461a0badc5ddcc559963cb36b5ee79ccef6f2f1",
-   "bytes": 557331,
+   "stageSha256": "479cad3af3a2316df8ee64a5209a4ba7a014b86ee843781447312cfc310b9ed3",
+   "bytes": 556992,
    "models": [
     {
      "source": "panels/saucer5-rhythm-wave-12hp/12hp.kicad_pcb",
@@ -5934,8 +5934,8 @@
    "directory": "panels/saucer5-rhythm-wave-1hp",
    "family": "panels/saucer/rhythm-wave",
    "stage": "saucer5-rhythm-wave-1hp/saucer5-rhythm-wave-1hp.stage.json",
-   "stageSha256": "8c2c4978d0be1948c4ce278edc942413c2c8e9419124ece475f940dbe5918cbd",
-   "bytes": 60559,
+   "stageSha256": "c7f58f6aa7e406ca9959a06a515cb841665188658d66121a8a5a5355ce0b86e7",
+   "bytes": 60220,
    "models": [
     {
      "source": "panels/saucer5-rhythm-wave-1hp/1hp.kicad_pcb",
@@ -5996,8 +5996,8 @@
    "directory": "panels/saucer5-rhythm-wave-2hp",
    "family": "panels/saucer/rhythm-wave",
    "stage": "saucer5-rhythm-wave-2hp/saucer5-rhythm-wave-2hp.stage.json",
-   "stageSha256": "c4f89e417d484686321d740e9201dab9fd06424b62bd96a7d5d23cd172f3d87b",
-   "bytes": 107437,
+   "stageSha256": "596a6e434dbe0162fc099a7bfefc367643eff78156c5c360c06947057ecce969",
+   "bytes": 107098,
    "models": [
     {
      "source": "panels/saucer5-rhythm-wave-2hp/2hp.kicad_pcb",
@@ -6058,8 +6058,8 @@
    "directory": "panels/saucer5-rhythm-wave-3hp",
    "family": "panels/saucer/rhythm-wave",
    "stage": "saucer5-rhythm-wave-3hp/saucer5-rhythm-wave-3hp.stage.json",
-   "stageSha256": "78221be62bc7d37be144989da27a679ee05745dae0e9b6489ad46012b349559e",
-   "bytes": 132716,
+   "stageSha256": "64fda1104da2dfa1d03e4aa5367b63579477fca697491dad762ac8291d7dae19",
+   "bytes": 132377,
    "models": [
     {
      "source": "panels/saucer5-rhythm-wave-3hp/3hp.kicad_pcb",
@@ -6120,8 +6120,8 @@
    "directory": "panels/saucer5-rhythm-wave-4hp",
    "family": "panels/saucer/rhythm-wave",
    "stage": "saucer5-rhythm-wave-4hp/saucer5-rhythm-wave-4hp.stage.json",
-   "stageSha256": "bf516e615fb99f456821ef5f6fe898c40c20ecd84fbb064a3d5c00f57727eaa9",
-   "bytes": 208260,
+   "stageSha256": "bc625f20013b5a0d3dab699db415d14b0f3ee3a35fc4e6fc4359ebc66acee926",
+   "bytes": 207921,
    "models": [
     {
      "source": "panels/saucer5-rhythm-wave-4hp/4hp.kicad_pcb",
@@ -6182,8 +6182,8 @@
    "directory": "panels/saucer6-grainscape-12hp",
    "family": "panels/saucer/grainscape",
    "stage": "saucer6-grainscape-12hp/saucer6-grainscape-12hp.stage.json",
-   "stageSha256": "775c779d0cce056d227b14d3a9c3b474c83feb0f26471b0c0a0797db3bd4c425",
-   "bytes": 689907,
+   "stageSha256": "6f3ab5e9f3876ba234ac00d74e3ed51cd7d5d62a4af5482ec3e79d1c57714741",
+   "bytes": 689568,
    "models": [
     {
      "source": "panels/saucer6-grainscape-12hp/12hp.kicad_pcb",
@@ -6244,8 +6244,8 @@
    "directory": "panels/saucer6-grainscape-1hp",
    "family": "panels/saucer/grainscape",
    "stage": "saucer6-grainscape-1hp/saucer6-grainscape-1hp.stage.json",
-   "stageSha256": "ab4dc85a3af488b6a6efade0cb4294160a6a2d1e035b3d6e9ee2219a781b3efa",
-   "bytes": 89507,
+   "stageSha256": "4be65e1cf9c09f5bf6cfcc5ec359b546fbb659fbbff75e2b38a2b531d86e9315",
+   "bytes": 89168,
    "models": [
     {
      "source": "panels/saucer6-grainscape-1hp/1hp.kicad_pcb",
@@ -6306,8 +6306,8 @@
    "directory": "panels/saucer6-grainscape-2hp",
    "family": "panels/saucer/grainscape",
    "stage": "saucer6-grainscape-2hp/saucer6-grainscape-2hp.stage.json",
-   "stageSha256": "0b4649cf551401dee392a90afe30e2b84ce816aecf05ab818c3ad105815bbab7",
-   "bytes": 121929,
+   "stageSha256": "3ca473487838ca9435178e32c04d7ca7088afa571c1e6dc1cf48957e085f9cdd",
+   "bytes": 121590,
    "models": [
     {
      "source": "panels/saucer6-grainscape-2hp/2hp.kicad_pcb",
@@ -6368,8 +6368,8 @@
    "directory": "panels/saucer6-grainscape-3hp",
    "family": "panels/saucer/grainscape",
    "stage": "saucer6-grainscape-3hp/saucer6-grainscape-3hp.stage.json",
-   "stageSha256": "4704b236a60e29b4453cc3c70d35c2304e2e46fc5dde125d9741377686c8bc10",
-   "bytes": 197900,
+   "stageSha256": "3d99f34f78bc5118eee35c92fc0cb36355e348c36e5f5314453875c425acd506",
+   "bytes": 197561,
    "models": [
     {
      "source": "panels/saucer6-grainscape-3hp/3hp.kicad_pcb",
@@ -6430,8 +6430,8 @@
    "directory": "panels/saucer6-grainscape-4hp",
    "family": "panels/saucer/grainscape",
    "stage": "saucer6-grainscape-4hp/saucer6-grainscape-4hp.stage.json",
-   "stageSha256": "94533f27dc75bed104883452d35e85efb3924b28b66eab6770fbb43409e90f8d",
-   "bytes": 250628,
+   "stageSha256": "080a4c836f1b5db5eeb8b40ac429dbe082414daa9292e6a7b073cafaa2691e03",
+   "bytes": 250289,
    "models": [
     {
      "source": "panels/saucer6-grainscape-4hp/4hp.kicad_pcb",
@@ -6492,8 +6492,8 @@
    "directory": "panels/zb-side-frame-1u",
    "family": "panels/frames-pads",
    "stage": "zb-side-frame-1u/zb-side-frame-1u.stage.json",
-   "stageSha256": "8c56ff4a2de8be4df0f5fe12c5481dcda3eb2cb8371c46a65e76d0274231b42c",
-   "bytes": 34471,
+   "stageSha256": "42c18a3547f626490968b562f6fdca0973bddee2f8041e650db79586d28105b3",
+   "bytes": 34132,
    "models": [
     {
      "source": "panels/zb-side-frame-1u/zb-side-frame-1u.kicad_pcb",
@@ -6554,8 +6554,8 @@
    "directory": "panels/zb-side-frame-3u",
    "family": "panels/frames-pads",
    "stage": "zb-side-frame-3u/zb-side-frame-3u.stage.json",
-   "stageSha256": "07bd443f0cfa7cd4877fad49f34c6bf90b1f78f11ae88c69300c231e1045f8b2",
-   "bytes": 35428,
+   "stageSha256": "ae742f94ee5e7ba154d62248b900e69b885f8efce7fd8c129002ba49f23fc427",
+   "bytes": 35089,
    "models": [
     {
      "source": "panels/zb-side-frame-3u/zd-side-frame-3u.kicad_pcb",
@@ -6616,8 +6616,8 @@
    "directory": "panels/zb-side-frame-7u",
    "family": "panels/frames-pads",
    "stage": "zb-side-frame-7u/zb-side-frame-7u.stage.json",
-   "stageSha256": "bc6b486a308173e619cec934eb1d202b61c3e6f96ca28b95c1e380e67cee2cfa",
-   "bytes": 189042,
+   "stageSha256": "70db92f6bc76074fb88340cc7cf234f68acc01a1eb8d10762e99f37e62f9a182",
+   "bytes": 188703,
    "models": [
     {
      "source": "panels/zb-side-frame-7u/zd-side-frame-7u.kicad_pcb",
@@ -6678,8 +6678,8 @@
    "directory": "panels/zb-side-frame-pad-1u",
    "family": "panels/frames-pads",
    "stage": "zb-side-frame-pad-1u/zb-side-frame-pad-1u.stage.json",
-   "stageSha256": "bccccb12db8527fb330e06672e8c95abd80f2e8a8d1bfd4f70d24628b379fee3",
-   "bytes": 6909,
+   "stageSha256": "27535cbc31e8e713b3e15a841b58e1d5f6db717e383d02ded08d7a650ff83050",
+   "bytes": 6570,
    "models": [
     {
      "source": "panels/zb-side-frame-pad-1u/1u-padder.kicad_pcb",
@@ -6740,8 +6740,8 @@
    "directory": "panels/zb-side-frame-pad-3u",
    "family": "panels/frames-pads",
    "stage": "zb-side-frame-pad-3u/zb-side-frame-pad-3u.stage.json",
-   "stageSha256": "83616b0fc9619def9fb46c175cd31f58db84fda4bd3babcdda92f6d1690722bb",
-   "bytes": 6752,
+   "stageSha256": "98a105eea10328e22fbb3e9c8911d8e8b24feb0d5b7cf40ba8dd3fd2af47cf1b",
+   "bytes": 6413,
    "models": [
     {
      "source": "panels/zb-side-frame-pad-3u/3u-padder.kicad_pcb",

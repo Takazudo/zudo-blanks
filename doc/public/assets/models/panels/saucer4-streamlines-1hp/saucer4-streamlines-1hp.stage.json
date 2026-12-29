@@ -9,31 +9,13 @@
  ],
  "layers": [
   {
-   "id": "front",
-   "label": "Front face",
-   "match": "panel~front",
-   "explode": [
-    0,
-    0,
-    12
-   ]
-  },
-  {
    "id": "board",
-   "label": "Board edge and holes",
-   "match": [
-    "panel~edge",
-    "panel~plating"
-   ]
-  },
-  {
-   "id": "back",
-   "label": "Back face",
-   "match": "panel~back",
+   "label": "Board",
+   "match": "panel~*",
    "explode": [
     0,
     0,
-    -12
+    0
    ]
   }
  ],
@@ -70,14 +52,8 @@
  "scenes": [
   {
    "id": "assembled",
-   "label": "Assembled",
+   "label": "Overview",
    "view": "iso"
-  },
-  {
-   "id": "exploded",
-   "label": "Exploded",
-   "view": "iso",
-   "explode": 1
   },
   {
    "id": "front",

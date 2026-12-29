@@ -32,17 +32,23 @@ for (const item of items) {
       return nodeNames(path);
     });
     assert.equal(stage.sources.length, item.models.length);
-    // Every node is on a layer, and every pattern finds something except the optional hole plating.
+    // Every node is on a layer, and every pattern finds something.
     if (item.kind !== "layered") {
       const patterns = stage.layers.flatMap((layer) => [layer.match].flat());
       for (const name of names) assert.ok(patterns.some((p) => compilePattern(p)(name)), `${name} is on no layer`);
-      for (const p of patterns) assert.ok(p.endsWith("~plating") || names.some(compilePattern(p)), `${p} matches nothing`);
+      for (const p of patterns) assert.ok(names.some(compilePattern(p)), `${p} matches nothing`);
     }
     const part = new RegExp(stage.partPattern ?? "^(.*)$", "u");
     assert.deepEqual(new Set(names.map((name) => part.exec(name)[1])), new Set(Object.keys(stage.parts)));
-    if (item.kind !== "printable") {
-      for (const id of ["assembled", "exploded", "back"]) assert.ok(stage.scenes.some((scene) => scene.id === id), id);
-      assert.ok(stage.layers.some((layer) => layer.explode?.some((v) => v !== 0)));
+    const scenes = stage.scenes.map((scene) => scene.id);
+    if (item.kind === "layered") {
+      for (const id of ["assembled", "exploded", "front", "back"]) assert.ok(scenes.includes(id), id);
+      assert.equal(new Set(stage.layers.map((layer) => String(layer.explode))).size, stage.layers.length, "every board travels its own distance");
+    } else {
+      // One solid thing must never come apart, in a scene or with the viewer's Explode control.
+      assert.ok(stage.scenes.every((scene) => !scene.explode), "no exploded scene");
+      assert.deepEqual(stage.layers.map((layer) => layer.explode), [[0, 0, 0]]);
+      if (item.kind === "panel") assert.deepEqual(scenes, ["assembled", "front", "back"]);
     }
   });
 }
