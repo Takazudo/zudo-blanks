@@ -1,0 +1,57 @@
+{
+  "version": "1",
+  "project": "carrier",
+  "symbols": [
+    {
+      "id": "point",
+      "kind": "testpoint",
+      "pins": [
+        {
+          "id": "tip",
+          "number": "1",
+          "type": "passive"
+        }
+      ]
+    }
+  ],
+  "footprints": [
+    {
+      "id": "probe",
+      "libraryId": "ZudoSynthetic:TestPad",
+      "pads": ["1"]
+    }
+  ],
+  "components": [
+    {
+      "id": "a",
+      "ref": "TP1",
+      "symbol": "point",
+      "footprint": "probe",
+      "value": "A"
+    },
+    {
+      "id": "b",
+      "ref": "TP2",
+      "symbol": "point",
+      "footprint": "probe",
+      "value": "B"
+    }
+  ],
+  "nets": [
+    {
+      "id": "tie",
+      "name": "TIE",
+      "terminals": [
+        {
+          "component": "a",
+          "pin": "tip"
+        },
+        {
+          "component": "b",
+          "pin": "tip"
+        }
+      ]
+    }
+  ],
+  "constraints": []
+}
