@@ -16,28 +16,60 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [art-ufo](#art-ufo) | 1 | panel source |
-| [art-ufo-v2](#art-ufo-v2) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [UFO](#art-ufo) | 101.3 × 128.5 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [UFO v2](#art-ufo-v2) | 101.3 × 128.5 mm | 4 slots 10.28 × 3.2 mm, plated | 1 |
 
-<h3 id="art-ufo">art-ufo</h3>
+<h3 id="art-ufo">UFO</h3>
 
 <img class="design-preview" src="/assets/panels/art-ufo.png" alt="Native KiCad preview of art-ufo" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-ufo)
+<ModelStage src="/assets/models/panels/art-ufo/art-ufo.stage.json" id="3d-art-ufo" title="UFO" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 20HP |
+| Measured size | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3.2) and (90.25, 125.3) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/art-ufo](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-ufo) |
+| 3D model | 0.3 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [ufo-panel.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-ufo/ufo-panel.kicad_pcb) | panel source |
 
-<h3 id="art-ufo-v2">art-ufo-v2</h3>
+<h3 id="art-ufo-v2">UFO v2</h3>
 
 <img class="design-preview" src="/assets/panels/art-ufo-v2.png" alt="Native KiCad preview of art-ufo-v2" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-ufo-v2)
+<ModelStage src="/assets/models/panels/art-ufo-v2/art-ufo-v2.stage.json" id="3d-art-ufo-v2" title="UFO v2" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 20HP |
+| Measured size | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, plated, centered at (10.17, 2.87), (91.13, 2.86), (10.16, 125.64) and (91.14, 125.65) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/art-ufo-v2](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-ufo-v2) |
+| 3D model | 0.3 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |

@@ -25,7 +25,7 @@
     "prepare:redirects": "node scripts/redirects.mjs",
     "check:redirects": "node scripts/redirects.mjs --check",
     "check:worker": "node scripts/check-worker.mjs",
-    "check:browser": "node scripts/check-browser.mjs",
+    "check:browser": "node scripts/check-browser.mjs && node scripts/check-catalog-browser.mjs",
     "check:history": "node scripts/reconcile-history.mjs --metadata --check && node scripts/reconcile-history.mjs --check"
   },
   "dependencies": {

@@ -12,7 +12,9 @@ python3 doc/scripts/generate_panel_catalog.py --check
 python3 doc/scripts/check_panel_catalog.py
 ```
 
-Normal metadata generation uses Python's standard library and committed PNGs. It changes only the delimited inventory blocks, preserving authored prose. A new family requires an explicit curated mapping and an authored page. Drift checks detect missing variants, board roles, native paths, source SHA256 values and generated content.
+Normal metadata generation uses Python's standard library and committed PNGs. It changes only the delimited blocks and `panel-catalog.generated.css`, preserving authored prose. A new family requires an explicit curated mapping and an authored page. Drift checks detect missing variants, board roles, native paths, source SHA256 values and generated content.
+
+The same command builds the [catalog](/docs/panels/), the facts and the 3D views. It reads the native boards, the [model manifest](https://github.com/Takazudo/zudo-blanks/blob/main/scripts/panel-models/README.md) and `doc/data/panel-records.json`, which holds orders and finishes with their evidence. Make or refresh the 3D model before you run it: an item without a model fails the check.
 
 Native image regeneration is an explicit, separate operation:
 

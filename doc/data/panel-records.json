@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "items": ["alumi-blanks-v1-3U-*"],
+      "text": "Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded.",
+      "evidence": "jlcpcb-order-snapshots/2026-04-16--alumi-blanks/{item}.zip"
+    },
+    {
+      "items": ["art-spider-nest", "art-coral-vault", "art-fault-line", "art-kumiko-void"],
+      "text": "Part of the four-series order, 25 stacks. The owner reported it completed on 2026-10-10 JST.",
+      "evidence": "order-packages/four-art-series/ordered/completion.json",
+      "page": "/docs/manufacturing/order/"
+    },
+    {
+      "items": ["art-strip-mine"],
+      "text": "Ordered and assembled before the four-series order, as the owner reported. Date and quantity are not recorded.",
+      "evidence": "doc/src/content/docs/guides/assembly/stack.mdx",
+      "page": "/docs/manufacturing/order/"
+    }
+  ],
+  "finishes": [
+    {
+      "board": "panels/art-strip-mine/pcb-0[1-8]-*/*",
+      "text": "ENIG",
+      "evidence": "panels/art-strip-mine/README.md"
+    },
+    {
+      "board": "panels/art-strip-mine/pcb-09-blue/*",
+      "text": "No ENIG, no copper",
+      "evidence": "panels/art-strip-mine/README.md"
+    }
+  ],
+  "pages": {
+    "blank-module-spacer-m3": "/docs/models/#m3-spacer"
+  },
+  "pictures": {
+    "art-kumiko-void-standard": "assets/catalog/art-kumiko-void-standard.png",
+    "blank-module-spacer-m3": "assets/catalog/blank-module-spacer-m3.png"
+  }
+}

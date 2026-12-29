@@ -16,17 +16,33 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [art-12hp-sun](#art-12hp-sun) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Sun](#art-12hp-sun) | 60.6 × 128.5 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
 
-<h3 id="art-12hp-sun">art-12hp-sun</h3>
+<h3 id="art-12hp-sun">Sun</h3>
 
 <img class="design-preview" src="/assets/panels/art-12hp-sun.png" alt="Native KiCad preview of art-12hp-sun" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-12hp-sun)
+<ModelStage src="/assets/models/panels/art-12hp-sun/art-12hp-sun.stage.json" id="3d-art-12hp-sun" title="Sun" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 12HP |
+| Measured size | 60.6 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (49.51, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/art-12hp-sun](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-12hp-sun) |
+| 3D model | 0.3 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |

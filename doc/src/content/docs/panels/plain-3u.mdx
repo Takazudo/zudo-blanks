@@ -16,130 +16,306 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [alumi-blanks-v1-3U-10hp](#alumi-blanks-v1-3U-10hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-12hp](#alumi-blanks-v1-3U-12hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-14hp](#alumi-blanks-v1-3U-14hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-16hp](#alumi-blanks-v1-3U-16hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-1hp](#alumi-blanks-v1-3U-1hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-2hp](#alumi-blanks-v1-3U-2hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-3hp](#alumi-blanks-v1-3U-3hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-4hp](#alumi-blanks-v1-3U-4hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-5hp](#alumi-blanks-v1-3U-5hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-6hp](#alumi-blanks-v1-3U-6hp) | 1 | panel source |
-| [alumi-blanks-v1-3U-8hp](#alumi-blanks-v1-3U-8hp) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Plain 3U blank, 1HP](#alumi-blanks-v1-3U-1hp) | 5 × 128.5 mm | 2 round holes 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 2HP](#alumi-blanks-v1-3U-2hp) | 9.8 × 128.5 mm | 2 slots 5.2 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 3HP](#alumi-blanks-v1-3U-3hp) | 14.9 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 4HP](#alumi-blanks-v1-3U-4hp) | 20 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 5HP](#alumi-blanks-v1-3U-5hp) | 25 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 6HP](#alumi-blanks-v1-3U-6hp) | 30 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 8HP](#alumi-blanks-v1-3U-8hp) | 40.3 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 10HP](#alumi-blanks-v1-3U-10hp) | 50.5 × 128.5 mm | 2 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 12HP](#alumi-blanks-v1-3U-12hp) | 60.6 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 14HP](#alumi-blanks-v1-3U-14hp) | 70.8 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated | 1 |
+| [Plain 3U blank, 16HP](#alumi-blanks-v1-3U-16hp) | 80.9 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated | 1 |
 
-<h3 id="alumi-blanks-v1-3U-10hp">alumi-blanks-v1-3U-10hp</h3>
-
-<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-10hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-10hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-10hp)
-
-| Native file | Role |
-| --- | --- |
-| [10hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-10hp/10hp.kicad_pcb) | panel source |
-
-<h3 id="alumi-blanks-v1-3U-12hp">alumi-blanks-v1-3U-12hp</h3>
-
-<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-12hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-12hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-12hp)
-
-| Native file | Role |
-| --- | --- |
-| [12hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-12hp/12hp.kicad_pcb) | panel source |
-
-<h3 id="alumi-blanks-v1-3U-14hp">alumi-blanks-v1-3U-14hp</h3>
-
-<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-14hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-14hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-14hp)
-
-| Native file | Role |
-| --- | --- |
-| [14hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-14hp/14hp.kicad_pcb) | panel source |
-
-<h3 id="alumi-blanks-v1-3U-16hp">alumi-blanks-v1-3U-16hp</h3>
-
-<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-16hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-16hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-16hp)
-
-| Native file | Role |
-| --- | --- |
-| [16hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-16hp/16hp.kicad_pcb) | panel source |
-
-<h3 id="alumi-blanks-v1-3U-1hp">alumi-blanks-v1-3U-1hp</h3>
+<h3 id="alumi-blanks-v1-3U-1hp">Plain 3U blank, 1HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-1hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-1hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-1hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-1hp/alumi-blanks-v1-3U-1hp.stage.json" id="3d-alumi-blanks-v1-3U-1hp" title="Plain 3U blank, 1HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 1HP |
+| Measured size | 5 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 round holes 3.2 mm, not plated, centered at (2.5, 3) and (2.5, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-1hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-1hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-1hp) |
+| 3D model | 21 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [1hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-1hp/1hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-2hp">alumi-blanks-v1-3U-2hp</h3>
+<h3 id="alumi-blanks-v1-3U-2hp">Plain 3U blank, 2HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-2hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-2hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-2hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-2hp/alumi-blanks-v1-3U-2hp.stage.json" id="3d-alumi-blanks-v1-3U-2hp" title="Plain 3U blank, 2HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 2HP |
+| Measured size | 9.8 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 5.2 × 3.2 mm, not plated, centered at (3.5, 3) and (6.29, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-2hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-2hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-2hp) |
+| 3D model | 22 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [2hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-2hp/2hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-3hp">alumi-blanks-v1-3U-3hp</h3>
+<h3 id="alumi-blanks-v1-3U-3hp">Plain 3U blank, 3HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-3hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-3hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-3hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-3hp/alumi-blanks-v1-3U-3hp.stage.json" id="3d-alumi-blanks-v1-3U-3hp" title="Plain 3U blank, 3HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 3HP |
+| Measured size | 14.9 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (6.04, 3) and (8.86, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-3hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-3hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-3hp) |
+| 3D model | 23 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [3hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-3hp/3hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-4hp">alumi-blanks-v1-3U-4hp</h3>
+<h3 id="alumi-blanks-v1-3U-4hp">Plain 3U blank, 4HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-4hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-4hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-4hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-4hp/alumi-blanks-v1-3U-4hp.stage.json" id="3d-alumi-blanks-v1-3U-4hp" title="Plain 3U blank, 4HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 4HP |
+| Measured size | 20 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (6.02, 2.98) and (13.93, 125.48) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-4hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-4hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-4hp) |
+| 3D model | 24 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [4hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-4hp/4hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-5hp">alumi-blanks-v1-3U-5hp</h3>
+<h3 id="alumi-blanks-v1-3U-5hp">Plain 3U blank, 5HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-5hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-5hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-5hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-5hp/alumi-blanks-v1-3U-5hp.stage.json" id="3d-alumi-blanks-v1-3U-5hp" title="Plain 3U blank, 5HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 5HP |
+| Measured size | 25 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3) and (14.84, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-5hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-5hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-5hp) |
+| 3D model | 25 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [5hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-5hp/5hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-6hp">alumi-blanks-v1-3U-6hp</h3>
+<h3 id="alumi-blanks-v1-3U-6hp">Plain 3U blank, 6HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-6hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-6hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-6hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-6hp/alumi-blanks-v1-3U-6hp.stage.json" id="3d-alumi-blanks-v1-3U-6hp" title="Plain 3U blank, 6HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 6HP |
+| Measured size | 30 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3) and (19.84, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-6hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-6hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-6hp) |
+| 3D model | 25 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [6hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-3U-8hp">alumi-blanks-v1-3U-8hp</h3>
+<h3 id="alumi-blanks-v1-3U-8hp">Plain 3U blank, 8HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-8hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-8hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-8hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-8hp/alumi-blanks-v1-3U-8hp.stage.json" id="3d-alumi-blanks-v1-3U-8hp" title="Plain 3U blank, 8HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 8HP |
+| Measured size | 40.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3) and (30.14, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-8hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-8hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-8hp) |
+| 3D model | 27 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [8hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-8hp/8hp.kicad_pcb) | panel source |
+
+<h3 id="alumi-blanks-v1-3U-10hp">Plain 3U blank, 10HP</h3>
+
+<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-10hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-10hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-10hp/alumi-blanks-v1-3U-10hp.stage.json" id="3d-alumi-blanks-v1-3U-10hp" title="Plain 3U blank, 10HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 10HP |
+| Measured size | 50.5 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3) and (40.34, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-10hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-10hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-10hp) |
+| 3D model | 28 KB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [10hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-10hp/10hp.kicad_pcb) | panel source |
+
+<h3 id="alumi-blanks-v1-3U-12hp">Plain 3U blank, 12HP</h3>
+
+<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-12hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-12hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-12hp/alumi-blanks-v1-3U-12hp.stage.json" id="3d-alumi-blanks-v1-3U-12hp" title="Plain 3U blank, 12HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 12HP |
+| Measured size | 60.6 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3), (50.44, 3), (10.16, 125.5) and (50.44, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-12hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-12hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-12hp) |
+| 3D model | 42 KB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [12hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-12hp/12hp.kicad_pcb) | panel source |
+
+<h3 id="alumi-blanks-v1-3U-14hp">Plain 3U blank, 14HP</h3>
+
+<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-14hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-14hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-14hp/alumi-blanks-v1-3U-14hp.stage.json" id="3d-alumi-blanks-v1-3U-14hp" title="Plain 3U blank, 14HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 14HP |
+| Measured size | 70.8 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3), (60.64, 3), (10.16, 125.5) and (60.64, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-14hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-14hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-14hp) |
+| 3D model | 42 KB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [14hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-14hp/14hp.kicad_pcb) | panel source |
+
+<h3 id="alumi-blanks-v1-3U-16hp">Plain 3U blank, 16HP</h3>
+
+<img class="design-preview" src="/assets/panels/alumi-blanks-v1-3U-16hp.png" alt="Native KiCad preview of alumi-blanks-v1-3U-16hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-3U-16hp/alumi-blanks-v1-3U-16hp.stage.json" id="3d-alumi-blanks-v1-3U-16hp" title="Plain 3U blank, 16HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 16HP |
+| Measured size | 80.9 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.16, 3), (70.74, 3), (10.16, 125.5) and (70.74, 125.5) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/jlcpcb-order-snapshots/2026-04-16--alumi-blanks/alumi-blanks-v1-3U-16hp.zip) |
+| Source | [panels/alumi-blanks-v1-3U-16hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-3U-16hp) |
+| 3D model | 42 KB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [16hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-16hp/16hp.kicad_pcb) | panel source |
 
 {/* END GENERATED INVENTORY */}

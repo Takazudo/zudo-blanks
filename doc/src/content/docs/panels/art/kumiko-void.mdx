@@ -77,37 +77,75 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [art-kumiko-void](#art-kumiko-void) | 18 | layer source, reference alternative |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Kumiko Void (Wide)](#art-kumiko-void) | 101.3 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 9 |
+| [Kumiko Void (Standard, reference only)](#art-kumiko-void-standard) | 101.3 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 9 |
 
-<h3 id="art-kumiko-void">art-kumiko-void</h3>
+<h3 id="art-kumiko-void">Kumiko Void (Wide)</h3>
 
 <img class="design-preview" src="/assets/panels/art-kumiko-void.png" alt="Native KiCad preview of art-kumiko-void" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-kumiko-void)
+<ModelStage src="/assets/models/panels/art-kumiko-void/art-kumiko-void.stage.json" id="3d-art-kumiko-void" title="Kumiko Void (Wide)" load="click" height="30rem" />
 
-| Native file | Role |
+| Fact | Value |
 | --- | --- |
-| [17-kumiko-void-wide-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L01-black-enig-art.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L02-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L02-red-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L03-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L03-green-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L04-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L04-black-enig-art.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L05-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L05-red-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L06-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L06-green-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L07-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L07-black-enig-art.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L08-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L08-red-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-wide-L09-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L09-green-mask-only.kicad_pcb) | layer source |
-| [17-kumiko-void-standard-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L01-black-enig-art.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L02-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L02-red-mask-only.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L03-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L03-green-mask-only.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L04-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L04-black-enig-art.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L05-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L05-red-mask-only.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L06-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L06-green-mask-only.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L07-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L07-black-enig-art.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L08-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L08-red-mask-only.kicad_pcb) | reference alternative |
-| [17-kumiko-void-standard-L09-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L09-green-mask-only.kicad_pcb) | reference alternative |
+| Format | 3U, 20HP |
+| Front board | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.17, 2.87), (91.13, 2.86), (10.16, 125.64) and (91.14, 125.65); 4 round holes 3.2 mm, not plated, centered at (6.5, 23.6), (94.8, 23.6), (6.5, 104.9) and (94.8, 104.9) mm from the front top left corner (front board) |
+| Other openings | 91 routed openings (front board) |
+| Stack | 9 boards with 3 mm gaps, 38.4 mm nominal without fasteners |
+| Color and finish | See the board table |
+| Base material | FR-4 |
+| Order history | Part of the four-series order, 25 stacks. The owner reported it completed on 2026-10-10 JST. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/order-packages/four-art-series/ordered/completion.json) · [Order record](/docs/manufacturing/order/) |
+| Source | [panels/art-kumiko-void](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-kumiko-void) |
+| 3D model | 2.2 MB, made from the native boards |
+
+| Board | Native file | Size | Color | Finish | Drilled holes | Other openings | Role |
+| ---: | --- | --- | --- | --- | --- | ---: | --- |
+| 1 | [17-kumiko-void-wide-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L01-black-enig-art.kicad_pcb) | 101.3 × 128.5 mm | Black | ENIG | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 91 | layer source |
+| 2 | [17-kumiko-void-wide-L02-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L02-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | Lead-free HASL | 4 round holes 3.2 mm, not plated | 59 | layer source |
+| 3 | [17-kumiko-void-wide-L03-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L03-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | Lead-free HASL | 4 round holes 3.2 mm, not plated | 61 | layer source |
+| 4 | [17-kumiko-void-wide-L04-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L04-black-enig-art.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, not plated | 61 | layer source |
+| 5 | [17-kumiko-void-wide-L05-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L05-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | Lead-free HASL | 4 round holes 3.2 mm, not plated | 41 | layer source |
+| 6 | [17-kumiko-void-wide-L06-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L06-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | Lead-free HASL | 4 round holes 3.2 mm, not plated | 48 | layer source |
+| 7 | [17-kumiko-void-wide-L07-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L07-black-enig-art.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, not plated | 48 | layer source |
+| 8 | [17-kumiko-void-wide-L08-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L08-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | Lead-free HASL | 4 round holes 3.2 mm, not plated | 47 | layer source |
+| 9 | [17-kumiko-void-wide-L09-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/17-kumiko-void-wide-L09-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | Lead-free HASL | 4 round holes 3.2 mm, not plated | 0 | layer source |
+
+<h3 id="art-kumiko-void-standard">Kumiko Void (Standard, reference only)</h3>
+
+<img class="design-preview" src="/assets/catalog/art-kumiko-void-standard.png" alt="3D model of art-kumiko-void-standard" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/art-kumiko-void-standard/art-kumiko-void-standard.stage.json" id="3d-art-kumiko-void-standard" title="Kumiko Void (Standard, reference only)" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 20HP |
+| Front board | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.17, 2.87), (91.13, 2.86), (10.16, 125.64) and (91.14, 125.65); 4 round holes 3.2 mm, not plated, centered at (6.5, 23.6), (94.8, 23.6), (6.5, 104.9) and (94.8, 104.9) mm from the front top left corner (front board) |
+| Other openings | 73 routed openings (front board) |
+| Stack | 9 boards with 3 mm gaps, 38.4 mm nominal without fasteners |
+| Color and finish | See the board table |
+| Base material | FR-4 |
+| Order history | No order recorded |
+| Source | [panels/art-kumiko-void](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-kumiko-void) |
+| 3D model | 1.0 MB, made from the native boards |
+
+| Board | Native file | Size | Color | Finish | Drilled holes | Other openings | Role |
+| ---: | --- | --- | --- | --- | --- | ---: | --- |
+| 1 | [17-kumiko-void-standard-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L01-black-enig-art.kicad_pcb) | 101.3 × 128.5 mm | Black | ENIG | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 73 | reference alternative |
+| 2 | [17-kumiko-void-standard-L02-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L02-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | No exposed copper | 4 round holes 3.2 mm, not plated | 49 | reference alternative |
+| 3 | [17-kumiko-void-standard-L03-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L03-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | No exposed copper | 4 round holes 3.2 mm, not plated | 46 | reference alternative |
+| 4 | [17-kumiko-void-standard-L04-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L04-black-enig-art.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, not plated | 42 | reference alternative |
+| 5 | [17-kumiko-void-standard-L05-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L05-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | No exposed copper | 4 round holes 3.2 mm, not plated | 31 | reference alternative |
+| 6 | [17-kumiko-void-standard-L06-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L06-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | No exposed copper | 4 round holes 3.2 mm, not plated | 38 | reference alternative |
+| 7 | [17-kumiko-void-standard-L07-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L07-black-enig-art.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, not plated | 32 | reference alternative |
+| 8 | [17-kumiko-void-standard-L08-red-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L08-red-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Red | No exposed copper | 4 round holes 3.2 mm, not plated | 39 | reference alternative |
+| 9 | [17-kumiko-void-standard-L09-green-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L09-green-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Green | No exposed copper | 4 round holes 3.2 mm, not plated | 0 | reference alternative |
 
 {/* END GENERATED INVENTORY */}

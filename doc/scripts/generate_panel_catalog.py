@@ -13,6 +13,8 @@ from pathlib import Path
 import fnmatch
 import hashlib
 
+import panel_catalog_facts as facts
+
 ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / "doc"
 PANELS = ROOT / "panels"
@@ -88,6 +90,8 @@ def panel_preview(name: str, boards: list[Path], kicad: str) -> Image.Image:
 DOCS = SITE / "src/content/docs"
 START = "{/* BEGIN GENERATED INVENTORY */}"
 END = "{/* END GENERATED INVENTORY */}"
+SPACER_START = "{/* BEGIN GENERATED SPACER VIEW */}"
+SPACER_END = "{/* END GENERATED SPACER VIEW */}"
 
 
 def family_for(name: str, families: list[dict]) -> str:
@@ -132,14 +136,24 @@ def inventory() -> list[dict]:
 
 
 def block(records: list[dict]) -> str:
-    lines = [START, "", "## Variants and native file roles", "",
-             "Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.", "",
-             "| Variant | Native files | File roles |", "| --- | ---: | --- |"]
-    for record in records:
-        name = record["directory"]
-        roles = ", ".join(sorted({board["role"] for board in record["boards"]}))
-        lines.append(f'| [{name}](#{name}) | {len(record["boards"])} | {roles} |')
-    lines.append("")
+    """Generated part of one family page."""
+    directories = {record["directory"]: record for record in records}
+    members = [item for item in facts.items() if item["directory"].removeprefix("panels/") in directories]
+    lines = [START, "", "## Variants and native file roles", ""]
+    if members:
+        lines += ["Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.", "",
+                  "| Item | Front size | Drilled holes | Boards |", "| --- | --- | --- | ---: |"]
+        for item in members:
+            front = item["models"][0]
+            lines.append(f'| [{item["title"]}](#{item["id"]}) | {facts.size(front)} | {facts.holes(front, False)} | {len(item["models"])} |')
+        lines.append("")
+        for item in members:
+            lines += facts.item_section(item, directories[item["directory"].removeprefix("panels/")], records)
+        used = {model["source"] for item in members for model in item["models"]}
+        for record in records:
+            lines += facts.other_files(record, used)
+        return "\n".join(lines + [END])
+    # Fabrication sheets are not catalog items, so they keep a plain file list.
     for record in records:
         name = record["directory"]
         lines += [f'<h3 id="{name}">{name}</h3>', "",
@@ -153,27 +167,36 @@ def block(records: list[dict]) -> str:
 
 def catalog(records: list[dict]) -> str:
     families = json.loads((SITE / "data/panel-pages.json").read_text())
-    lines = [START, "", f'{len(records)} panel directories contain {sum(len(r["boards"]) for r in records)} native board files. The 19 family pages preserve every width, revision and alternative. Fabrication sheets and test inputs are counted as files, not additional designs. Frozen archive copies are outside this inventory.', "", '<div class="panel-grid">']
-    for family in families:
-        members = [r for r in records if r["family"] == "panels/" + family["slug"]]
-        representative = members[0]
-        url = "/docs/panels/" + family["slug"] + "/"
-        lines += ['<article class="panel-card">', f'<a href="{url}"><img src="/{representative["preview"]}" alt="{family["title"]}" loading="lazy" /></a>',
-                  f'<h3><a href="{url}">{family["title"]}</a></h3>', f'<p>{len(members)} project variants</p>', '</article>']
-    lines += ['</div>', '', '[Grouped lower fabrication sheets](/docs/manufacturing/grouped-lowers/) are documented under Manufacturing.', '', END]
-    return "\n".join(lines)
+    return "\n".join([START, "", "## All items", "", *facts.catalog_grid(records), "", "## Families", "",
+                      f"{len(records)} panel directories contain {sum(len(r['boards']) for r in records)} native board files. The {len(families)} family pages preserve every width, revision and alternative. Fabrication sheets and test inputs are counted as files, not as items.", "",
+                      *facts.family_table(families), "",
+                      "[Grouped lower fabrication sheets](/docs/manufacturing/grouped-lowers/) are documented under Manufacturing. Frozen archive copies are outside this inventory.", "", END])
+
+
+def models_page() -> str:
+    return "\n".join([START, "", *facts.models_table(), "", END])
+
+
+def spacer_view() -> str:
+    return "\n".join([SPACER_START, "", facts.spacer_stage(), "", SPACER_END])
+
+
+def replace_block(source: str, start: str, end: str, content: str, path: Path) -> str:
+    if source.count(start) != 1 or source.count(end) != 1:
+        raise ValueError(f"Exactly one generated block required: {path}")
+    return source[:source.index(start)] + content + source[source.index(end) + len(end):]
 
 
 def generated_outputs(records: list[dict]) -> dict[Path, str]:
-    outputs = {SITE / "data/panel-inventory.json": json.dumps(records, indent=2) + "\n"}
-    pages = {record["family"] for record in records}
-    for page in pages | {"panels/index"}:
+    outputs = {SITE / "data/panel-inventory.json": json.dumps(records, indent=2) + "\n",
+               SITE / "src/styles/panel-catalog.generated.css": facts.filter_css()}
+    for page in sorted({record["family"] for record in records}):
         path = DOCS / (page + ".mdx")
-        source = path.read_text()
-        if source.count(START) != 1 or source.count(END) != 1:
-            raise ValueError(f"Exactly one generated block required: {path}")
-        content = catalog(records) if page == "panels/index" else block([r for r in records if r["family"] == page])
-        outputs[path] = source[:source.index(START)] + content + source[source.index(END) + len(END):]
+        outputs[path] = replace_block(path.read_text(), START, END, block([r for r in records if r["family"] == page]), path)
+    index, models = DOCS / "panels/index.mdx", DOCS / "models/index.mdx"
+    outputs[index] = replace_block(index.read_text(), START, END, catalog(records), index)
+    source = replace_block(models.read_text(), START, END, models_page(), models)
+    outputs[models] = replace_block(source, SPACER_START, SPACER_END, spacer_view(), models)
     return outputs
 
 

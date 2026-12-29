@@ -69,28 +69,42 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [art-woven-maze](#art-woven-maze) | 9 | layer source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Woven Maze](#art-woven-maze) | 101.3 × 128.5 mm | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 9 |
 
-<h3 id="art-woven-maze">art-woven-maze</h3>
+<h3 id="art-woven-maze">Woven Maze</h3>
 
 <img class="design-preview" src="/assets/panels/art-woven-maze.png" alt="Native KiCad preview of art-woven-maze" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-woven-maze)
+<ModelStage src="/assets/models/panels/art-woven-maze/art-woven-maze.stage.json" id="3d-art-woven-maze" title="Woven Maze" load="click" height="30rem" />
 
-| Native file | Role |
+| Fact | Value |
 | --- | --- |
-| [18-woven-maze-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L01-black-enig-art.kicad_pcb) | layer source |
-| [18-woven-maze-L02-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L02-white-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L03-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L03-black-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L04-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L04-white-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L05-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L05-black-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L06-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L06-white-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L07-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L07-black-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L08-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L08-white-mask-only.kicad_pcb) | layer source |
-| [18-woven-maze-L09-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L09-black-mask-only.kicad_pcb) | layer source |
+| Format | 3U, 20HP |
+| Front board | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, not plated, centered at (10.17, 2.87), (91.13, 2.86), (10.16, 125.64) and (91.14, 125.65); 4 round holes 3.2 mm, not plated, centered at (6.5, 23.6), (94.8, 23.6), (6.5, 104.9) and (94.8, 104.9) mm from the front top left corner (front board) |
+| Other openings | 3 routed openings (front board) |
+| Stack | 9 boards with 3 mm gaps, 38.4 mm nominal without fasteners |
+| Color and finish | See the board table |
+| Base material | FR-4 |
+| Order history | No order recorded |
+| Source | [panels/art-woven-maze](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-woven-maze) |
+| 3D model | 0.5 MB, made from the native boards |
+
+| Board | Native file | Size | Color | Finish | Drilled holes | Other openings | Role |
+| ---: | --- | --- | --- | --- | --- | ---: | --- |
+| 1 | [18-woven-maze-L01-black-enig-art.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L01-black-enig-art.kicad_pcb) | 101.3 × 128.5 mm | Black | ENIG | 4 slots 10.28 × 3.2 mm, not plated; 4 round holes 3.2 mm, not plated | 3 | layer source |
+| 2 | [18-woven-maze-L02-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L02-white-mask-only.kicad_pcb) | 101.3 × 94.3 mm | White | Lead-free HASL | 4 round holes 3.2 mm, not plated | 4 | layer source |
+| 3 | [18-woven-maze-L03-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L03-black-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Black | Lead-free HASL | 4 round holes 3.2 mm, not plated | 5 | layer source |
+| 4 | [18-woven-maze-L04-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L04-white-mask-only.kicad_pcb) | 101.3 × 94.3 mm | White | Lead-free HASL | 4 round holes 3.2 mm, not plated | 5 | layer source |
+| 5 | [18-woven-maze-L05-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L05-black-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Black | Lead-free HASL | 4 round holes 3.2 mm, not plated | 3 | layer source |
+| 6 | [18-woven-maze-L06-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L06-white-mask-only.kicad_pcb) | 101.3 × 94.3 mm | White | Lead-free HASL | 4 round holes 3.2 mm, not plated | 6 | layer source |
+| 7 | [18-woven-maze-L07-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L07-black-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Black | Lead-free HASL | 4 round holes 3.2 mm, not plated | 6 | layer source |
+| 8 | [18-woven-maze-L08-white-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L08-white-mask-only.kicad_pcb) | 101.3 × 94.3 mm | White | Lead-free HASL | 4 round holes 3.2 mm, not plated | 6 | layer source |
+| 9 | [18-woven-maze-L09-black-mask-only.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-woven-maze/18-woven-maze-L09-black-mask-only.kicad_pcb) | 101.3 × 94.3 mm | Black | Lead-free HASL | 4 round holes 3.2 mm, not plated | 0 | layer source |
 
 {/* END GENERATED INVENTORY */}
