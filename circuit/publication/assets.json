@@ -10,6 +10,762 @@
       "reason": "Our own printable M3 spacer project, copied unchanged from _3dp/ and offered as a download."
     },
     {
+      "path": "assets/models/panels/alumi-3u-to-1u-v1/alumi-3u-to-1u-v1.glb",
+      "reason": "3D model of our own 3U to 1U adapter, made from panels/alumi-3u-to-1u-v1/3u-to-1u-v1.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-3u-to-1u-v1/alumi-3u-to-1u-v1.stage.json",
+      "reason": "3D view definition of our own 3U to 1U adapter."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-10hp/alumi-blanks-v1-1U-10hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 10HP, made from panels/alumi-blanks-v1-1U-10hp/10hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-10hp/alumi-blanks-v1-1U-10hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 10HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-1hp/alumi-blanks-v1-1U-1hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 1HP, made from panels/alumi-blanks-v1-1U-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-1hp/alumi-blanks-v1-1U-1hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 1HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-2hp/alumi-blanks-v1-1U-2hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 2HP, made from panels/alumi-blanks-v1-1U-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-2hp/alumi-blanks-v1-1U-2hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 2HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-3hp/alumi-blanks-v1-1U-3hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 3HP, made from panels/alumi-blanks-v1-1U-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-3hp/alumi-blanks-v1-1U-3hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 3HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-4hp/alumi-blanks-v1-1U-4hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 4HP, made from panels/alumi-blanks-v1-1U-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-4hp/alumi-blanks-v1-1U-4hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 4HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-5hp/alumi-blanks-v1-1U-5hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 5HP, made from panels/alumi-blanks-v1-1U-5hp/5hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-5hp/alumi-blanks-v1-1U-5hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 5HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-6hp/alumi-blanks-v1-1U-6hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 6HP, made from panels/alumi-blanks-v1-1U-6hp/6hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-6hp/alumi-blanks-v1-1U-6hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 6HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-8hp/alumi-blanks-v1-1U-8hp.glb",
+      "reason": "3D model of our own Plain 1U blank, 8HP, made from panels/alumi-blanks-v1-1U-8hp/8hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-1U-8hp/alumi-blanks-v1-1U-8hp.stage.json",
+      "reason": "3D view definition of our own Plain 1U blank, 8HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-10hp/alumi-blanks-v1-3U-10hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 10HP, made from panels/alumi-blanks-v1-3U-10hp/10hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-10hp/alumi-blanks-v1-3U-10hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 10HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-12hp/alumi-blanks-v1-3U-12hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 12HP, made from panels/alumi-blanks-v1-3U-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-12hp/alumi-blanks-v1-3U-12hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 12HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-14hp/alumi-blanks-v1-3U-14hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 14HP, made from panels/alumi-blanks-v1-3U-14hp/14hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-14hp/alumi-blanks-v1-3U-14hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 14HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-16hp/alumi-blanks-v1-3U-16hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 16HP, made from panels/alumi-blanks-v1-3U-16hp/16hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-16hp/alumi-blanks-v1-3U-16hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 16HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-1hp/alumi-blanks-v1-3U-1hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 1HP, made from panels/alumi-blanks-v1-3U-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-1hp/alumi-blanks-v1-3U-1hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 1HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-2hp/alumi-blanks-v1-3U-2hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 2HP, made from panels/alumi-blanks-v1-3U-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-2hp/alumi-blanks-v1-3U-2hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 2HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-3hp/alumi-blanks-v1-3U-3hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 3HP, made from panels/alumi-blanks-v1-3U-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-3hp/alumi-blanks-v1-3U-3hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 3HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-4hp/alumi-blanks-v1-3U-4hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 4HP, made from panels/alumi-blanks-v1-3U-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-4hp/alumi-blanks-v1-3U-4hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 4HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-5hp/alumi-blanks-v1-3U-5hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 5HP, made from panels/alumi-blanks-v1-3U-5hp/5hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-5hp/alumi-blanks-v1-3U-5hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 5HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-6hp/alumi-blanks-v1-3U-6hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 6HP, made from panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-6hp/alumi-blanks-v1-3U-6hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 6HP."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-8hp/alumi-blanks-v1-3U-8hp.glb",
+      "reason": "3D model of our own Plain 3U blank, 8HP, made from panels/alumi-blanks-v1-3U-8hp/8hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/alumi-blanks-v1-3U-8hp/alumi-blanks-v1-3U-8hp.stage.json",
+      "reason": "3D view definition of our own Plain 3U blank, 8HP."
+    },
+    {
+      "path": "assets/models/panels/art-10hp-takazudo-modular/art-10hp-takazudo-modular.glb",
+      "reason": "3D model of our own Takazudo Modular, made from panels/art-10hp-takazudo-modular/10hp-z-gold.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-10hp-takazudo-modular/art-10hp-takazudo-modular.stage.json",
+      "reason": "3D view definition of our own Takazudo Modular."
+    },
+    {
+      "path": "assets/models/panels/art-12hp-sun/art-12hp-sun.glb",
+      "reason": "3D model of our own Sun, made from panels/art-12hp-sun/12hp-sun.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-12hp-sun/art-12hp-sun.stage.json",
+      "reason": "3D view definition of our own Sun."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L01.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L02.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L02-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L03.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L03-purple-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L04.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L04-gold-enig-fill.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L05.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L05-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L06.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L06-yellow-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L07.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L07-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/L08.glb",
+      "reason": "3D model of our own Coral Vault, made from panels/art-coral-vault/03-coral-vault-L08-blue-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-coral-vault/art-coral-vault.stage.json",
+      "reason": "3D view definition of our own Coral Vault."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L01.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L02.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L02-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L03.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L03-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L04.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L04-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L05.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L05-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L06.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L06-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L07.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L07-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L08.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L08-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/L09.glb",
+      "reason": "3D model of our own Fault Line, made from panels/art-fault-line/13-fault-line-L09-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-fault-line/art-fault-line.stage.json",
+      "reason": "3D view definition of our own Fault Line."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L01.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L02.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L02-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L03.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L03-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L04.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L04-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L05.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L05-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L06.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L06-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L07.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L07-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L08.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L08-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/L09.glb",
+      "reason": "3D model of our own Kumiko Void (Standard, reference only), made from panels/art-kumiko-void/alternatives/standard/17-kumiko-void-standard-L09-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void-standard/art-kumiko-void-standard.stage.json",
+      "reason": "3D view definition of our own Kumiko Void (Standard, reference only)."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L01.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L02.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L02-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L03.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L03-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L04.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L04-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L05.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L05-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L06.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L06-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L07.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L07-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L08.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L08-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/L09.glb",
+      "reason": "3D model of our own Kumiko Void (Wide), made from panels/art-kumiko-void/17-kumiko-void-wide-L09-green-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-kumiko-void/art-kumiko-void.stage.json",
+      "reason": "3D view definition of our own Kumiko Void (Wide)."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L01.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L02.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L02-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L03.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L03-gold-enig-fill.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L04.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L04-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L05.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L05-gold-enig-fill.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L06.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L06-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L07.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L07-gold-enig-fill.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/L08.glb",
+      "reason": "3D model of our own Spider Nest, made from panels/art-spider-nest/01-spider-nest-L08-red-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-spider-nest/art-spider-nest.stage.json",
+      "reason": "3D view definition of our own Spider Nest."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L01.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-01-black/strip-mine-01.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L02.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-02-red/strip-mine-02.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L03.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-03-black/strip-mine-03.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L04.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-04-red/strip-mine-04.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L05.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-05-black/strip-mine-05.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L06.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-06-red/strip-mine-06.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L07.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-07-black/strip-mine-07.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L08.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-08-red/strip-mine-08.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/L09.glb",
+      "reason": "3D model of our own Strip Mine, made from panels/art-strip-mine/pcb-09-blue/strip-mine-09.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-strip-mine/art-strip-mine.stage.json",
+      "reason": "3D view definition of our own Strip Mine."
+    },
+    {
+      "path": "assets/models/panels/art-ufo-v2/art-ufo-v2.glb",
+      "reason": "3D model of our own UFO v2, made from panels/art-ufo-v2/ufo-panel.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-ufo-v2/art-ufo-v2.stage.json",
+      "reason": "3D view definition of our own UFO v2."
+    },
+    {
+      "path": "assets/models/panels/art-ufo/art-ufo.glb",
+      "reason": "3D model of our own UFO, made from panels/art-ufo/ufo-panel.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-ufo/art-ufo.stage.json",
+      "reason": "3D view definition of our own UFO."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L01.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L01-black-enig-art.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L02.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L02-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L03.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L03-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L04.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L04-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L05.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L05-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L06.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L06-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L07.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L07-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L08.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L08-white-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/L09.glb",
+      "reason": "3D model of our own Woven Maze, made from panels/art-woven-maze/18-woven-maze-L09-black-mask-only.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/art-woven-maze/art-woven-maze.stage.json",
+      "reason": "3D view definition of our own Woven Maze."
+    },
+    {
+      "path": "assets/models/panels/blank-module-spacer-m3/blank-module-spacer-m3.glb",
+      "reason": "3D model of our own M3 spacer, made from _3dp/blank-module-spacer-m3.3mf; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/blank-module-spacer-m3/blank-module-spacer-m3.stage.json",
+      "reason": "3D view definition of our own M3 spacer."
+    },
+    {
+      "path": "assets/models/panels/manifest.json",
+      "reason": "Sources, sizes and SHA-256 of our own panel models; holds no component evidence."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-12hp/saucer1-slow-wave-12hp.glb",
+      "reason": "3D model of our own Saucer 1: Slow Wave, 12HP, made from panels/saucer1-slow-wave-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-12hp/saucer1-slow-wave-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 1: Slow Wave, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-1hp/saucer1-slow-wave-1hp.glb",
+      "reason": "3D model of our own Saucer 1: Slow Wave, 1HP, made from panels/saucer1-slow-wave-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-1hp/saucer1-slow-wave-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 1: Slow Wave, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-2hp/saucer1-slow-wave-2hp.glb",
+      "reason": "3D model of our own Saucer 1: Slow Wave, 2HP, made from panels/saucer1-slow-wave-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-2hp/saucer1-slow-wave-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 1: Slow Wave, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-3hp/saucer1-slow-wave-3hp.glb",
+      "reason": "3D model of our own Saucer 1: Slow Wave, 3HP, made from panels/saucer1-slow-wave-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-3hp/saucer1-slow-wave-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 1: Slow Wave, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-4hp/saucer1-slow-wave-4hp.glb",
+      "reason": "3D model of our own Saucer 1: Slow Wave, 4HP, made from panels/saucer1-slow-wave-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer1-slow-wave-4hp/saucer1-slow-wave-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 1: Slow Wave, 4HP."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-12hp/saucer2-crystal-flow-12hp.glb",
+      "reason": "3D model of our own Saucer 2: Crystal Flow, 12HP, made from panels/saucer2-crystal-flow-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-12hp/saucer2-crystal-flow-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 2: Crystal Flow, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-1hp/saucer2-crystal-flow-1hp.glb",
+      "reason": "3D model of our own Saucer 2: Crystal Flow, 1HP, made from panels/saucer2-crystal-flow-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-1hp/saucer2-crystal-flow-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 2: Crystal Flow, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-2hp/saucer2-crystal-flow-2hp.glb",
+      "reason": "3D model of our own Saucer 2: Crystal Flow, 2HP, made from panels/saucer2-crystal-flow-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-2hp/saucer2-crystal-flow-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 2: Crystal Flow, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-3hp/saucer2-crystal-flow-3hp.glb",
+      "reason": "3D model of our own Saucer 2: Crystal Flow, 3HP, made from panels/saucer2-crystal-flow-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-3hp/saucer2-crystal-flow-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 2: Crystal Flow, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-4hp/saucer2-crystal-flow-4hp.glb",
+      "reason": "3D model of our own Saucer 2: Crystal Flow, 4HP, made from panels/saucer2-crystal-flow-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer2-crystal-flow-4hp/saucer2-crystal-flow-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 2: Crystal Flow, 4HP."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-12hp/saucer3-grid-play-12hp.glb",
+      "reason": "3D model of our own Saucer 3: Grid Play, 12HP, made from panels/saucer3-grid-play-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-12hp/saucer3-grid-play-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 3: Grid Play, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-1hp/saucer3-grid-play-1hp.glb",
+      "reason": "3D model of our own Saucer 3: Grid Play, 1HP, made from panels/saucer3-grid-play-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-1hp/saucer3-grid-play-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 3: Grid Play, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-2hp/saucer3-grid-play-2hp.glb",
+      "reason": "3D model of our own Saucer 3: Grid Play, 2HP, made from panels/saucer3-grid-play-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-2hp/saucer3-grid-play-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 3: Grid Play, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-3hp/saucer3-grid-play-3hp.glb",
+      "reason": "3D model of our own Saucer 3: Grid Play, 3HP, made from panels/saucer3-grid-play-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-3hp/saucer3-grid-play-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 3: Grid Play, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-4hp/saucer3-grid-play-4hp.glb",
+      "reason": "3D model of our own Saucer 3: Grid Play, 4HP, made from panels/saucer3-grid-play-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer3-grid-play-4hp/saucer3-grid-play-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 3: Grid Play, 4HP."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-12hp/saucer4-streamlines-12hp.glb",
+      "reason": "3D model of our own Saucer 4: Streamlines, 12HP, made from panels/saucer4-streamlines-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-12hp/saucer4-streamlines-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 4: Streamlines, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-1hp/saucer4-streamlines-1hp.glb",
+      "reason": "3D model of our own Saucer 4: Streamlines, 1HP, made from panels/saucer4-streamlines-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-1hp/saucer4-streamlines-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 4: Streamlines, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-2hp/saucer4-streamlines-2hp.glb",
+      "reason": "3D model of our own Saucer 4: Streamlines, 2HP, made from panels/saucer4-streamlines-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-2hp/saucer4-streamlines-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 4: Streamlines, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-3hp/saucer4-streamlines-3hp.glb",
+      "reason": "3D model of our own Saucer 4: Streamlines, 3HP, made from panels/saucer4-streamlines-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-3hp/saucer4-streamlines-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 4: Streamlines, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-4hp/saucer4-streamlines-4hp.glb",
+      "reason": "3D model of our own Saucer 4: Streamlines, 4HP, made from panels/saucer4-streamlines-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer4-streamlines-4hp/saucer4-streamlines-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 4: Streamlines, 4HP."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-12hp/saucer5-rhythm-wave-12hp.glb",
+      "reason": "3D model of our own Saucer 5: Rhythm Wave, 12HP, made from panels/saucer5-rhythm-wave-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-12hp/saucer5-rhythm-wave-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 5: Rhythm Wave, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-1hp/saucer5-rhythm-wave-1hp.glb",
+      "reason": "3D model of our own Saucer 5: Rhythm Wave, 1HP, made from panels/saucer5-rhythm-wave-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-1hp/saucer5-rhythm-wave-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 5: Rhythm Wave, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-2hp/saucer5-rhythm-wave-2hp.glb",
+      "reason": "3D model of our own Saucer 5: Rhythm Wave, 2HP, made from panels/saucer5-rhythm-wave-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-2hp/saucer5-rhythm-wave-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 5: Rhythm Wave, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-3hp/saucer5-rhythm-wave-3hp.glb",
+      "reason": "3D model of our own Saucer 5: Rhythm Wave, 3HP, made from panels/saucer5-rhythm-wave-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-3hp/saucer5-rhythm-wave-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 5: Rhythm Wave, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-4hp/saucer5-rhythm-wave-4hp.glb",
+      "reason": "3D model of our own Saucer 5: Rhythm Wave, 4HP, made from panels/saucer5-rhythm-wave-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer5-rhythm-wave-4hp/saucer5-rhythm-wave-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 5: Rhythm Wave, 4HP."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-12hp/saucer6-grainscape-12hp.glb",
+      "reason": "3D model of our own Saucer 6: Grainscape, 12HP, made from panels/saucer6-grainscape-12hp/12hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-12hp/saucer6-grainscape-12hp.stage.json",
+      "reason": "3D view definition of our own Saucer 6: Grainscape, 12HP."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-1hp/saucer6-grainscape-1hp.glb",
+      "reason": "3D model of our own Saucer 6: Grainscape, 1HP, made from panels/saucer6-grainscape-1hp/1hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-1hp/saucer6-grainscape-1hp.stage.json",
+      "reason": "3D view definition of our own Saucer 6: Grainscape, 1HP."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-2hp/saucer6-grainscape-2hp.glb",
+      "reason": "3D model of our own Saucer 6: Grainscape, 2HP, made from panels/saucer6-grainscape-2hp/2hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-2hp/saucer6-grainscape-2hp.stage.json",
+      "reason": "3D view definition of our own Saucer 6: Grainscape, 2HP."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-3hp/saucer6-grainscape-3hp.glb",
+      "reason": "3D model of our own Saucer 6: Grainscape, 3HP, made from panels/saucer6-grainscape-3hp/3hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-3hp/saucer6-grainscape-3hp.stage.json",
+      "reason": "3D view definition of our own Saucer 6: Grainscape, 3HP."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-4hp/saucer6-grainscape-4hp.glb",
+      "reason": "3D model of our own Saucer 6: Grainscape, 4HP, made from panels/saucer6-grainscape-4hp/4hp.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/saucer6-grainscape-4hp/saucer6-grainscape-4hp.stage.json",
+      "reason": "3D view definition of our own Saucer 6: Grainscape, 4HP."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-1u/zb-side-frame-1u.glb",
+      "reason": "3D model of our own Side frame, 1U, made from panels/zb-side-frame-1u/zb-side-frame-1u.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-1u/zb-side-frame-1u.stage.json",
+      "reason": "3D view definition of our own Side frame, 1U."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-3u/zb-side-frame-3u.glb",
+      "reason": "3D model of our own Side frame, 3U, made from panels/zb-side-frame-3u/zd-side-frame-3u.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-3u/zb-side-frame-3u.stage.json",
+      "reason": "3D view definition of our own Side frame, 3U."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-7u/zb-side-frame-7u.glb",
+      "reason": "3D model of our own Side frame, 7U, made from panels/zb-side-frame-7u/zd-side-frame-7u.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-7u/zb-side-frame-7u.stage.json",
+      "reason": "3D view definition of our own Side frame, 7U."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-pad-1u/zb-side-frame-pad-1u.glb",
+      "reason": "3D model of our own Side frame pad, 1U, made from panels/zb-side-frame-pad-1u/1u-padder.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-pad-1u/zb-side-frame-pad-1u.stage.json",
+      "reason": "3D view definition of our own Side frame pad, 1U."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-pad-3u/zb-side-frame-pad-3u.glb",
+      "reason": "3D model of our own Side frame pad, 3U, made from panels/zb-side-frame-pad-3u/3u-padder.kicad_pcb; not manufacturing data."
+    },
+    {
+      "path": "assets/models/panels/zb-side-frame-pad-3u/zb-side-frame-pad-3u.stage.json",
+      "reason": "3D view definition of our own Side frame pad, 3U."
+    },
+    {
       "path": "assets/models/plain-3u-8hp.stl",
       "reason": "Our own plain 3U 8HP panel mesh, offered as a download and shown in the 3D view on the About page."
     },
