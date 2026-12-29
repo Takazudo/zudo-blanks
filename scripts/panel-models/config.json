@@ -1,0 +1,43 @@
+{
+  "texturePixelsPerMm": 24,
+  "texturePixels": 3500000,
+  "outlineToleranceMm": 0.01,
+  "boardThicknessMm": 1.6,
+  "exclusions": [
+    { "pattern": "panels/art-grouped-lowers/**", "reason": "Fabrication sheets that repeat the lower boards of five series, not products." },
+    { "pattern": "panels/art-strip-mine/panel-*/*", "reason": "Fabrication sheets that repeat boards 02 to 08 of the stack, not products." },
+    { "pattern": "panels/art-strip-mine/scripts/fixture/*", "reason": "Test input for the Strip Mine generator." }
+  ],
+  "notModelled": [
+    { "subject": "Strip Mine preview patterns 1 to 4 and 6 onward", "reason": "They exist only in panels/art-strip-mine/preview/geometry.js. Only pattern 5 has native boards, and those are modelled." },
+    { "subject": "Screws, spacers and nuts of the layered designs", "reason": "The stacks keep the documented 3 mm gaps, but the purchased hardware has no recorded dimensions to model." }
+  ],
+  "stacks": [
+    { "directory": "art-spider-nest", "boards": "01-spider-nest-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx" },
+    { "directory": "art-coral-vault", "boards": "03-coral-vault-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx" },
+    { "directory": "art-fault-line", "boards": "13-fault-line-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx" },
+    { "directory": "art-kumiko-void", "boards": "17-kumiko-void-wide-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx", "variant": "Wide" },
+    { "directory": "art-kumiko-void", "id": "art-kumiko-void-standard", "boards": "alternatives/standard/17-kumiko-void-standard-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx", "variant": "Standard, reference only", "role": "reference alternative" },
+    { "directory": "art-woven-maze", "boards": "18-woven-maze-L??-*.kicad_pcb", "gapMm": 3.0, "gapSource": "doc/src/content/docs/guides/assembly/stack.mdx" },
+    { "directory": "art-strip-mine", "boards": "pcb-??-*/strip-mine-??.kicad_pcb", "gapMm": 3.0, "gapSource": "panels/art-strip-mine/README.md" }
+  ],
+  "printables": [
+    { "id": "blank-module-spacer-m3", "title": "M3 spacer", "source": "_3dp/blank-module-spacer-m3.3mf", "note": "One ring. The project file holds 476 copies." }
+  ],
+  "appearance": [
+    { "pattern": "panels/art-strip-mine/pcb-*-black/*", "mask": "black", "copper": "gold", "base": "fr4", "evidence": "panels/art-strip-mine/README.md" },
+    { "pattern": "panels/art-strip-mine/pcb-*-red/*", "mask": "red", "copper": "gold", "base": "fr4", "evidence": "panels/art-strip-mine/README.md" },
+    { "pattern": "panels/art-strip-mine/pcb-09-blue/*", "mask": "blue", "base": "fr4", "evidence": "panels/art-strip-mine/README.md" },
+    { "pattern": "panels/alumi-*/*", "base": "aluminium", "evidence": "panel directory name and CLAUDE.md" }
+  ],
+  "colors": {
+    "mask": {
+      "black": "#15161a", "white": "#eeeae0", "red": "#a4162d", "green": "#126243",
+      "purple": "#692c92", "yellow": "#e4be21", "blue": "#164dba", "neutral": "#59636c"
+    },
+    "copper": { "gold": "#d9b45d", "hasl": "#c5c8cb", "neutral": "#c9c3b4" },
+    "base": { "fr4": "#b7a779", "aluminium": "#cfd2d6", "neutral": "#b7a779" },
+    "silkscreen": { "white": "#f3f3ee", "neutral": "#f3f3ee" },
+    "printable": { "neutral": "#9aa3ad" }
+  }
+}

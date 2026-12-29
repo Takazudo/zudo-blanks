@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "title": "3U to 1U adapter",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "alumi-3u-to-1u-v1.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "front",
+   "label": "Front face",
+   "match": "panel~front",
+   "explode": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "id": "board",
+   "label": "Board edge and holes",
+   "match": [
+    "panel~edge",
+    "panel~plating"
+   ]
+  },
+  {
+   "id": "back",
+   "label": "Back face",
+   "match": "panel~back",
+   "explode": [
+    0,
+    0,
+    -12
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "3U to 1U adapter",
+   "facts": [
+    [
+     "Board",
+     "131.78 × 39.657 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "6"
+    ],
+    [
+     "Routed openings",
+     "1"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Aluminium"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-3u-to-1u-v1/3u-to-1u-v1.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Assembled",
+   "view": "iso"
+  },
+  {
+   "id": "exploded",
+   "label": "Exploded",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

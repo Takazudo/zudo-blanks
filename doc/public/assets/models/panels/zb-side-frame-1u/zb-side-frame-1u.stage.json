@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "title": "Side frame, 1U",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "zb-side-frame-1u.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "front",
+   "label": "Front face",
+   "match": "panel~front",
+   "explode": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "id": "board",
+   "label": "Board edge and holes",
+   "match": [
+    "panel~edge",
+    "panel~plating"
+   ]
+  },
+  {
+   "id": "back",
+   "label": "Back face",
+   "match": "panel~back",
+   "explode": [
+    0,
+    0,
+    -12
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Side frame, 1U",
+   "facts": [
+    [
+     "Board",
+     "45.691 × 29.99 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "0"
+    ],
+    [
+     "Routed openings",
+     "4"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Not recorded; colour is illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/zb-side-frame-1u/zb-side-frame-1u.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Assembled",
+   "view": "iso"
+  },
+  {
+   "id": "exploded",
+   "label": "Exploded",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "title": "Saucer 1: Slow Wave, 4HP",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "saucer1-slow-wave-4hp.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "front",
+   "label": "Front face",
+   "match": "panel~front",
+   "explode": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "id": "board",
+   "label": "Board edge and holes",
+   "match": [
+    "panel~edge",
+    "panel~plating"
+   ]
+  },
+  {
+   "id": "back",
+   "label": "Back face",
+   "match": "panel~back",
+   "explode": [
+    0,
+    0,
+    -12
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Saucer 1: Slow Wave, 4HP",
+   "facts": [
+    [
+     "Board",
+     "19.999 × 128.501 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Not recorded; colour is illustrative"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer1-slow-wave-4hp/4hp.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Assembled",
+   "view": "iso"
+  },
+  {
+   "id": "exploded",
+   "label": "Exploded",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

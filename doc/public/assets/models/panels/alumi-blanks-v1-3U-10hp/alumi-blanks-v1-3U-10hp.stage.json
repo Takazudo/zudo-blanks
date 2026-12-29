@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "title": "Plain 3U blank, 10HP",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "alumi-blanks-v1-3U-10hp.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "front",
+   "label": "Front face",
+   "match": "panel~front",
+   "explode": [
+    0,
+    0,
+    12
+   ]
+  },
+  {
+   "id": "board",
+   "label": "Board edge and holes",
+   "match": [
+    "panel~edge",
+    "panel~plating"
+   ]
+  },
+  {
+   "id": "back",
+   "label": "Back face",
+   "match": "panel~back",
+   "explode": [
+    0,
+    0,
+    -12
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Plain 3U blank, 10HP",
+   "facts": [
+    [
+     "Board",
+     "50.5 × 128.499 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Exposed copper",
+     "Not recorded; colour is illustrative"
+    ],
+    [
+     "Base material",
+     "Aluminium"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-3U-10hp/10hp.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Assembled",
+   "view": "iso"
+  },
+  {
+   "id": "exploded",
+   "label": "Exploded",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}
