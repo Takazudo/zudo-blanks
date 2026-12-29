@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "outline": {
+    "start": ["0", "0"],
+    "end": ["30", "128.5"]
+  },
+  "stackup": {
+    "layers": ["F.Cu", "B.Cu"],
+    "thickness": "1.6"
+  },
+  "placements": [
+    {
+      "component": "a",
+      "at": ["15", "50"],
+      "clockwise": 0
+    },
+    {
+      "component": "b",
+      "at": ["15", "80"],
+      "clockwise": 0
+    }
+  ],
+  "segments": [
+    {
+      "id": "top",
+      "net": "tie",
+      "layer": "F.Cu",
+      "start": ["15", "50"],
+      "end": ["15", "55"],
+      "width": "0.4"
+    },
+    {
+      "id": "back",
+      "net": "tie",
+      "layer": "B.Cu",
+      "start": ["15", "55"],
+      "end": ["15", "75"],
+      "width": "0.4"
+    },
+    {
+      "id": "bottom",
+      "net": "tie",
+      "layer": "F.Cu",
+      "start": ["15", "75"],
+      "end": ["15", "80"],
+      "width": "0.4"
+    }
+  ],
+  "vias": [
+    {
+      "id": "down",
+      "net": "tie",
+      "at": ["15", "55"],
+      "diameter": "1",
+      "drill": "0.5"
+    },
+    {
+      "id": "up",
+      "net": "tie",
+      "at": ["15", "75"],
+      "diameter": "1",
+      "drill": "0.5"
+    }
+  ]
+}

@@ -7,6 +7,12 @@ settings:
 importers:
 
   .:
+    devDependencies:
+      '@takazudo/zudo-circuit-doc':
+        specifier: ^0.7.1
+        version: 0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.6.6))
+
+  doc:
     dependencies:
       '@takazudo/zfb':
         specifier: 10.2.0
@@ -20,6 +26,9 @@ importers:
       '@takazudo/zfb-runtime':
         specifier: 10.2.0
         version: 10.2.0(@takazudo/zfb@10.2.0)
+      '@takazudo/zudo-circuit-doc':
+        specifier: ^0.7.1
+        version: 0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.3.6))
       '@takazudo/zudo-doc':
         specifier: 19.3.1
         version: 19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.3.6)
@@ -771,6 +780,14 @@ packages:
     engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
     hasBin: true
 
+  '@takazudo/zudo-circuit-doc@0.7.1':
+    resolution: {integrity: sha512-rE5D2NeBNw12EbqnezJIeGaiX6beQhlm+6olrLKgtzaaAtLNsdjzA6rMsppGJnvw/gnnbTm+CHSWrQDifCqfeQ==}
+    engines: {node: '>=26.15.0'}
+    hasBin: true
+    peerDependencies:
+      '@takazudo/zfb': ^10.2.0
+      '@takazudo/zudo-doc': ^19.3.1
+
   '@takazudo/zudo-doc-history-server@19.3.1':
     resolution: {integrity: sha512-TCvP+/JkpUmCEvQQlaONyHf1S/4IfomnRf7Lzz4U3EDn0szQZdC0h+QWl7q4O0Yy8oLVTcAYTzb9/CYoxKPQfw==}
     engines: {node: '>=26.15.0'}
@@ -806,6 +823,15 @@ packages:
 
   '@takazudo/zudo-icons@0.2.0':
     resolution: {integrity: sha512-i1q3yg1Qcr7fP7Rew+hSs72PgoDal5JNplATv91sfDtw5UpLxRwAeCpuBTOB6QWWt6l2pNQRPH4MDMylDASpow==}
+
+  '@takazudo/zudo-model-stage@0.2.0':
+    resolution: {integrity: sha512-3lU2MzD6HqmaiuvPSTrO1WE9hRvPEfFYOHyK5llPzUnP/cNAxoihaVljk8CX3GyXVgBw8Nb74wnJkg87p1JGUw==}
+    engines: {node: '>=26.15.0'}
+    peerDependencies:
+      '@takazudo/zfb': ^10.2.0
+    peerDependenciesMeta:
+      '@takazudo/zfb':
+        optional: true
 
   '@types/debug@4.1.12':
     resolution: {integrity: sha512-vIChWdVG3LG1SMxEvI/AK+FWJthlrqlTu7fbrlywTkkaONwk/UAGaULXRlf8vkzFBLVm0zkMdCquhL5aOjhXPQ==}
@@ -1032,11 +1058,17 @@ packages:
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
 
+  markdown-table@3.1.0:
+    resolution: {integrity: sha512-xpeSCdM+B+6P3ncfgaB7FoDbtJ30xAe6Z18TGT7AgXJsHqCElCICZovQqdRMm7kHgpTyYv36EupqewoFFSB8vw==}
+
   mdast-util-directive@3.2.1:
     resolution: {integrity: sha512-KAzmHyiPBxPEgX9dh+uk6a9xivmiQIqAvRnQSMm3xkk+iX/EsXEXHT1CTGsMc3jerKDCbQbOgLEejfrUjRTnaw==}
 
   mdast-util-from-markdown@2.0.2:
     resolution: {integrity: sha512-uZhTV/8NBuw0WHkPTrCqDOl0zVe1BIng5ZtHoDk49ME1qqcjYmmLmOf0gELgcRMxN4w2iuIeVso5/6QymSrgmA==}
+
+  mdast-util-gfm-table@2.0.0:
+    resolution: {integrity: sha512-78UEvebzz/rJIxLvE7ZtDd/vIQ0RHv+3Mh5DR96p7cS7HsBhYIICDBCu8csTNWNO6tBWfqXPWekRuj2FNOGOZg==}
 
   mdast-util-math@3.0.0:
     resolution: {integrity: sha512-Tl9GBNeG/AhJnQM221bJR2HPvLOSnLE/T9cJI9tlc6zwQk2nPk/4f0cHkOdEixQPC/j8UtKDdITswvLAy1OZ1w==}
@@ -1226,6 +1258,9 @@ packages:
   supports-color@10.2.2:
     resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
     engines: {node: '>=18'}
+
+  three@0.187.0:
+    resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
 
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
@@ -1932,6 +1967,30 @@ snapshots:
       '@takazudo/zfb-linux-x64-gnu': 10.2.0
       '@takazudo/zfb-win32-x64-msvc': 10.2.0
 
+  '@takazudo/zudo-circuit-doc@0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.3.6))':
+    dependencies:
+      '@takazudo/zfb': 10.2.0
+      '@takazudo/zudo-doc': 19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.3.6)
+      '@takazudo/zudo-model-stage': 0.2.0(@takazudo/zfb@10.2.0)
+      mdast-util-gfm-table: 2.0.0
+      mdast-util-mdx: 3.0.0
+      mdast-util-to-markdown: 2.1.2
+      three: 0.187.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@takazudo/zudo-circuit-doc@0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.6.6))':
+    dependencies:
+      '@takazudo/zfb': 10.2.0
+      '@takazudo/zudo-doc': 19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.6.6)
+      '@takazudo/zudo-model-stage': 0.2.0(@takazudo/zfb@10.2.0)
+      mdast-util-gfm-table: 2.0.0
+      mdast-util-mdx: 3.0.0
+      mdast-util-to-markdown: 2.1.2
+      three: 0.187.0
+    transitivePeerDependencies:
+      - supports-color
+
   '@takazudo/zudo-doc-history-server@19.3.1': {}
 
   '@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.3.6)':
@@ -1958,7 +2017,37 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
+  '@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@8.0.4)(zod@4.6.6)':
+    dependencies:
+      '@babel/parser': 8.1.9
+      '@inquirer/prompts': 10.0.3(@types/node@26.6.12)
+      '@takazudo/zfb': 10.2.0
+      '@takazudo/zfb-runtime': 10.2.0(@takazudo/zfb@10.2.0)
+      '@takazudo/zudo-icons': 0.2.0
+      esbuild: 0.28.2
+      fs-extra: 11.4.1
+      minimist: 1.2.8
+      parse5: 8.1.1
+      picocolors: 1.1.1
+      pluralize: 8.0.0
+      smol-toml: 1.9.1
+      tsx: 4.23.16
+      yaml: 2.9.1
+      zod: 4.6.6
+    optionalDependencies:
+      '@takazudo/zfb-md-wasm': 10.2.0
+      '@takazudo/zudo-doc-history-server': 19.3.1
+      diff: 8.0.4
+    transitivePeerDependencies:
+      - '@types/node'
+
   '@takazudo/zudo-icons@0.2.0': {}
+
+  '@takazudo/zudo-model-stage@0.2.0(@takazudo/zfb@10.2.0)':
+    dependencies:
+      three: 0.187.0
+    optionalDependencies:
+      '@takazudo/zfb': 10.2.0
 
   '@types/debug@4.1.12':
     dependencies:
@@ -2158,6 +2247,8 @@ snapshots:
 
   longest-streak@3.1.0: {}
 
+  markdown-table@3.1.0: {}
+
   mdast-util-directive@3.2.1:
     dependencies:
       '@types/mdast': 4.0.4
@@ -2189,6 +2280,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  mdast-util-gfm-table@2.0.0:
+    dependencies:
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      markdown-table: 3.1.0
+      mdast-util-from-markdown: 2.0.2
+      mdast-util-to-markdown: 2.2.6
+    transitivePeerDependencies:
+      - supports-color
+
   mdast-util-math@3.0.0:
     dependencies:
       '@types/hast': 3.0.4
@@ -2208,7 +2309,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.0.2
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -2221,7 +2322,7 @@ snapshots:
       ccount: 2.0.1
       devlop: 1.1.0
       mdast-util-from-markdown: 2.0.2
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
       parse-entities: 4.0.2
       stringify-entities: 4.0.4
       unist-util-stringify-position: 4.0.0
@@ -2235,7 +2336,7 @@ snapshots:
       mdast-util-mdx-expression: 2.0.1
       mdast-util-mdx-jsx: 3.2.0
       mdast-util-mdxjs-esm: 2.0.1
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -2246,7 +2347,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.0.2
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -2557,6 +2658,8 @@ snapshots:
       character-entities-legacy: 3.0.0
 
   supports-color@10.2.2: {}
+
+  three@0.187.0: {}
 
   tinyglobby@0.2.17:
     dependencies:

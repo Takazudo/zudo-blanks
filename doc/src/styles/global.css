@@ -3,6 +3,8 @@
 @import "@takazudo/zudo-doc/content.css";
 @import "@takazudo/zudo-doc/page-loading.css";
 @import "@takazudo/zudo-doc/features.css";
+/* Component evidence and ModelStage styles, after the zudo-doc CSS. */
+@import "@takazudo/zudo-circuit-doc/styles.css";
 
 /* The catalog keeps source proportions visible at narrow and wide widths. */
 .panel-grid {

@@ -12,6 +12,9 @@ sidebar_position: 3
 - [`order-packages/four-art-series/ordered/`](https://github.com/Takazudo/zudo-blanks/tree/main/order-packages/four-art-series/ordered) holds the frozen completed order, original fabrication bytes, completion report and provenance. Generators and original native designs remain in the source directories above.
 - `doc/` is the zudo-doc site. Its `public/assets` tree stages web copies from the canonical source data.
 - [`.claude/skills/panel-preview`](https://github.com/Takazudo/zudo-blanks/tree/main/.claude/skills/panel-preview) documents preview maintenance for future panels.
+- [`circuit/`](https://github.com/Takazudo/zudo-blanks/tree/main/circuit) holds the agent workflow, the check guide and the list of files published on the site. `circuit.config.ts` configures the zudo-circuit-doc commands.
+- [`.claude/skills/component-spec-audit`](https://github.com/Takazudo/zudo-blanks/tree/main/.claude/skills/component-spec-audit) and [`circuit-spec-integration`](https://github.com/Takazudo/zudo-blanks/tree/main/.claude/skills/circuit-spec-integration) hold the component evidence. It is empty because panels have no components.
+- `package.json`, `pnpm-workspace.yaml` and `pnpm-lock.yaml` at the root define one workspace with `doc/`. Run `pnpm install`, `pnpm dev` and `pnpm check` from the root.
 
 [Panel inventory](/docs/panels/) · [Source of truth](/docs/guides/engineering/source-of-truth/)
 

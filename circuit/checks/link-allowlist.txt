@@ -1,0 +1,4 @@
+# Used by `pnpm --dir doc check:links`. One exact <file>:<line>:<href> per line.
+# The generated components page links to /docs/claude/, whose pages exist only after a build.
+# The check of the built HTML still verifies this link.
+src/content/docs/components/index.mdx:45:/docs/claude/

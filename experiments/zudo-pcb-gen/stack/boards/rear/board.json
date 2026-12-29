@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "outline": {
+    "start": ["0", "0"],
+    "end": ["30", "128.5"]
+  },
+  "stackup": {
+    "layers": ["F.Cu", "B.Cu"],
+    "thickness": "1.6"
+  },
+  "placements": [
+    {
+      "component": "a",
+      "at": ["15", "60"],
+      "clockwise": 0
+    },
+    {
+      "component": "b",
+      "at": ["15", "70"],
+      "clockwise": 0
+    }
+  ],
+  "segments": [
+    {
+      "id": "link",
+      "net": "tie",
+      "layer": "F.Cu",
+      "start": ["15", "60"],
+      "end": ["15", "70"],
+      "width": "0.4"
+    }
+  ],
+  "vias": []
+}

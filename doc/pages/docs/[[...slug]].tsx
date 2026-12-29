@@ -9,6 +9,7 @@ import { createChromeLoader } from "@takazudo/zudo-doc/chrome";
 import { DocHistoryBoundary as DocHistory } from "@takazudo/zudo-doc/doc-history-area";
 import { defineChromeBindings } from "@takazudo/zudo-doc/chrome-bindings";
 import { chromeBindings } from "virtual:zudo-doc-chrome-bindings";
+import "../lib/_circuit-doc-islands";
 import migratedDocHistoryMeta from "../../.zfb/migrated-doc-history-meta.json";
 
 const ctx = routeContext as unknown as RouteContextPayload;

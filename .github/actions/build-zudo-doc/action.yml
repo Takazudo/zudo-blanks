@@ -15,8 +15,11 @@ runs:
     - name: Install frozen documentation and viewer dependencies
       shell: bash
       run: |
-        pnpm --dir doc install --frozen-lockfile
+        pnpm install --frozen-lockfile
         npm ci --prefix artwork-resources/pcb-art/preview-source
+    - name: Check component evidence and generated component pages
+      shell: bash
+      run: pnpm exec zudo-circuit-doc check
     - name: Check source, inventory, and generated content
       shell: bash
       working-directory: doc
@@ -44,6 +47,11 @@ runs:
         pnpm check:viewers
         pnpm check:redirects
         pnpm check:history
+    - name: Check built component pages and published files
+      shell: bash
+      run: |
+        pnpm exec zudo-circuit-doc check-built
+        pnpm exec zudo-circuit-doc scan
     - name: Verify Wrangler package and local built-Worker responses
       shell: bash
       working-directory: doc
@@ -81,3 +89,4 @@ runs:
           exit 1
         fi
         pnpm check:browser
+        node ../circuit/checks/model-stage.mjs

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "product": "plain-outline",
+  "circuits": [
+    {
+      "id": "carrier",
+      "file": "circuits/carrier.json"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "stage",
+      "circuit": "carrier",
+      "board": "front"
+    }
+  ],
+  "sheets": [],
+  "boards": [
+    {
+      "id": "front",
+      "file": "boards/front/board.json"
+    }
+  ]
+}

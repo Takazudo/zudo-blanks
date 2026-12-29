@@ -90,3 +90,8 @@ panels/art-*/**/cam/
 # Reviewed order-packages/four-art-series/current is intentionally tracked,
 # including its per-order ZIPs. Stage full generated bundles only under the
 # ignored artwork-resources/pcb-art/generated/ tree; never commit the outer ZIP.
+
+# Node workspace
+/node_modules/
+# zudo-circuit-doc source cache (downloads are never committed)
+/.circuit-cache/

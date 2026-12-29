@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "assets/models/adapter-3u-to-1u.step",
+      "reason": "Our own 3U to 1U adapter solid, offered as a download on the 3D & Files page."
+    },
+    {
+      "path": "assets/models/blank-module-spacer-m3.3mf",
+      "reason": "Our own printable M3 spacer project, copied unchanged from _3dp/ and offered as a download."
+    },
+    {
+      "path": "assets/models/plain-3u-8hp.stl",
+      "reason": "Our own plain 3U 8HP panel mesh, offered as a download and shown in the 3D view on the About page."
+    },
+    {
+      "path": "assets/pcb-art/manufacturing-review/artwork-gap-review.csv",
+      "reason": "Artwork gap measurements from our own manufacturing review, linked from the Manufacturing pages; not a BOM."
+    },
+    {
+      "path": "assets/pcb-art/manufacturing-review/artwork-minimum-gap-examples.csv",
+      "reason": "Smallest artwork gap examples from our own manufacturing review, linked from the Manufacturing pages; not a BOM."
+    },
+    {
+      "path": "assets/pcb-art/manufacturing-review/kumiko-routing-issues.csv",
+      "reason": "Kumiko routing review findings from our own manufacturing review, linked from the Manufacturing pages; not a BOM."
+    },
+    {
+      "path": "assets/pcb-art/vector/coral-vault-top-edge-cuts.svg",
+      "reason": "Inspection vector of our own Coral Vault top-board outline; not a fabrication file."
+    },
+    {
+      "path": "assets/pcb-art/vector/fault-line-top-edge-cuts.svg",
+      "reason": "Inspection vector of our own Fault Line top-board outline; not a fabrication file."
+    },
+    {
+      "path": "assets/pcb-art/vector/kumiko-void-top-edge-cuts.svg",
+      "reason": "Inspection vector of our own Kumiko Void top-board outline; not a fabrication file."
+    },
+    {
+      "path": "assets/pcb-art/vector/spider-nest-top-edge-cuts.svg",
+      "reason": "Inspection vector of our own Spider Nest top-board outline; not a fabrication file."
+    },
+    {
+      "path": "assets/pcb-art/vector/woven-maze-top-edge-cuts.svg",
+      "reason": "Inspection vector of our own Woven Maze top-board outline; not a fabrication file."
+    },
+    {
+      "path": "favicon.svg",
+      "reason": "Site favicon; not component evidence or CAD."
+    },
+    {
+      "path": "footprints/stack-M3-screw-hole-pad6.svg",
+      "reason": "Drawing of our own M3 screw-hole footprint, kept at its published URL."
+    },
+    {
+      "path": "img/logo.svg",
+      "reason": "Project logo, kept at its published URL; not component evidence or CAD."
+    },
+    {
+      "path": "viewers/manifest.json",
+      "reason": "Sizes and SHA-256 of the staged viewer and model files; holds no component evidence."
+    }
+  ]
+}

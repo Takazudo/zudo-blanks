@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "instances": [
+    {
+      "id": "spacer",
+      "design": "rear",
+      "transform": {
+        "origin": ["0", "0", "0"],
+        "translation": ["0", "0", "0"]
+      }
+    },
+    {
+      "id": "face",
+      "design": "front",
+      "transform": {
+        "origin": ["0", "0", "0"],
+        "translation": ["0", "0", "1.6"]
+      }
+    }
+  ],
+  "pairs": []
+}
