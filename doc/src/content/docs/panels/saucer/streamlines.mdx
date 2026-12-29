@@ -16,64 +16,144 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [saucer4-streamlines-12hp](#saucer4-streamlines-12hp) | 1 | panel source |
-| [saucer4-streamlines-1hp](#saucer4-streamlines-1hp) | 1 | panel source |
-| [saucer4-streamlines-2hp](#saucer4-streamlines-2hp) | 1 | panel source |
-| [saucer4-streamlines-3hp](#saucer4-streamlines-3hp) | 1 | panel source |
-| [saucer4-streamlines-4hp](#saucer4-streamlines-4hp) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Saucer 4: Streamlines, 1HP](#saucer4-streamlines-1hp) | 5 × 128.5 mm | 2 round holes 3.2 mm, plated | 1 |
+| [Saucer 4: Streamlines, 2HP](#saucer4-streamlines-2hp) | 9.8 × 128.5 mm | 2 slots 8 × 3.2 mm, plated | 1 |
+| [Saucer 4: Streamlines, 3HP](#saucer4-streamlines-3hp) | 14.9 × 128.49 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Saucer 4: Streamlines, 4HP](#saucer4-streamlines-4hp) | 20 × 128.5 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Saucer 4: Streamlines, 12HP](#saucer4-streamlines-12hp) | 60.6 × 128.5 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
 
-<h3 id="saucer4-streamlines-12hp">saucer4-streamlines-12hp</h3>
-
-<img class="design-preview" src="/assets/panels/saucer4-streamlines-12hp.png" alt="Native KiCad preview of saucer4-streamlines-12hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-12hp)
-
-| Native file | Role |
-| --- | --- |
-| [12hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-12hp/12hp.kicad_pcb) | panel source |
-
-<h3 id="saucer4-streamlines-1hp">saucer4-streamlines-1hp</h3>
+<h3 id="saucer4-streamlines-1hp">Saucer 4: Streamlines, 1HP</h3>
 
 <img class="design-preview" src="/assets/panels/saucer4-streamlines-1hp.png" alt="Native KiCad preview of saucer4-streamlines-1hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-1hp)
+<ModelStage src="/assets/models/panels/saucer4-streamlines-1hp/saucer4-streamlines-1hp.stage.json" id="3d-saucer4-streamlines-1hp" title="Saucer 4: Streamlines, 1HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 1HP |
+| Measured size | 5 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 round holes 3.2 mm, plated, centered at (2.47, 2.97) and (2.47, 125.48) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/saucer4-streamlines-1hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-1hp) |
+| 3D model | 85 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [1hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-1hp/1hp.kicad_pcb) | panel source |
 
-<h3 id="saucer4-streamlines-2hp">saucer4-streamlines-2hp</h3>
+<h3 id="saucer4-streamlines-2hp">Saucer 4: Streamlines, 2HP</h3>
 
 <img class="design-preview" src="/assets/panels/saucer4-streamlines-2hp.png" alt="Native KiCad preview of saucer4-streamlines-2hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-2hp)
+<ModelStage src="/assets/models/panels/saucer4-streamlines-2hp/saucer4-streamlines-2hp.stage.json" id="3d-saucer4-streamlines-2hp" title="Saucer 4: Streamlines, 2HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 2HP |
+| Measured size | 9.8 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 8 × 3.2 mm, plated, centered at (4.88, 2.98) and (4.87, 125.48) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/saucer4-streamlines-2hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-2hp) |
+| 3D model | 0.1 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [2hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-2hp/2hp.kicad_pcb) | panel source |
 
-<h3 id="saucer4-streamlines-3hp">saucer4-streamlines-3hp</h3>
+<h3 id="saucer4-streamlines-3hp">Saucer 4: Streamlines, 3HP</h3>
 
 <img class="design-preview" src="/assets/panels/saucer4-streamlines-3hp.png" alt="Native KiCad preview of saucer4-streamlines-3hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-3hp)
+<ModelStage src="/assets/models/panels/saucer4-streamlines-3hp/saucer4-streamlines-3hp.stage.json" id="3d-saucer4-streamlines-3hp" title="Saucer 4: Streamlines, 3HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 3HP |
+| Measured size | 14.9 × 128.49 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (6.03, 2.98) and (8.83, 125.46) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/saucer4-streamlines-3hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-3hp) |
+| 3D model | 0.2 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [3hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-3hp/3hp.kicad_pcb) | panel source |
 
-<h3 id="saucer4-streamlines-4hp">saucer4-streamlines-4hp</h3>
+<h3 id="saucer4-streamlines-4hp">Saucer 4: Streamlines, 4HP</h3>
 
 <img class="design-preview" src="/assets/panels/saucer4-streamlines-4hp.png" alt="Native KiCad preview of saucer4-streamlines-4hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-4hp)
+<ModelStage src="/assets/models/panels/saucer4-streamlines-4hp/saucer4-streamlines-4hp.stage.json" id="3d-saucer4-streamlines-4hp" title="Saucer 4: Streamlines, 4HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 4HP |
+| Measured size | 20 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (6.02, 2.98) and (13.92, 125.47) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/saucer4-streamlines-4hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-4hp) |
+| 3D model | 0.2 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [4hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-4hp/4hp.kicad_pcb) | panel source |
+
+<h3 id="saucer4-streamlines-12hp">Saucer 4: Streamlines, 12HP</h3>
+
+<img class="design-preview" src="/assets/panels/saucer4-streamlines-12hp.png" alt="Native KiCad preview of saucer4-streamlines-12hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/saucer4-streamlines-12hp/saucer4-streamlines-12hp.stage.json" id="3d-saucer4-streamlines-12hp" title="Saucer 4: Streamlines, 12HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U, 12HP |
+| Measured size | 60.6 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.03, 2.97) and (49.48, 125.48) mm from the front top left corner |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/saucer4-streamlines-12hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/saucer4-streamlines-12hp) |
+| 3D model | 0.7 MB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [12hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/saucer4-streamlines-12hp/12hp.kicad_pcb) | panel source |
 
 {/* END GENERATED INVENTORY */}

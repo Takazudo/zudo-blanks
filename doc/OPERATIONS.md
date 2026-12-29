@@ -17,6 +17,9 @@ Use Node 26.15 or later and the package's pinned pnpm. From the repository root:
 pnpm install --frozen-lockfile
 npm ci --prefix artwork-resources/pcb-art/preview-source
 pnpm exec zudo-circuit-doc check
+python3 scripts/panel-models/check.py
+python3 scripts/panel-models/test_models.py
+node --test scripts/panel-models/stages.test.mjs
 cd doc
 pnpm check:content
 pnpm check:accessories
@@ -90,13 +93,17 @@ the output manifest with the repository original. An unclassified supported file
 fails with its source path.
 
 `check:content` covers dynamic inventory and generated-output drift without KiCad,
-Pillow or macOS `sips`. Normal builds reuse committed images. Native board image
+Pillow or macOS `sips`. It also fails when a panel directory, the model manifest and
+the catalog do not hold the same items. The three `scripts/panel-models` checks show
+that every model is current and matches its native board. Normal builds reuse committed images. Native board image
 regeneration is a separate, intentional maintenance task; never refresh frozen
 geometry or retained order files to make a docs check pass.
 
 For interactive review, run `pnpm exec wrangler dev --local` (or `pnpm preview`)
 from `doc/` after a build. `zfb preview` needs a separate Cloudflare Build Output
-package that this site does not configure. `check:browser` launches the preview toolchain's Linux Chromium. On a host
+package that this site does not configure. `check:browser` covers the site, then the panel
+catalog: its filters, and one 3D view of each kind at desktop and phone width, light
+and dark. It launches the preview toolchain's Linux Chromium. On a host
 that cannot execute that binary, set `BROWSER_EXECUTABLE` to a native Chromium and
 leave it unset in CI. `node circuit/checks/model-stage.mjs`, run from the repository root with
 the same variables, checks the 3D view on `/docs/overview/`. Review desktop/mobile and light/dark pages; search; History/Compare;

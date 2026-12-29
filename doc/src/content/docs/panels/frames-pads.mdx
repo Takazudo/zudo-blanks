@@ -16,61 +16,141 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [zb-side-frame-1u](#zb-side-frame-1u) | 1 | panel source |
-| [zb-side-frame-3u](#zb-side-frame-3u) | 1 | panel source |
-| [zb-side-frame-7u](#zb-side-frame-7u) | 1 | panel source |
-| [zb-side-frame-pad-1u](#zb-side-frame-pad-1u) | 1 | panel source |
-| [zb-side-frame-pad-3u](#zb-side-frame-pad-3u) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Side frame, 1U](#zb-side-frame-1u) | 45.69 × 29.99 mm | No drilled holes | 1 |
+| [Side frame, 3U](#zb-side-frame-3u) | 134.53 × 29.99 mm | No drilled holes | 1 |
+| [Side frame, 7U](#zb-side-frame-7u) | 60.02 × 314.75 mm | No drilled holes | 1 |
+| [Side frame pad, 1U](#zb-side-frame-pad-1u) | 45.68 × 30 mm | No drilled holes | 1 |
+| [Side frame pad, 3U](#zb-side-frame-pad-3u) | 134.5 × 30 mm | No drilled holes | 1 |
 
-<h3 id="zb-side-frame-1u">zb-side-frame-1u</h3>
+<h3 id="zb-side-frame-1u">Side frame, 1U</h3>
 
 <img class="design-preview" src="/assets/panels/zb-side-frame-1u.png" alt="Native KiCad preview of zb-side-frame-1u" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-1u)
+<ModelStage src="/assets/models/panels/zb-side-frame-1u/zb-side-frame-1u.stage.json" id="3d-zb-side-frame-1u" title="Side frame, 1U" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U |
+| Measured size | 45.69 × 29.99 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | No drilled holes |
+| Other openings | 4 routed openings |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | None |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/zb-side-frame-1u](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-1u) |
+| 3D model | 34 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [zb-side-frame-1u.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/zb-side-frame-1u/zb-side-frame-1u.kicad_pcb) | panel source |
 
-<h3 id="zb-side-frame-3u">zb-side-frame-3u</h3>
+<h3 id="zb-side-frame-3u">Side frame, 3U</h3>
 
 <img class="design-preview" src="/assets/panels/zb-side-frame-3u.png" alt="Native KiCad preview of zb-side-frame-3u" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-3u)
+<ModelStage src="/assets/models/panels/zb-side-frame-3u/zb-side-frame-3u.stage.json" id="3d-zb-side-frame-3u" title="Side frame, 3U" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U |
+| Measured size | 134.53 × 29.99 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | No drilled holes |
+| Other openings | 4 routed openings |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | None |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/zb-side-frame-3u](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-3u) |
+| 3D model | 35 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [zd-side-frame-3u.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/zb-side-frame-3u/zd-side-frame-3u.kicad_pcb) | panel source |
 
-<h3 id="zb-side-frame-7u">zb-side-frame-7u</h3>
+<h3 id="zb-side-frame-7u">Side frame, 7U</h3>
 
 <img class="design-preview" src="/assets/panels/zb-side-frame-7u.png" alt="Native KiCad preview of zb-side-frame-7u" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-7u)
+<ModelStage src="/assets/models/panels/zb-side-frame-7u/zb-side-frame-7u.stage.json" id="3d-zb-side-frame-7u" title="Side frame, 7U" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 7U |
+| Measured size | 60.02 × 314.75 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | No drilled holes |
+| Other openings | 24 routed openings |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | None |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/zb-side-frame-7u](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-7u) |
+| 3D model | 0.2 MB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [zd-side-frame-7u.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/zb-side-frame-7u/zd-side-frame-7u.kicad_pcb) | panel source |
 
-<h3 id="zb-side-frame-pad-1u">zb-side-frame-pad-1u</h3>
+<h3 id="zb-side-frame-pad-1u">Side frame pad, 1U</h3>
 
 <img class="design-preview" src="/assets/panels/zb-side-frame-pad-1u.png" alt="Native KiCad preview of zb-side-frame-pad-1u" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-pad-1u)
+<ModelStage src="/assets/models/panels/zb-side-frame-pad-1u/zb-side-frame-pad-1u.stage.json" id="3d-zb-side-frame-pad-1u" title="Side frame pad, 1U" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U |
+| Measured size | 45.68 × 30 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | No drilled holes |
+| Other openings | 3 routed openings |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | None |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/zb-side-frame-pad-1u](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-pad-1u) |
+| 3D model | 7 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [1u-padder.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/zb-side-frame-pad-1u/1u-padder.kicad_pcb) | panel source |
 
-<h3 id="zb-side-frame-pad-3u">zb-side-frame-pad-3u</h3>
+<h3 id="zb-side-frame-pad-3u">Side frame pad, 3U</h3>
 
 <img class="design-preview" src="/assets/panels/zb-side-frame-pad-3u.png" alt="Native KiCad preview of zb-side-frame-pad-3u" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-pad-3u)
+<ModelStage src="/assets/models/panels/zb-side-frame-pad-3u/zb-side-frame-pad-3u.stage.json" id="3d-zb-side-frame-pad-3u" title="Side frame pad, 3U" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U |
+| Measured size | 134.5 × 30 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | No drilled holes |
+| Other openings | 3 routed openings |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | None |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Not recorded |
+| Order history | No order recorded |
+| Source | [panels/zb-side-frame-pad-3u](https://github.com/Takazudo/zudo-blanks/tree/main/panels/zb-side-frame-pad-3u) |
+| 3D model | 6 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |

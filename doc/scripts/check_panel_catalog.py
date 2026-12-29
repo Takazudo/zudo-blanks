@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+import re
 import struct
 from pathlib import Path
+import panel_catalog_facts as facts
 from generate_panel_catalog import DOCS, ROOT, SITE, generated_outputs, inventory, native_board_paths
 
 records = inventory()
@@ -12,7 +14,8 @@ expected = generated_outputs(records)
 for path, content in expected.items():
     assert path.read_text() == content, f"Generated output drift: {path.relative_to(ROOT)}"
 families = json.loads((SITE / "data/panel-pages.json").read_text())
-assert len(families) == 19, "The curated family contract requires 19 families"
+family_pages = {str(path.relative_to(DOCS / "panels").with_suffix("")) for path in (DOCS / "panels").rglob("*.mdx") if path.name != "index.mdx"}
+assert {entry["slug"] for entry in families} == family_pages, "Family mapping and authored family pages differ"
 assert len({entry["slug"] for entry in families}) == len(families), "Duplicate family slug"
 actual_boards = {str(path.relative_to(ROOT)) for path in native_board_paths(ROOT / "panels")}
 recorded_boards = [board["path"] for record in records for board in record["boards"]]
@@ -33,7 +36,20 @@ for record in records:
     width, height = struct.unpack(">II", data[16:24])
     assert width > 100 and height > 100, image
 catalog = (DOCS / "panels/index.mdx").read_text()
-assert catalog.count('class="panel-card"') == len(families), "Family cards drifted"
+# Panel directories, model manifest and catalog must hold the same items.
+items = facts.items()
+listed = re.findall(r'data-item="([^"]+)"', catalog)
+assert sorted(listed) == sorted(item["id"] for item in items), "Catalog and model manifest differ"
+covered = {item["directory"].removeprefix("panels/") for item in items}
+missing = {record["directory"] for record in records if not record["family"].startswith("manufacturing/")} - covered
+assert not missing, f"Panel directories without a catalog item: {sorted(missing)}"
+for item in items:
+    path, _, anchor = facts.page_url(item).removeprefix("/docs/").partition("/#")
+    page = next(p for p in (DOCS / f"{path}.mdx", DOCS / path / "index.mdx") if p.is_file())
+    text = page.read_text()
+    assert f'id="{anchor}"' in text, f"Missing item anchor: {item['id']}"
+    assert text.count(f'<ModelStage src="{facts.MODELS}{item["stage"]}"') == 1, f"Missing 3D view: {item['id']}"
+    assert (SITE / "public" / facts.picture(item, records)).is_file(), f"Missing picture: {item['id']}"
 for family in families:
     assert '/docs/panels/' + family['slug'] + '/' in catalog, family
     assert (DOCS / "panels" / (family["slug"] + ".mdx")).is_file(), family
@@ -55,4 +71,4 @@ migration = json.loads((SITE / "data/route-migration.json").read_text())
 assert len(migration["overlay"]) == 28, "Every overlay page needs a disposition"
 for item in migration["overlay"]:
     assert item["disposition"], item
-print(f"Catalog passed: {len(records)} directories, {len(recorded_boards)} native files, {len(families)} families, 28 overlay dispositions; metadata drift clean")
+print(f"Catalog passed: {len(records)} directories, {len(recorded_boards)} native files, {len(families)} families, {len(items)} catalog items, 28 overlay dispositions; metadata drift clean")

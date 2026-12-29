@@ -31,31 +31,50 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [art-strip-mine](#art-strip-mine) | 12 | fabrication sheet, layer source, test input |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Strip Mine](#art-strip-mine) | 101.3 × 128.5 mm | 4 slots 10.28 × 3.2 mm, plated; 4 round holes 3.2 mm, plated | 9 |
 
-<h3 id="art-strip-mine">art-strip-mine</h3>
+<h3 id="art-strip-mine">Strip Mine</h3>
 
 <img class="design-preview" src="/assets/panels/art-strip-mine.png" alt="Native KiCad preview of art-strip-mine" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-strip-mine)
+<ModelStage src="/assets/models/panels/art-strip-mine/art-strip-mine.stage.json" id="3d-art-strip-mine" title="Strip Mine" load="click" height="30rem" />
 
-| Native file | Role |
+| Fact | Value |
 | --- | --- |
-| [strip-mine-black-panel.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/panel-black/strip-mine-black-panel.kicad_pcb) | fabrication sheet |
-| [strip-mine-red-panel.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/panel-red/strip-mine-red-panel.kicad_pcb) | fabrication sheet |
-| [strip-mine-01.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-01-black/strip-mine-01.kicad_pcb) | layer source |
-| [strip-mine-02.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-02-red/strip-mine-02.kicad_pcb) | layer source |
-| [strip-mine-03.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-03-black/strip-mine-03.kicad_pcb) | layer source |
-| [strip-mine-04.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-04-red/strip-mine-04.kicad_pcb) | layer source |
-| [strip-mine-05.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-05-black/strip-mine-05.kicad_pcb) | layer source |
-| [strip-mine-06.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-06-red/strip-mine-06.kicad_pcb) | layer source |
-| [strip-mine-07.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-07-black/strip-mine-07.kicad_pcb) | layer source |
-| [strip-mine-08.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-08-red/strip-mine-08.kicad_pcb) | layer source |
-| [strip-mine-09.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-09-blue/strip-mine-09.kicad_pcb) | layer source |
-| [fixture.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/scripts/fixture/fixture.kicad_pcb) | test input |
+| Format | 3U, 20HP |
+| Front board | 101.3 × 128.5 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 10.28 × 3.2 mm, plated, centered at (10.17, 2.87), (91.13, 2.86), (10.16, 125.64) and (91.14, 125.65); 4 round holes 3.2 mm, plated, centered at (6.5, 23.6), (94.8, 23.6), (6.5, 104.9) and (94.8, 104.9) mm from the front top left corner (front board) |
+| Other openings | 1 routed opening (front board) |
+| Stack | 9 boards with 3 mm gaps, 38.4 mm nominal without fasteners |
+| Color and finish | See the board table |
+| Base material | FR-4 |
+| Order history | Ordered and assembled before the four-series order, as the owner reported. Date and quantity are not recorded. [Evidence](https://github.com/Takazudo/zudo-blanks/blob/main/doc/src/content/docs/guides/assembly/stack.mdx) · [Order record](/docs/manufacturing/order/) |
+| Source | [panels/art-strip-mine](https://github.com/Takazudo/zudo-blanks/tree/main/panels/art-strip-mine) |
+| 3D model | 0.7 MB, made from the native boards |
+
+| Board | Native file | Size | Color | Finish | Drilled holes | Other openings | Role |
+| ---: | --- | --- | --- | --- | --- | ---: | --- |
+| 1 | [strip-mine-01.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-01-black/strip-mine-01.kicad_pcb) | 101.3 × 128.5 mm | Black | ENIG | 4 slots 10.28 × 3.2 mm, plated; 4 round holes 3.2 mm, plated | 1 | layer source |
+| 2 | [strip-mine-02.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-02-red/strip-mine-02.kicad_pcb) | 101.3 × 94.3 mm | Red | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 3 | [strip-mine-03.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-03-black/strip-mine-03.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 4 | [strip-mine-04.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-04-red/strip-mine-04.kicad_pcb) | 101.3 × 94.3 mm | Red | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 5 | [strip-mine-05.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-05-black/strip-mine-05.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 6 | [strip-mine-06.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-06-red/strip-mine-06.kicad_pcb) | 101.3 × 94.3 mm | Red | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 7 | [strip-mine-07.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-07-black/strip-mine-07.kicad_pcb) | 101.3 × 94.3 mm | Black | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 8 | [strip-mine-08.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-08-red/strip-mine-08.kicad_pcb) | 101.3 × 94.3 mm | Red | ENIG | 4 round holes 3.2 mm, plated | 1 | layer source |
+| 9 | [strip-mine-09.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/pcb-09-blue/strip-mine-09.kicad_pcb) | 101.3 × 94.3 mm | Blue | No ENIG, no copper | 4 round holes 3.2 mm, not plated | 0 | layer source |
+
+<h3 id="art-strip-mine-other-files">Other native files</h3>
+
+| Native file | Role | Why it is not a catalog item |
+| --- | --- | --- |
+| [strip-mine-black-panel.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/panel-black/strip-mine-black-panel.kicad_pcb) | fabrication sheet | Fabrication sheets that repeat boards 02 to 08 of the stack, not products. |
+| [strip-mine-red-panel.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/panel-red/strip-mine-red-panel.kicad_pcb) | fabrication sheet | Fabrication sheets that repeat boards 02 to 08 of the stack, not products. |
+| [fixture.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-strip-mine/scripts/fixture/fixture.kicad_pcb) | test input | Test input for the Strip Mine generator. |
 
 {/* END GENERATED INVENTORY */}

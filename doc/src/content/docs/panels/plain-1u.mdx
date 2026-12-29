@@ -16,97 +16,225 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [alumi-blanks-v1-1U-10hp](#alumi-blanks-v1-1U-10hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-1hp](#alumi-blanks-v1-1U-1hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-2hp](#alumi-blanks-v1-1U-2hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-3hp](#alumi-blanks-v1-1U-3hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-4hp](#alumi-blanks-v1-1U-4hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-5hp](#alumi-blanks-v1-1U-5hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-6hp](#alumi-blanks-v1-1U-6hp) | 1 | panel source |
-| [alumi-blanks-v1-1U-8hp](#alumi-blanks-v1-1U-8hp) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [Plain 1U blank, 1HP](#alumi-blanks-v1-1U-1hp) | 5 × 39.64 mm | 2 round holes 3.2 mm, plated | 1 |
+| [Plain 1U blank, 2HP](#alumi-blanks-v1-1U-2hp) | 9.8 × 39.65 mm | 2 slots 8 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 3HP](#alumi-blanks-v1-1U-3hp) | 14.9 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 4HP](#alumi-blanks-v1-1U-4hp) | 20 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 5HP](#alumi-blanks-v1-1U-5hp) | 25 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 6HP](#alumi-blanks-v1-1U-6hp) | 30 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 8HP](#alumi-blanks-v1-1U-8hp) | 40.3 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
+| [Plain 1U blank, 10HP](#alumi-blanks-v1-1U-10hp) | 50.5 × 39.65 mm | 2 slots 10.3 × 3.2 mm, plated | 1 |
 
-<h3 id="alumi-blanks-v1-1U-10hp">alumi-blanks-v1-1U-10hp</h3>
-
-<img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-10hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-10hp" loading="lazy" />
-
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-10hp)
-
-| Native file | Role |
-| --- | --- |
-| [10hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-10hp/10hp.kicad_pcb) | panel source |
-
-<h3 id="alumi-blanks-v1-1U-1hp">alumi-blanks-v1-1U-1hp</h3>
+<h3 id="alumi-blanks-v1-1U-1hp">Plain 1U blank, 1HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-1hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-1hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-1hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-1hp/alumi-blanks-v1-1U-1hp.stage.json" id="3d-alumi-blanks-v1-1U-1hp" title="Plain 1U blank, 1HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 1HP |
+| Measured size | 5 × 39.64 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 round holes 3.2 mm, plated, centered at (2.5, 3.01) and (2.5, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-1hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-1hp) |
+| 3D model | 20 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [1hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-1hp/1hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-2hp">alumi-blanks-v1-1U-2hp</h3>
+<h3 id="alumi-blanks-v1-1U-2hp">Plain 1U blank, 2HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-2hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-2hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-2hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-2hp/alumi-blanks-v1-1U-2hp.stage.json" id="3d-alumi-blanks-v1-1U-2hp" title="Plain 1U blank, 2HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 2HP |
+| Measured size | 9.8 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 8 × 3.2 mm, plated, centered at (4.9, 3) and (4.9, 36.66) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-2hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-2hp) |
+| 3D model | 21 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [2hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-2hp/2hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-3hp">alumi-blanks-v1-1U-3hp</h3>
+<h3 id="alumi-blanks-v1-1U-3hp">Plain 1U blank, 3HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-3hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-3hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-3hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-3hp/alumi-blanks-v1-1U-3hp.stage.json" id="3d-alumi-blanks-v1-1U-3hp" title="Plain 1U blank, 3HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 3HP |
+| Measured size | 14.9 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (6.04, 3) and (8.85, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-3hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-3hp) |
+| 3D model | 22 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [3hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-3hp/3hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-4hp">alumi-blanks-v1-1U-4hp</h3>
+<h3 id="alumi-blanks-v1-1U-4hp">Plain 1U blank, 4HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-4hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-4hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-4hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-4hp/alumi-blanks-v1-1U-4hp.stage.json" id="3d-alumi-blanks-v1-1U-4hp" title="Plain 1U blank, 4HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 4HP |
+| Measured size | 20 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (8.8, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-4hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-4hp) |
+| 3D model | 22 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [4hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-4hp/4hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-5hp">alumi-blanks-v1-1U-5hp</h3>
+<h3 id="alumi-blanks-v1-1U-5hp">Plain 1U blank, 5HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-5hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-5hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-5hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-5hp/alumi-blanks-v1-1U-5hp.stage.json" id="3d-alumi-blanks-v1-1U-5hp" title="Plain 1U blank, 5HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 5HP |
+| Measured size | 25 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (13.95, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-5hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-5hp) |
+| 3D model | 22 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [5hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-5hp/5hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-6hp">alumi-blanks-v1-1U-6hp</h3>
+<h3 id="alumi-blanks-v1-1U-6hp">Plain 1U blank, 6HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-6hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-6hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-6hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-6hp/alumi-blanks-v1-1U-6hp.stage.json" id="3d-alumi-blanks-v1-1U-6hp" title="Plain 1U blank, 6HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 6HP |
+| Measured size | 30 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (18.95, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-6hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-6hp) |
+| 3D model | 22 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [6hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-6hp/6hp.kicad_pcb) | panel source |
 
-<h3 id="alumi-blanks-v1-1U-8hp">alumi-blanks-v1-1U-8hp</h3>
+<h3 id="alumi-blanks-v1-1U-8hp">Plain 1U blank, 8HP</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-8hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-8hp" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-8hp)
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-8hp/alumi-blanks-v1-1U-8hp.stage.json" id="3d-alumi-blanks-v1-1U-8hp" title="Plain 1U blank, 8HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 8HP |
+| Measured size | 40.3 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (29.25, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-8hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-8hp) |
+| 3D model | 23 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
 | [8hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-8hp/8hp.kicad_pcb) | panel source |
+
+<h3 id="alumi-blanks-v1-1U-10hp">Plain 1U blank, 10HP</h3>
+
+<img class="design-preview" src="/assets/panels/alumi-blanks-v1-1U-10hp.png" alt="Native KiCad preview of alumi-blanks-v1-1U-10hp" loading="lazy" />
+
+<ModelStage src="/assets/models/panels/alumi-blanks-v1-1U-10hp/alumi-blanks-v1-1U-10hp.stage.json" id="3d-alumi-blanks-v1-1U-10hp" title="Plain 1U blank, 10HP" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 1U, 10HP |
+| Measured size | 50.5 × 39.65 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 2 slots 10.3 × 3.2 mm, plated, centered at (11.05, 3) and (39.45, 36.65) mm from the front top left corner. “Plated” is the pad type in the board file; the model of an aluminum panel shows none |
+| Other openings | None |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-blanks-v1-1U-10hp](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-blanks-v1-1U-10hp) |
+| 3D model | 23 KB, made from the native board |
+
+| Native file | Role |
+| --- | --- |
+| [10hp.kicad_pcb](https://github.com/Takazudo/zudo-blanks/blob/main/panels/alumi-blanks-v1-1U-10hp/10hp.kicad_pcb) | panel source |
 
 {/* END GENERATED INVENTORY */}

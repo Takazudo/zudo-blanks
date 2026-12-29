@@ -16,17 +16,33 @@ Native `.kicad_pcb` files are editable board layouts; `.kicad_pro` files carry p
 
 ## Variants and native file roles
 
-Widths in project names are nominal labels. Dimensions, finishes and manufacturing status must be read from the native source and project evidence.
+Sizes, holes and thickness are read from the native boards. “Not recorded” means that neither the board nor its project README states the fact; the 3D model then uses a neutral color. A model is a picture of the design, not evidence of fit or manufacturing readiness.
 
-| Variant | Native files | File roles |
-| --- | ---: | --- |
-| [alumi-3u-to-1u-v1](#alumi-3u-to-1u-v1) | 1 | panel source |
+| Item | Front size | Drilled holes | Boards |
+| --- | --- | --- | ---: |
+| [3U to 1U adapter](#alumi-3u-to-1u-v1) | 131.78 × 39.66 mm | 4 slots 15.36 × 3.2 mm, not plated; 2 slots 3.2 × 18.19 mm, not plated | 1 |
 
-<h3 id="alumi-3u-to-1u-v1">alumi-3u-to-1u-v1</h3>
+<h3 id="alumi-3u-to-1u-v1">3U to 1U adapter</h3>
 
 <img class="design-preview" src="/assets/panels/alumi-3u-to-1u-v1.png" alt="Native KiCad preview of alumi-3u-to-1u-v1" loading="lazy" />
 
-[Project directory](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-3u-to-1u-v1)
+<ModelStage src="/assets/models/panels/alumi-3u-to-1u-v1/alumi-3u-to-1u-v1.stage.json" id="3d-alumi-3u-to-1u-v1" title="3U to 1U adapter" load="click" height="30rem" />
+
+| Fact | Value |
+| --- | --- |
+| Format | 3U to 1U |
+| Measured size | 131.78 × 39.66 mm |
+| Board thickness | 1.6 mm, set in the native board |
+| Drilled holes | 4 slots 15.36 × 3.2 mm, not plated, centered at (13.78, 3.2), (118, 3.2), (13.78, 36.45) and (118, 36.45); 2 slots 3.2 × 18.19 mm, not plated, centered at (4.65, 19.82) and (127.13, 19.82) mm from the front top left corner |
+| Other openings | 1 routed opening |
+| Boards | 1 |
+| Drawn copper, mask or silkscreen | Front and back |
+| Color | Not recorded |
+| Copper finish | Not recorded |
+| Base material | Aluminum |
+| Order history | No order recorded |
+| Source | [panels/alumi-3u-to-1u-v1](https://github.com/Takazudo/zudo-blanks/tree/main/panels/alumi-3u-to-1u-v1) |
+| 3D model | 63 KB, made from the native board |
 
 | Native file | Role |
 | --- | --- |
