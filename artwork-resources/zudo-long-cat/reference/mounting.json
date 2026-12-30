@@ -1,0 +1,101 @@
+{
+  "role": "Proposed reference only. Validate native template on the target revision. No mechanical data comes from the art.",
+  "reference_id": "3U 6HP",
+  "project_relative_source": "panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb",
+  "project_relative_footprint": "footprints/kicad/zudo-blanks.pretty/modular-3M-screw-hole-size2-alumi-0604.kicad_mod",
+  "reference_sha256": {
+    "panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pcb": "e504f0dbd8a00581bf2c3c2d13393a1ba2dbc40bba006b44e2a92e6069842733",
+    "panels/alumi-blanks-v1-3U-6hp/6hp.kicad_pro": "8b90a41cc086c4dea54daaa04523ae0002a156356f6195db8962cc9ecb740241",
+    "panels/alumi-blanks-v1-3U-6hp/gerber/6hp-NPTH.drl": "ddf5b319199c85698eefe0b87b925c8203dd5b461569739a330db71f9e30b234",
+    "footprints/kicad/zudo-blanks.pretty/modular-3M-screw-hole-size2-alumi-0604.kicad_mod": "261389e1e61c180bd6b6ed45791e881b90ee74201fd7acb56f3a73eb5254d9d4"
+  },
+  "coordinates": "mm, top left, +X right and +Y down. Invert Y when comparing the absolute Excellon route records below.",
+  "outline": {
+    "width": 30,
+    "height": 128.5,
+    "thickness": 1.6,
+    "shape": "rectangle"
+  },
+  "rail_slots": [
+    {
+      "center_front_mm": [
+        10.16,
+        3
+      ],
+      "center_in_rear_view_mm": [
+        19.84,
+        3
+      ],
+      "route_start_mm": [
+        6.62,
+        3
+      ],
+      "route_end_mm": [
+        13.7,
+        3
+      ],
+      "tool_diameter_mm": 3.2,
+      "overall_horizontal_mm": 10.28,
+      "overall_vertical_mm": 3.2,
+      "mask_aperture_mm": [
+        11.08,
+        4.0
+      ],
+      "plated": false
+    },
+    {
+      "center_front_mm": [
+        19.84,
+        125.5
+      ],
+      "center_in_rear_view_mm": [
+        10.16,
+        125.5
+      ],
+      "route_start_mm": [
+        16.3,
+        125.5
+      ],
+      "route_end_mm": [
+        23.38,
+        125.5
+      ],
+      "tool_diameter_mm": 3.2,
+      "overall_horizontal_mm": 10.28,
+      "overall_vertical_mm": 3.2,
+      "mask_aperture_mm": [
+        11.08,
+        4.0
+      ],
+      "plated": false
+    }
+  ],
+  "slot_count": 2,
+  "other_holes": 0,
+  "plated_holes": 0,
+  "internal_cutouts": 0,
+  "other_routing": 0,
+  "excellon_reference_records": [
+    "M48",
+    "FMAT,2",
+    "METRIC",
+    "T1C3.200",
+    "%",
+    "G90",
+    "G05",
+    "T1",
+    "G00X6.62Y-3.0",
+    "M15",
+    "G01X13.7Y-3.0",
+    "M16",
+    "G05",
+    "G00X16.3Y-125.5",
+    "M15",
+    "G01X23.38Y-125.5",
+    "M16",
+    "G05",
+    "M30"
+  ],
+  "verified_with": "KiCad CLI 10.0.8 on a copy of the reference blank only. The initial two missing-library warnings were resolved by adding the included per-project table. DRC returned zero violations. NPTH export matches all non-comment records of the checked-in Excellon. PTH has zero hits.",
+  "fp_lib_table_usage": "Place the supplied fp-lib-table alongside a new board in panels/art-zudo-long-cat-NAME to resolve the shared footprint from the repository. Use the current checkout as the mechanical authority."
+}

@@ -1,0 +1,181 @@
+{
+  "series": "zudo-long-cat",
+  "revision": "artwork-freeze-01",
+  "repository": "https://github.com/Takazudo/zudo-blanks",
+  "target": "main",
+  "inspected_sha": "9d067f3003f5cd31f6d6ce667bd56549bbc53ec3",
+  "artwork": {
+    "size_units": [
+      350,
+      1360
+    ],
+    "unit": "relative",
+    "coordinates": "Each SVG is viewed directly from outside its own face with the top up. Place the back in common board coordinates by exactly one left-right reflection. No upside-down rotation.",
+    "colors": {
+      "#131415": "Black solder mask. Resolve as knockout or covered region.",
+      "#fffef8": "White front silkscreen only.",
+      "#dba441": "Gold. Exposed copper with ENIG on the same face."
+    },
+    "ignored_for_production": "Remove display-only-corner-clearance groups on the back before flattening. Ignore the outer proof clip as a source of board shape. The only mechanical source is the specified native KiCad reference.",
+    "surface_ring_rule": "All graphic circles and annuli are surface decoration only. The black interior is unbroken black solder mask. No hole, drilled pad, extra route, interlayer link or enforced front-to-back registration. Preserve apparent placement independently on each face.",
+    "decorative_drills": 0,
+    "artwork_vias": 0,
+    "source_integrity": "Only nonpainting SVG group metadata was changed. Original and normalized RGBA renders compared byte for byte at 700 x 2720 with sharp 0.35.6 and librsvg 2.63.4."
+  },
+  "panels": [
+    {
+      "name": "zudo-long-cat-god",
+      "project_dir": "panels/art-zudo-long-cat-god",
+      "front_id": "25M",
+      "back_id": "25M-06",
+      "front": {
+        "path": "artwork/zudo-long-cat-god/front.svg",
+        "sha256": "59deab131b25e11bd60516de4ce6bd8a1998a1b2c05bdb136bb43f85547f1ddb",
+        "approved_source_sha256": "59deab131b25e11bd60516de4ce6bd8a1998a1b2c05bdb136bb43f85547f1ddb",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Fixed sunburst mural and stepped rails behind the waving body. Do not curve the mural around the cat."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-god/back.svg",
+        "sha256": "794504f76fde786a609167e407b44adee8fe364bdf2f707c2c0501364790c573",
+        "approved_source_sha256": "22a10904d7031fe656de31e572b641e6e5192e02d2ad7f67ed4f4fc51f3f1b0b",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Alternating large partial suns at the side edges."
+      }
+    },
+    {
+      "name": "zudo-long-cat-screw",
+      "project_dir": "panels/art-zudo-long-cat-screw",
+      "front_id": "04C",
+      "back_id": "04C-01",
+      "front": {
+        "path": "artwork/zudo-long-cat-screw/front.svg",
+        "sha256": "3e7cf4bdf5a933accd926bfb7343a65238598f57c7c8d27d85fa84e83f3b9a40",
+        "approved_source_sha256": "3e7cf4bdf5a933accd926bfb7343a65238598f57c7c8d27d85fa84e83f3b9a40",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Four forward ribbon turns. Keep the upper turn and the gap between rails open."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-screw/back.svg",
+        "sha256": "c9d50d8ac789e624e76a09b7ce499ea19dbabce91fe4fa2fe658c87b40bb9c68",
+        "approved_source_sha256": "de3fbe1be6fda2371f81178b42173c9e78ab6342c4c27b4eafdda9ffbed62311",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Open four-rail coil, including the stars in its negative space."
+      }
+    },
+    {
+      "name": "zudo-long-cat-uneri",
+      "project_dir": "panels/art-zudo-long-cat-uneri",
+      "front_id": "03B",
+      "back_id": "03B-03",
+      "front": {
+        "path": "artwork/zudo-long-cat-uneri/front.svg",
+        "sha256": "584423242697ee41d287f8668e33f1897aa0a51e8752eb31d3be4fcc29d71425",
+        "approved_source_sha256": "584423242697ee41d287f8668e33f1897aa0a51e8752eb31d3be4fcc29d71425",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Fade discrete dots into double traces. Keep the changing wave pitch."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-uneri/back.svg",
+        "sha256": "82b587be9c783aee02750d11ce297a4bb41393f62cdffbad0474f50c2c558a58",
+        "approved_source_sha256": "d06d7d113dc4fc1a20fb1691d757a3d9d418c31011549ba8b51cda7e03efab75",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Phase-shifted curves. Maintain the dense crossing regions without creating pinholes."
+      }
+    },
+    {
+      "name": "zudo-long-cat-drops",
+      "project_dir": "panels/art-zudo-long-cat-drops",
+      "front_id": "22B",
+      "back_id": "22B-17",
+      "front": {
+        "path": "artwork/zudo-long-cat-drops/front.svg",
+        "sha256": "eaefa57cf2ebf0589098276febd20158d6de904f1a09f5e41f2fd0112fcdbcbc",
+        "approved_source_sha256": "e362acd369ac2b8a455f3734a2493d93b8663017e0815cc169d5ebf214fc85da",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 18,
+        "visual_notes": "Three tilted ring tiers with six pendant ends each. Keep the larger middle rings in each side group."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-drops/back.svg",
+        "sha256": "de22f0878d163e87b07422b5b852e6e0c5bd622199a1e250a58efc0188cb7c60",
+        "approved_source_sha256": "035a644aed1b592a316e9cf5d8bf595094cb0429ce49202b18d6aac5706c372b",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 18,
+        "visual_notes": "Edge currents. Large offset circular bands, dotted arcs and surface terminals."
+      }
+    },
+    {
+      "name": "zudo-long-cat-earth",
+      "project_dir": "panels/art-zudo-long-cat-earth",
+      "front_id": "21C",
+      "back_id": "21C-09",
+      "front": {
+        "path": "artwork/zudo-long-cat-earth/front.svg",
+        "sha256": "de3074076b4b359c11d1da31573fb0d461f84a57341817362ec6d6afe0e3042b",
+        "approved_source_sha256": "de3074076b4b359c11d1da31573fb0d461f84a57341817362ec6d6afe0e3042b",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Curling clouds above the low, cropped globe. Keep the lower fragments legible around the mount."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-earth/back.svg",
+        "sha256": "c7e989ca03faefc29577619955dc818503b421305a68771b86c55b8d4426ee20",
+        "approved_source_sha256": "c19bdae7c83e2ee7c10734b311539a6656ffdd68552153b99d3e6e9b531eae6d",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Opposing globes, clouds and a central sun. Keep clear space between curls and rays."
+      }
+    },
+    {
+      "name": "zudo-long-cat-stars",
+      "project_dir": "panels/art-zudo-long-cat-stars",
+      "front_id": "27A",
+      "back_id": "27A-03",
+      "front": {
+        "path": "artwork/zudo-long-cat-stars/front.svg",
+        "sha256": "e7fad01e330735cfbb5037f37e9ea896ca5db3bbf206cdee0820202aa1e4ac0b",
+        "approved_source_sha256": "1c8d233dbe4cde734b159ff52cd7332547bca2416b1eb84e0a513dca4bdaf005",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 9,
+        "visual_notes": "Nine meteor cores with parallel tails and geometric knees. Keep the contrast over the body."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-stars/back.svg",
+        "sha256": "5b646315a32be1fde77c161a9cdcd121b9b89a3f0e16262f2635afb7a2bf0123",
+        "approved_source_sha256": "9d7554b9a8adccd2574312bc772eac926ea09149a6f5d59f473f59d470fa1bc9",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 9,
+        "visual_notes": "Sparks. Short diagonal trails and radial tick bursts."
+      }
+    },
+    {
+      "name": "zudo-long-cat-crystal",
+      "project_dir": "panels/art-zudo-long-cat-crystal",
+      "front_id": "29C",
+      "back_id": "29C-09",
+      "front": {
+        "path": "artwork/zudo-long-cat-crystal/front.svg",
+        "sha256": "ec01a567e59fbdbed1baad19793f961e6648ecd153eaede434a1e5db2bfcccbc",
+        "approved_source_sha256": "ec01a567e59fbdbed1baad19793f961e6648ecd153eaede434a1e5db2bfcccbc",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Three framed portals. Keep the central reversal and the front-to-back crossings."
+      },
+      "back": {
+        "path": "artwork/zudo-long-cat-crystal/back.svg",
+        "sha256": "4e0a8e95b4d29b1fc2c30fce8c7331569d13947d40d53d5d51c8506ecfa6eb4b",
+        "approved_source_sha256": "0097b377e62932164da08be507a11d8033ffb295b0a7c5c1bd33c3282d76077f",
+        "changed_pixels_at_700x2720": 0,
+        "renamed_ring_groups": 0,
+        "visual_notes": "Prism forest. Staggered quartz with three facet treatments."
+      }
+    }
+  ]
+}

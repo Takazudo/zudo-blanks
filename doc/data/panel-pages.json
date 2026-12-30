@@ -151,5 +151,17 @@
       "art-ufo-v2"
     ],
     "summary": "Both UFO revisions are retained. Revision 2 is also the outline reference used by Strip Mine; keep the two editable project identities distinct when selecting files."
+  },
+  {
+    "slug": "art/zudo-long-cat",
+    "title": "Zudo Long Cat",
+    "patterns": [
+      "art-zudo-long-cat-*"
+    ],
+    "faces": [
+      "front",
+      "back"
+    ],
+    "summary": "Seven reversible 3U 6HP panels with a white cat on the front and gold artwork on both faces. Each native project is one two-sided board with its own front and back previews."
   }
 ]

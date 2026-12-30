@@ -338,7 +338,7 @@ def verify_bundle(output, expected_source=None, expected_run_id=None, *, selecte
 
 def run(args):
     output=args.output.resolve()
-    if output.is_relative_to(ROOT / 'order-packages'):
+    if output.is_relative_to(ROOT / 'orders'):
         raise ValueError('Completed order archives cannot be generation outputs')
     if output.exists() and any(output.iterdir()):
         raise ValueError('Use a fresh empty output directory')

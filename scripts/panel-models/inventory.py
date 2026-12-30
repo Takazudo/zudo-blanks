@@ -46,6 +46,9 @@ def single_title(directory: str, title: str, count: int) -> str:
         return f"{re.sub(r' blanks$', ' blank', title)}, {width.group(1)}HP"
     if version := re.search(r"-v(\d+)$", directory):
         return f"{title} v{version.group(1)}"
+    prefix = "art-" + title.lower().replace(" ", "-") + "-"
+    if directory.startswith(prefix):
+        return f"{title}: {directory[len(prefix):].replace('-', ' ').title()}"
     return title
 
 

@@ -1,6 +1,6 @@
 # Historical documentation handoff
 
-This file records the original import only. The maintained site now lives in [`doc/`](../../../doc/). Use its [continuation guide](../../../doc/src/content/docs/guides/continuation.mdx), [source roles](../../../doc/src/content/docs/guides/engineering/source-of-truth.mdx) and the [completed archive](../../../order-packages/four-art-series/ordered/README.md) for current instructions. Earlier pending/import-only status below is historical. The duplicate overlay bootstrap and checks are retired.
+This file records the original import only. The maintained site now lives in [`doc/`](../../../doc/). Use its [continuation guide](../../../doc/src/content/docs/guides/continuation.mdx), [source roles](../../../doc/src/content/docs/guides/engineering/source-of-truth.mdx) and the [completed archive](../../../orders/2026-10-10--four-art-series/README.md) for current instructions. Earlier pending/import-only status below is historical. The duplicate overlay bootstrap and checks are retired.
 
 # PCB Art Handoff Documentation
 

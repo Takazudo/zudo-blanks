@@ -235,12 +235,13 @@ def fact_table(rows: list[tuple[str, str]]) -> list[str]:
     return ["| Fact | Value |", "| --- | --- |", *(f"| {name} | {value} |" for name, value in rows), ""]
 
 
-def item_section(item: dict, record: dict, records: list[dict]) -> list[str]:
+def item_section(item: dict, record: dict, records: list[dict], preview: list[str] | None = None) -> list[str]:
+    """`preview` replaces the single picture, for boards shown from both faces."""
     front, layered = item["models"][0], item["kind"] == "layered"
     width = hp(item)
     roles = {board["path"]: board["role"] for board in record["boards"]}
     lines = [f'<h3 id="{item["id"]}">{html.escape(item["title"])}</h3>', "",
-             f'<img class="design-preview" src="/{picture(item, records)}" alt="{"3D model of" if item["id"] in records_data()["pictures"] else "Native KiCad preview of"} {item["id"]}" loading="lazy" />', "",
+             *(preview or [f'<img class="design-preview" src="/{picture(item, records)}" alt="{"3D model of" if item["id"] in records_data()["pictures"] else "Native KiCad preview of"} {item["id"]}" loading="lazy" />']), "",
              stage(item, f"3d-{item['id']}"), ""]
     rows = [("Format", format_text(item) + (f", {width}HP" if width else "")),
             ("Front board" if layered else "Measured size", size(front)),

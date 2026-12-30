@@ -3,13 +3,18 @@
     {
       "items": ["alumi-blanks-v1-3U-*"],
       "text": "Fabrication files saved for a JLCPCB order on 2026-04-16. Quantity and receipt are not recorded.",
-      "evidence": "jlcpcb-order-snapshots/2026-04-16--alumi-blanks/{item}.zip"
+      "evidence": "orders/2026-04-16--alumi-blanks/gerbers/{item}.zip"
     },
     {
       "items": ["art-spider-nest", "art-coral-vault", "art-fault-line", "art-kumiko-void"],
       "text": "Part of the four-series order, 25 stacks. The owner reported it completed on 2026-10-10 JST.",
-      "evidence": "order-packages/four-art-series/ordered/completion.json",
+      "evidence": "orders/2026-10-10--four-art-series/completion.json",
       "page": "/docs/manufacturing/order/"
+    },
+    {
+      "items": ["art-zudo-long-cat-*"],
+      "text": "Order files prepared on 2026-12-24. No placed order is recorded.",
+      "evidence": "orders/2026-12-24--zudo-long-cat/order.json"
     },
     {
       "items": ["art-strip-mine"],

@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "title": "Zudo Long Cat: Earth",
+ "sources": [
+  {
+   "id": "panel",
+   "url": "art-zudo-long-cat-earth.glb"
+  }
+ ],
+ "layers": [
+  {
+   "id": "board",
+   "label": "Board",
+   "match": "panel~*",
+   "explode": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "partPattern": "^([^~]+)",
+ "parts": {
+  "panel": {
+   "label": "Zudo Long Cat: Earth",
+   "facts": [
+    [
+     "Board",
+     "30 × 128.5 × 1.6 mm"
+    ],
+    [
+     "Drilled holes and slots",
+     "2"
+    ],
+    [
+     "Solder mask",
+     "Black"
+    ],
+    [
+     "Exposed copper",
+     "ENIG gold"
+    ],
+    [
+     "Base material",
+     "FR-4"
+    ]
+   ],
+   "href": "https://github.com/Takazudo/zudo-blanks/blob/main/panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb",
+   "linkLabel": "Native KiCad board"
+  }
+ },
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "Overview",
+   "view": "iso"
+  },
+  {
+   "id": "front",
+   "label": "Front",
+   "view": "front"
+  },
+  {
+   "id": "back",
+   "label": "Back",
+   "view": "back"
+  }
+ ]
+}

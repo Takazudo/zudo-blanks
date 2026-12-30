@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "zudo-long-cat")(type "KiCad")(uri "${KIPRJMOD}/../../artwork-resources/zudo-long-cat/footprints/zudo-long-cat.pretty")(options "")(descr "Zudo Long Cat rail slot with a tight mask opening"))
+)

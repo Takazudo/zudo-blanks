@@ -7,7 +7,7 @@
  "texturePixels": 3500000,
  "outlineToleranceMm": 0.01,
  "note": "Models illustrate the native boards. They are not manufacturing data. A colour marked illustrative has no recorded source.",
- "totalBytes": 16217688,
+ "totalBytes": 18078723,
  "items": [
   {
    "id": "alumi-3u-to-1u-v1",
@@ -4586,6 +4586,440 @@
        "color": "#f3f3ee",
        "evidence": null,
        "illustrative": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-crystal",
+   "title": "Zudo Long Cat: Crystal",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-crystal",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-crystal/art-zudo-long-cat-crystal.stage.json",
+   "stageSha256": "e7843b31351150bcc0085956782aafa0f29b2dd3902b7a22f9dce9e0eff0bba0",
+   "bytes": 241119,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-crystal/zudo-long-cat-crystal.kicad_pcb",
+     "sourceSha256": "8614bbe4fd63f7fb058820c3f9ce11e4043f543fcf28fe9a96161d61a2e8464c",
+     "model": "art-zudo-long-cat-crystal/art-zudo-long-cat-crystal.glb",
+     "bytes": 240092,
+     "sha256": "f44ff19e3fbb87b76a3eec92af3c5802dc97c62de0322327c06507309e1bd9ef",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-drops",
+   "title": "Zudo Long Cat: Drops",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-drops",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-drops/art-zudo-long-cat-drops.stage.json",
+   "stageSha256": "1d683236e5e136fd3700fe9aaa26ed4635a7b4e353f81d8dac020e27a91c9a97",
+   "bytes": 290041,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-drops/zudo-long-cat-drops.kicad_pcb",
+     "sourceSha256": "643a3e8cdee1586b59c86073660e2ab81151cc1b2fbc08704961d9966816c41c",
+     "model": "art-zudo-long-cat-drops/art-zudo-long-cat-drops.glb",
+     "bytes": 289024,
+     "sha256": "4fb032bd486f404bf37847f2ebee45c5b44afdb5bcc45fa87fe566b7ea9cdaaa",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-earth",
+   "title": "Zudo Long Cat: Earth",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-earth",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-earth/art-zudo-long-cat-earth.stage.json",
+   "stageSha256": "31c73dfe0a901cc943f7d58c13cdd03c62b718a6e276523f1db6be8b8edf55ae",
+   "bytes": 262917,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-earth/zudo-long-cat-earth.kicad_pcb",
+     "sourceSha256": "04c69b9de012bb564ff2c94f5a0c7cc73801c31f917457af0301593155f37f98",
+     "model": "art-zudo-long-cat-earth/art-zudo-long-cat-earth.glb",
+     "bytes": 261900,
+     "sha256": "d563500f9a442551395d9a7178537551f6c0b0ec2a11c5beaa50b9a27529f74f",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-god",
+   "title": "Zudo Long Cat: God",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-god",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-god/art-zudo-long-cat-god.stage.json",
+   "stageSha256": "36611ff428234b18fdd8c9aaf1bd00aa2c603f1eb1612a5a130ac93e8ee59fb0",
+   "bytes": 376091,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-god/zudo-long-cat-god.kicad_pcb",
+     "sourceSha256": "e2b72dd9ebb8f79d9e9c6b8718226563a1b222a46f91981164158edc4ab9dd69",
+     "model": "art-zudo-long-cat-god/art-zudo-long-cat-god.glb",
+     "bytes": 375084,
+     "sha256": "920d187c72e4a6ab5d5b6e68f6a7e35ec5ceadef3885d6b8052c2ecdca69b2e0",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-screw",
+   "title": "Zudo Long Cat: Screw",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-screw",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-screw/art-zudo-long-cat-screw.stage.json",
+   "stageSha256": "be93c2056b96612139b0ad09dd0fa2b9c1d1a14275cd58e9e8ddf4e6049ddb30",
+   "bytes": 273845,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-screw/zudo-long-cat-screw.kicad_pcb",
+     "sourceSha256": "9e90e5ef8664209e97b9d6a8b9e775faf02b209a834d871adcadf9c6d6cd070a",
+     "model": "art-zudo-long-cat-screw/art-zudo-long-cat-screw.glb",
+     "bytes": 272828,
+     "sha256": "4541a3030bc834b37d0aa7392e83d4b2b5a5a4e4d7369e7da38ed1fb5a5ee312",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-stars",
+   "title": "Zudo Long Cat: Stars",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-stars",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-stars/art-zudo-long-cat-stars.stage.json",
+   "stageSha256": "5bca02e8e51b2a9dceff6651dd7b43ed0375bd3cbe6cbb95b179e2b92bb79c87",
+   "bytes": 153185,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-stars/zudo-long-cat-stars.kicad_pcb",
+     "sourceSha256": "0dedc61c31719c5abfa7e65d3ea630e92e3c946e6f74eb3911ddbafcd3614a09",
+     "model": "art-zudo-long-cat-stars/art-zudo-long-cat-stars.glb",
+     "bytes": 152168,
+     "sha256": "ae58fe1a63a09b5b26277434e60c0cc6fc97fc079b157f827a0baa48003be7bd",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "art-zudo-long-cat-uneri",
+   "title": "Zudo Long Cat: Uneri",
+   "kind": "panel",
+   "role": "selected",
+   "directory": "panels/art-zudo-long-cat-uneri",
+   "family": "panels/art/zudo-long-cat",
+   "stage": "art-zudo-long-cat-uneri/art-zudo-long-cat-uneri.stage.json",
+   "stageSha256": "9c4152065484f96afbd4f0db7cc65691ab5c920db9355c0c27c4b2e139c25b28",
+   "bytes": 263837,
+   "models": [
+    {
+     "source": "panels/art-zudo-long-cat-uneri/zudo-long-cat-uneri.kicad_pcb",
+     "sourceSha256": "3cce937460684fce5839c297c1d1d7a0fbbce7c401919dcb5cec74578bf2ca46",
+     "model": "art-zudo-long-cat-uneri/art-zudo-long-cat-uneri.glb",
+     "bytes": 262820,
+     "sha256": "e23c0324117219a27b46450286a297ff8f1d033864370f2a495203269c185ebe",
+     "dimensionsMm": [
+      30.0,
+      128.5,
+      1.6
+     ],
+     "centreMm": [
+      15.0,
+      64.25
+     ],
+     "openings": 2,
+     "drills": 2,
+     "platedHoles": 0,
+     "artwork": {
+      "front": true,
+      "back": true
+     },
+     "appearance": {
+      "mask": {
+       "name": "black",
+       "color": "#15161a",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "copper": {
+       "name": "gold",
+       "color": "#d9b45d",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "base": {
+       "name": "fr4",
+       "color": "#b7a779",
+       "evidence": "native board stackup",
+       "illustrative": false
+      },
+      "silkscreen": {
+       "name": "white",
+       "color": "#f3f3ee",
+       "evidence": "native board stackup",
+       "illustrative": false
       }
      }
     }
