@@ -32,7 +32,7 @@ runs:
       run: |
         pnpm check:content
         pnpm check:accessories
-        node --test scripts/check-links.test.mjs scripts/old-host-redirect.test.mjs scripts/reconcile-history.test.mjs scripts/check-printable-accessories.test.mjs
+        node --test scripts/check-links.test.mjs scripts/old-host-redirect.test.mjs scripts/reconcile-history.test.mjs scripts/check-printable-accessories.test.mjs scripts/check-deployed.test.mjs
         pnpm check
         pnpm check:links -- --strict-broken --strict-absolute --strict-anchors
         pnpm exec zfb wind audit --project-root . --fail-on error

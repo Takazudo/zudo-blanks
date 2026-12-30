@@ -11,7 +11,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
-  // No production activation occurs during CI, local dev, or a dry run.
+  // Only .github/workflows/deploy.yml deploys this environment, from main.
   "env": {
     "production": {
       "name": "zudo-blanks",

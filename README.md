@@ -14,8 +14,8 @@ The zudo-doc 19.3.1 site organizes [Panels](doc/src/content/docs/panels/index.md
 [Guides](doc/src/content/docs/guides/index.mdx), and
 [About](doc/src/content/docs/overview/index.mdx).
 
-The prepared production URL is https://zudo-blanks.zudolab.dev (activation is
-separate). Develop with `pnpm install --frozen-lockfile && pnpm dev` from the
+The production URL is https://zudo-blanks.zudolab.dev, published from `main`.
+Develop with `pnpm install --frozen-lockfile && pnpm dev` from the
 repository root (Node 26.15 or later, pnpm 10.28.1) at `http://localhost:4321/`. Browse family pages for every width/revision and use the
 3D index for the canonical PCB art and Strip Mine viewers.
 
@@ -42,17 +42,17 @@ Each folder's role is described in [Repository structure](doc/src/content/docs/o
 
 ## Documentation maintenance and delivery
 
-[Operations and activation runbook](doc/OPERATIONS.md) covers frozen installs,
+[Operations runbook](doc/OPERATIONS.md) covers frozen installs,
 source/built link and anchor checks, inventory drift, printable-accessory
 coverage, images, viewer and redirect checks, generated history, and local
 built-Worker verification. CI checks each pull request's merge result and `main`
 pushes. Full Git history is required. Metadata/content updates reuse committed
 previews; native rendering is separate from ordinary documentation builds.
 
-Cloudflare Workers Static Assets delivery is prepared and validated at the site
-root. The adapter-generated `.assetsignore` is preserved. No workflow deploys
-remotely. Production activation and the old-host cutover still require a
-separately authorized, verified `main` revision. The old host's `/pj/zblanks/*`
+A merge to `main` publishes the site to https://zudo-blanks.zudolab.dev with
+Cloudflare Workers Static Assets, through `.github/workflows/deploy.yml`. The
+adapter-generated `.assetsignore` is preserved. The old-host cutover still requires
+separate authorization. The old host's `/pj/zblanks/*`
 redirect must be configured separately from compatibility redirects on the new
 hostname. See the runbook for query/hash preservation. [PR #27](https://github.com/Takazudo/zudo-blanks/pull/27)
 and [PR #28](https://github.com/Takazudo/zudo-blanks/pull/28) are merged.

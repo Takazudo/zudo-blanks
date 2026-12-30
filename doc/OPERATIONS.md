@@ -1,13 +1,13 @@
 # Documentation operations
 
-The source is `doc/`; hardware remains in `panels/`. The prepared destination is
+The source is `doc/`; hardware remains in `panels/`. The site is
 https://zudo-blanks.zudolab.dev with `base: "/"` and framework `/docs/` routes.
 The site uses published `@takazudo/zudo-circuit-doc` 0.7.1, `@takazudo/zudo-doc` / `@takazudo/zudo-doc-history-server`
 19.3.1 and `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
 `@takazudo/zfb-adapter-cloudflare` 10.2.0. Cloudflare root hosting is configured
-in `wrangler.jsonc` and validated without credentials. Production activation and
-the old-host cutover have not been established. Documentation maintenance
-authorizes no deployment, DNS change, or release.
+in `wrangler.jsonc`. A merge to `main` publishes the site; see
+[Production deployment](#production-deployment). The old-host cutover has not been
+established, and documentation maintenance does not authorize it.
 
 ## Local and CI verification
 
@@ -121,7 +121,7 @@ Wrangler uses `dist/_worker.js`, assets in `dist/`, binding `ASSETS`, and
 adapter-generated `dist/.assetsignore` intact: Worker, inner server bundles, and
 Wasm modules must not become downloadable static assets. Do not overwrite it with
 a shortened handwritten list. Check asset sizes against current Workers limits
-before activation. Curated models, committed previews, and two canonical viewer
+before adding large files. Curated models, committed previews, and two canonical viewer
 bundles are web assets; the completed order archive remains an ordinary Git
 repository download. No bulk archive copy or extra storage service is required.
 
@@ -156,42 +156,37 @@ history. The docs branch had started after parent commit
 that stacking sequence is finished.
 
 Archive downloads stay pinned to the original completed-order commit in that
-ancestry. Their bytes must match the merged archive. Production activation
-remains separate from this completed integration.
+ancestry. Their bytes must match the merged archive.
 
-## Production activation: separate authorization required
+## Production deployment
 
-There is deliberately no automatic deploy workflow. A future operator must first
-obtain explicit deployment and hostname authorization, inspect the Cloudflare
-account/zone and existing routing, and confirm the intended account and protected
-`main` revision. Configure appropriately scoped credentials outside this repository.
-The `production` Wrangler environment prepares the custom hostname but executing a
-remote deploy would activate it; do not run that command as a validation step.
+`.github/workflows/deploy.yml` publishes every push to `main`. It checks that the
+credentials exist, runs the same build and validation as pull requests, runs
+`wrangler deploy --env production`, and then compares the public site with the build
+using `pnpm check:deployed` (pages, a real 404, and the SHA-256 of every
+non-HTML file in the viewer manifest). Deploys run one at a time and are not cancelled midway.
 
-After authorization, on a clean checkout of the reviewed `main` commit, fetch and
-verify `HEAD` equals `origin/main`, rerun the checks above, and inspect both the
-production dry-run and generated `.assetsignore`. An explicit operator shell
-sequence for that later activation is:
+- **Merge without publishing:** put `[skip deploy]` in the merge commit message.
+- **Publish by hand:** run the "Deploy documentation" workflow on `main` from the
+  Actions tab. Other branches are refused, and pull requests never deploy.
 
-```bash
-# Run from repository root only after separate production authorization.
-set -euo pipefail
-test "$(git branch --show-current)" = main
-git fetch origin main
-test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
-test -z "$(git status --porcelain)"
-test "${ZUDO_BLANKS_ACTIVATE_PRODUCTION:-}" = "approved-main"
-cd doc
-pnpm exec wrangler deploy --env production --dry-run
-# Review the dry-run before executing the separately authorized remote command:
-pnpm exec wrangler deploy --env production
-```
+### One-time setup
 
-Set `ZUDO_BLANKS_ACTIVATE_PRODUCTION=approved-main` only for the explicitly
-approved activation session. If adding deployment automation later, require a
-manual dispatch, exact `main` ref, a protected production environment, and an
-activation opt-in variable; never deploy from a pull request.
-Validate production page content, real 404s, downloads, history, viewers and
-redirects after activation. Record the deployed version and preceding version for
-rollback. Rollback to that previously verified Worker version is another remote
-operation and requires authorization; do not revert or regenerate the order archive.
+Add two repository secrets under Settings, Secrets and variables, Actions:
+
+| Secret | Value |
+| --- | --- |
+| `CLOUDFLARE_ACCOUNT_ID` | The account that holds the `zudolab.dev` zone |
+| `CLOUDFLARE_API_TOKEN` | A token with the "Edit Cloudflare Workers" permissions, limited to that account and to the `zudolab.dev` zone |
+
+The first deploy creates the `zudo-blanks` Worker, the `zudo-blanks.zudolab.dev`
+DNS record and its certificate from the `production` environment in
+`wrangler.jsonc`. No DNS record should exist for that hostname beforehand.
+Without the secrets the workflow fails at its first step and publishes nothing.
+
+### Roll back
+
+Revert the change on `main`, which publishes the previous content again. If that is
+too slow, select the earlier version of the `zudo-blanks` Worker in the Cloudflare
+dashboard under Deployments, then fix `main`: the next merge publishes `main` again.
+Never revert or regenerate the order archive to roll back the site.

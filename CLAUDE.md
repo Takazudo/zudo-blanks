@@ -17,11 +17,12 @@ hand-edit `doc/src/content/docs/components/` or `circuit/generated/`; run
 ## Documentation delivery
 
 The documentation uses published zudo-circuit-doc 0.7.1, zudo-doc 19.3.1, zfb 10.2.0, and the Cloudflare
-Workers Static Assets adapter. Its prepared URL is https://zudo-blanks.zudolab.dev
-with base `/`. Validation is credential-free; no automatic remote deployment is
-configured. Production activation and the old-host cutover remain a separate
-authorized operation on verified `main`. See `doc/OPERATIONS.md` and
-`.github/workflows/docs.yml`.
+Workers Static Assets adapter. Its URL is https://zudo-blanks.zudolab.dev
+with base `/`. **A merge to `main` publishes the site** through
+`.github/workflows/deploy.yml`; put `[skip deploy]` in the merge commit message to
+merge without publishing. Pull request validation (`.github/workflows/docs.yml`) is
+credential-free. The old-host cutover remains a separate authorized operation. See
+`doc/OPERATIONS.md`.
 
 ## Repository Structure
 
