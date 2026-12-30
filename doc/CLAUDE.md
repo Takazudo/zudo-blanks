@@ -45,7 +45,6 @@ JSON) needs an entry with a reason in `../circuit/publication/assets.json`.
 
 See [OPERATIONS.md](OPERATIONS.md) for the complete source/built verification
 sequence, full-history CI, local Wrangler review, route compatibility and
-separately authorized production activation. Cloudflare root hosting is prepared
-and credential-free validation covers the Worker. Production activation and the
-old-host cutover remain a later authorized operation. No deployment, DNS change
-or archive regeneration is implied by documentation maintenance.
+production deployment. A merge to `main` publishes the site; pull request checks
+use no credentials. The old-host cutover remains a later authorized operation. No
+old-host DNS change or archive regeneration is implied by documentation maintenance.
