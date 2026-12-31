@@ -9,9 +9,8 @@ export default defineConfig({
     siteUrl: "https://zudo-blanks.zudolab.dev",
     base: "/",
     githubUrl: "https://github.com/Takazudo/zudo-blanks",
-    // Keep the original look and the full-width layout of pages without headings;
-    // newer zudo-doc releases default to the Graphite pack and a reserved TOC column.
-    themePack: "classic",
+    // No themePack: the site follows the zudo-doc default look (Graphite).
+    // Pages without headings keep their full width instead of a reserved TOC column.
     reserveTocSpace: false,
     onBrokenMarkdownLinks: "error",
     llmsTxt: true,
