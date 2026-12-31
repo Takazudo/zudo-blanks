@@ -6,5 +6,13 @@ import { defineChromeBindings } from "@takazudo/zudo-doc/chrome-bindings";
 import { circuitDocMdxExtras } from "@takazudo/zudo-circuit-doc/mdx-extras";
 
 export const chromeBindings = defineChromeBindings({
+  // Keep the automatic filesystem tree and stop Broaden at each primary section.
+  sidebarsConfig: {
+    panels: { items: [], scopeRoot: "configured" },
+    models: { items: [], scopeRoot: "configured" },
+    manufacturing: { items: [], scopeRoot: "configured" },
+    guides: { items: [], scopeRoot: "configured" },
+    overview: { items: [], scopeRoot: "configured" },
+  },
   mdxExtras: { ...circuitDocMdxExtras },
 });

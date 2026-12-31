@@ -4,7 +4,7 @@ The source is `doc/`; hardware remains in `panels/`. The site is
 https://zudo-blanks.zudolab.dev with `base: "/"` and framework `/docs/` routes.
 The site uses published `@takazudo/zudo-circuit-doc` 0.7.1, `@takazudo/zudo-doc` / `@takazudo/zudo-doc-history-server`
 19.3.1 and `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
-`@takazudo/zfb-adapter-cloudflare` 10.2.0. Cloudflare root hosting is configured
+`@takazudo/zfb-adapter-cloudflare` 10.2.1. Cloudflare root hosting is configured
 in `wrangler.jsonc`. A merge to `main` publishes the site; see
 [Production deployment](#production-deployment). The old-host cutover has not been
 established, and documentation maintenance does not authorize it.

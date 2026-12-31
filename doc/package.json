@@ -30,15 +30,15 @@
     "check:history": "node scripts/reconcile-history.mjs --metadata --check && node scripts/reconcile-history.mjs --check"
   },
   "dependencies": {
-    "@takazudo/zfb": "10.2.0",
-    "@takazudo/zfb-runtime": "10.2.0",
-    "@takazudo/zfb-md-wasm": "10.2.0",
+    "@takazudo/zfb": "10.2.1",
+    "@takazudo/zfb-runtime": "10.2.1",
+    "@takazudo/zfb-md-wasm": "10.2.1",
     "@takazudo/zudo-doc": "19.3.1",
     "@takazudo/zudo-circuit-doc": "^0.7.1",
     "zod": "^4.3.6",
     "diff": "^8.0.3",
     "@takazudo/zudo-doc-history-server": "19.3.1",
-    "@takazudo/zfb-adapter-cloudflare": "10.2.0"
+    "@takazudo/zfb-adapter-cloudflare": "10.2.1"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
