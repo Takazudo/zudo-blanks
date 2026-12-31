@@ -58,6 +58,10 @@ export default defineConfig({
     headerRightItems: [
       {
         type: "component",
+        component: "github-link",
+      },
+      {
+        type: "component",
         component: "theme-toggle",
       },
       {

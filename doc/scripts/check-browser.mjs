@@ -39,7 +39,15 @@ try {
   for (const mobile of [false, true]) for (const colorScheme of ['light', 'dark']) await check(`${mobile ? 'mobile' : 'desktop'} ${colorScheme}: homepage and five sections`, async () => {
     await fresh({ viewport: mobile ? { width: 390, height: 844 } : { width: 1440, height: 1000 }, isMobile: mobile, hasTouch: mobile, colorScheme });
     await open('/'); await fits(); await shot(`${mobile ? 'mobile' : 'desktop'}-${colorScheme}-home`);
-    for (const section of ['panels', 'models', 'manufacturing', 'guides', 'overview']) { await open(`/docs/${section}/`); assert(await page.locator('h1').count() > 0); await fits(); }
+    const github = page.locator('header a[href="https://github.com/Takazudo/zudo-blanks"]:visible');
+    assert.equal(await github.count(), 1);
+    for (const section of ['panels', 'models', 'manufacturing', 'guides', 'overview']) {
+      await open(`/docs/${section}/`);
+      assert(await page.locator('h1').count() > 0);
+      assert.equal(await github.count(), 1);
+      assert.equal(await page.locator('[data-sidebar-broaden]').count(), 0, section);
+      await fits();
+    }
     await shot(`${mobile ? 'mobile' : 'desktop'}-${colorScheme}-about`);
   });
   await check('search finds Kumiko and navigates', async () => {
@@ -65,7 +73,8 @@ try {
     await page.evaluate(() => { globalThis.__QA_DOCUMENT_SENTINEL = 'retained'; });
     await page.locator('a[href="/docs/models/"]').first().click(); await page.waitForURL('**/docs/models/'); await settle();
     assert.equal(await page.evaluate(() => globalThis.__QA_DOCUMENT_SENTINEL), 'retained');
-    assert(await page.locator('[data-open-search]').first().isVisible()); assert(await page.locator('[data-sidebar-broaden]').count() > 0);
+    assert(await page.locator('[data-open-search]').first().isVisible()); assert.equal(await page.locator('[data-sidebar-broaden]').count(), 0);
+    assert(await page.locator('header a[href="/docs/models/"][aria-current="page"]:visible').count() > 0);
   });
   await check('History and Compare on moved established page', async () => {
     await fresh(); await open(process.env.BROWSER_HISTORY_PAGE || '/docs/guides/assembly/stack/');

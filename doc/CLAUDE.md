@@ -3,7 +3,7 @@
 Use Node 26.15+, pinned pnpm 10.28.1, and the lockfile at the repository root. The
 installed packages are `@takazudo/zudo-circuit-doc` 0.7.1, `@takazudo/zudo-doc` and
 `@takazudo/zudo-doc-history-server` 19.3.1, with `@takazudo/zfb`, `@takazudo/zfb-runtime`, `@takazudo/zfb-md-wasm`, and
-`@takazudo/zfb-adapter-cloudflare` 10.2.0. All content is English. The site root
+`@takazudo/zfb-adapter-cloudflare` 10.2.1. All content is English. The site root
 is `/`; documentation routes retain `/docs/`.
 
 Write pages in `src/content/docs/`. The five main sections are panels, models,

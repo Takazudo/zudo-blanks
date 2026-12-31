@@ -16,7 +16,7 @@ hand-edit `doc/src/content/docs/components/` or `circuit/generated/`; run
 
 ## Documentation delivery
 
-The documentation uses published zudo-circuit-doc 0.7.1, zudo-doc 19.3.1, zfb 10.2.0, and the Cloudflare
+The documentation uses published zudo-circuit-doc 0.7.1, zudo-doc 19.3.1, zfb 10.2.1, and the Cloudflare
 Workers Static Assets adapter. Its URL is https://zudo-blanks.zudolab.dev
 with base `/`. **A merge to `main` publishes the site** through
 `.github/workflows/deploy.yml`; put `[skip deploy]` in the merge commit message to
